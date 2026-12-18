@@ -40,13 +40,16 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 .hero .note{color:#a39d94}
 .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
 .top a{color:#f4f1ec;font-size:14px;font-weight:600;text-decoration:none;padding:8px 12px;border:1px solid #4a4642;border-radius:999px}
-.sales{display:flex;align-items:flex-end;gap:14px;height:260px;padding-top:20px}
-.sales div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
+.sales{display:flex;align-items:flex-end;gap:14px;padding-top:20px}
+.sales div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
+.sales .pl{display:flex;align-items:flex-end;width:100%;height:200px}
 .sales i{display:block;width:100%;background:#4a4642;border-radius:8px 8px 0 0}
 .sales div.o i{background:var(--or)}
 .sales b{font:700 18px/1 "Inter Tight",sans-serif;color:#fff}
 .sales span{font-size:14px;color:#cfc9c0}
-@media(max-width:720px){.hero .hw{grid-template-columns:1fr}.sales{height:180px}}
+.sales em{font:700 15px/1 "Inter Tight",sans-serif;font-style:normal;color:var(--or)}
+.ctit{font-weight:600;color:#fff;margin:0}
+@media(max-width:720px){.hero .hw{grid-template-columns:1fr}.sales .pl{height:120px}}
 </style>
 <header class="band hero"><div class="w">
 <div class="top"><a href="index.html">← Le 10 tappe</a><a href="../en/01-4257.html" lang="en">English</a></div>
@@ -59,11 +62,12 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 <p style="margin:0">gli ordini dei 60 negozi del panel nel 2026. I clienti comprano meno?</p>
 <p class="note" style="margin-top:14px">VÉRA, le persone e i loro dati sono simulati. I segnali del mercato e le offerte dei concorrenti sono reali.</p>
 </div>
-<div class="sales" role="img" aria-label="Borracce vendute da VÉRA: 142.000 nel 2020, 315.000 nel 2025, 312.000 nel 2026">
-<div><b>142.000</b><i style="height:45%"></i><span>2020</span></div>
-<div><b>315.000</b><i style="height:100%"></i><span>2025</span></div>
-<div class="o"><b>312.000</b><i style="height:99%"></i><span>2026</span></div>
+<div><p class="ctit">Tutte le borracce vendute da VÉRA</p><div class="sales" role="img" aria-label="Borracce vendute da VÉRA: 142.000 nel 2020, 315.000 nel 2025, 312.000 nel 2026">
+<div><b>142.000</b><span class="pl"><i style="height:45%"></i></span><span>2020</span></div>
+<div><b>315.000</b><span class="pl"><i style="height:100%"></i></span><span>2025</span></div>
+<div class="o"><b>312.000 <em>−1%</em></b><span class="pl"><i style="height:99%"></i></span><span>2026</span></div>
 </div>
+<p class="note" style="margin-top:10px">Il −10% riguarda solo gli ordini dei 60 negozi del panel al distributore, non tutte le vendite.</p></div>
 </div>
 </div></header>
 
