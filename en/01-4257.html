@@ -36,20 +36,22 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 .hero .hw{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
 .hero h1{font-size:clamp(34px,5.4vw,56px);color:#fff}
 .hero p{color:#d8d3cb}
-.big{font:800 clamp(64px,11vw,120px)/1 "Inter Tight",sans-serif;color:var(--or);margin:18px 0 4px}
+.big{font:800 clamp(52px,8vw,96px)/1 "Inter Tight",sans-serif;color:var(--or);margin:18px 0 4px}
 .hero .note{color:#a39d94}
 .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
 .top a{color:#f4f1ec;font-size:14px;font-weight:600;text-decoration:none;padding:8px 12px;border:1px solid #4a4642;border-radius:999px}
-.sales{display:flex;align-items:flex-end;gap:14px;padding-top:20px}
+.sales{display:flex;align-items:flex-end;gap:8px;padding-top:14px}
 .sales div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px}
 .sales .pl{display:flex;align-items:flex-end;width:100%;height:200px}
 .sales i{display:block;width:100%;background:#4a4642;border-radius:8px 8px 0 0}
 .sales div.o i{background:var(--or)}
-.sales b{font:700 18px/1 "Inter Tight",sans-serif;color:#fff}
+.sales b{font:700 15px/1 "Inter Tight",sans-serif;color:#fff;white-space:nowrap}
+.sales small{font-size:12px;color:#cfc9c0;white-space:nowrap}
 .sales span{font-size:14px;color:#cfc9c0}
-.sales em{font:700 15px/1 "Inter Tight",sans-serif;font-style:normal;color:var(--or)}
+.sales em{font:700 14px/1 "Inter Tight",sans-serif;font-style:normal;color:#cfc9c0;white-space:nowrap}
+.sales div.o em,.sales div.o b{color:var(--or)}
 .ctit{font-weight:600;color:#fff;margin:0}
-@media(max-width:720px){.hero .hw{grid-template-columns:1fr}.sales .pl{height:120px}}
+@media(max-width:720px){.hero .hw{grid-template-columns:1fr}.sales .pl{height:120px}.sales small{display:none}.sales b{font-size:12px}.sales em{font-size:11px}}
 </style>
 <header class="band hero"><div class="w">
 <div class="top"><a href="index.html">← The 10 stages</a><a href="../it/01-4257.html" lang="it">Italiano</a></div>
@@ -57,16 +59,12 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 <div>
 <div class="k" style="color:var(--or)">Marketing Decision Lab · Stage 01 · The market and its forces</div>
 <h1>The market is changing. But which way?</h1>
-<p>VÉRA has been selling water bottles for fourteen years. In 2026, for the first time since 2020, sales fall by 1%. Before touching product or price, Elena wants to understand. Read the market signals, choose what to investigate and test it with the research consultant.</p>
-<div class="big">−1%</div>
-<p style="margin:0">bottles sold in 2026, the first fall since 2020. What is changing around VÉRA?</p>
+<p>VÉRA has been selling water bottles for fourteen years. Growth has slowed since 2024, and in 2026 sales fall for the first time. Before touching product or price, Elena wants to understand. Read the market signals, choose what to investigate and test it with the research consultant.</p>
+<div class="big">+25% → −1%</div>
+<p style="margin:0">in three years VÉRA’s growth has stalled. What is changing around VÉRA?</p>
 <p class="note" style="margin-top:14px">VÉRA, its people and their data are simulated. The market signals and competitor offers are real.</p>
 </div>
-<div><p class="ctit">All bottles sold by VÉRA</p><div class="sales" role="img" aria-label="Bottles sold by VÉRA: 142,000 in 2020, 315,000 in 2025, 312,000 in 2026">
-<div><b>142,000</b><span class="pl"><i style="height:45%"></i></span><span>2020</span></div>
-<div><b>315,000</b><span class="pl"><i style="height:100%"></i></span><span>2025</span></div>
-<div class="o"><b>312,000 <em>−1%</em></b><span class="pl"><i style="height:99%"></i></span><span>2026</span></div>
-</div></div>
+<div><p class="ctit">Bottles sold by VÉRA and change on the previous year</p><div class="sales" role="img" aria-label="Bottles sold by VÉRA from 2020 to 2026: 142,000, 185,000, 224,000, 279,000, 300,000, 315,000, 312,000"><div class=""><em>&nbsp;</em><span class="pl"><i style="height:45.1%"></i></span><small>142,000</small><span>2020</span></div><div class=""><em>+30.3%</em><span class="pl"><i style="height:58.7%"></i></span><small>185,000</small><span>2021</span></div><div class=""><em>+21.1%</em><span class="pl"><i style="height:71.1%"></i></span><small>224,000</small><span>2022</span></div><div class=""><em>+24.6%</em><span class="pl"><i style="height:88.6%"></i></span><small>279,000</small><span>2023</span></div><div class=""><em>+7.5%</em><span class="pl"><i style="height:95.2%"></i></span><small>300,000</small><span>2024</span></div><div class=""><em>+5.0%</em><span class="pl"><i style="height:100.0%"></i></span><small>315,000</small><span>2025</span></div><div class="o"><em>−1.0%</em><span class="pl"><i style="height:99.0%"></i></span><small>312,000</small><span>2026</span></div></div></div>
 </div>
 </div></header>
 
