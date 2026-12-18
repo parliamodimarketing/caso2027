@@ -100,7 +100,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,label:focus-with
 </div>
 <div>
 <p><b>14 January 2027.</b> Luca, the research consultant, presents a survey of 600 people. Elena is clear:</p>
-<p style="font-size:19px;font-weight:500">“For the spring we have the ordinary budget. I want one priority: the moment of the decision journey we focus on. Then a coherent programme of two or three actions to work on it.”</p>
+<p style="font-size:19px;font-weight:500">“For the spring we have the ordinary budget. I want one priority: the moment of the decision journey we focus on. Then a coherent programme of two or three actions to work on it. In June the board will want to see a signal.”</p>
 <p class="note">Constraint: no price changes, no new products, no new digital systems.</p>
 <div class="cast">
 <div><b>Elena</b><span>CEO and co-founder</span></div><div><b>Giulia</b><span>Marketing</span></div><div><b>Marco</b><span>Sales</span></div><div><b>Luca</b><span>Research</span></div>
@@ -123,6 +123,11 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,label:focus-with
 .people div{background:var(--bg);border-radius:14px;padding:14px 16px}
 .people b{font-family:"Inter Tight",sans-serif;font-size:18px}
 .people p{font-size:15px;margin:4px 0 0}
+.other{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:14px}
+.other div{background:var(--bg);border-radius:14px;padding:14px 16px}
+.other span{font-size:13px;font-weight:600;color:var(--mut)}
+.other b{display:block;font:800 30px/1.15 "Inter Tight",sans-serif;margin:4px 0}
+.other p{font-size:15px;margin:0}
 </style>
 <section class="band" id="dati"><div class="w">
 <div class="k">Luca’s data</div>
@@ -132,6 +137,9 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,label:focus-with
 <h3 style="margin-top:30px">Five ways of choosing</h3>
 <div class="people" id="people"></div>
 <p class="note" style="margin-top:14px">Non-probability sample; illustrative profiles, not individual interviews. Simulated data.</p>
+<h3 style="margin-top:30px">On the meeting table</h3>
+<div class="other" id="other"></div>
+<p class="note" style="margin-top:14px">The other data brought to the meeting. Not all of it matters for the decision. Simulated data.</p>
 </div></section>
 
 <style>
@@ -146,15 +154,18 @@ label.f{display:block;font-weight:600;margin:14px 0 6px}
 textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink)}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
 #cnt{font-size:14px;color:var(--mut)}
+.ownbox{display:none;background:var(--pan);border-radius:12px;padding:4px 14px 14px;margin:-8px 0 22px}.ownbox.on{display:block}
+.ownbox input{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--bg);color:var(--ink)}
 </style>
 <section class="band" id="decisione"><div class="w">
 <div class="k">Your decision</div>
 <h2>One priority, one programme</h2>
-<p>There is no list of right answers: build a first proposal and take it to Luca. He does not have the solution: he has the research data, and with him you can test your proposal, find out what is not known and change it if needed.</p>
+<p>There is no list of right answers: build a first proposal and take it to Luca. He does not have the solution: he has the research data, and he finds a weak point in every proposal. With him you can test it, find out what is not known and change it if needed.</p>
 <h3>1. The moment to focus on</h3>
 <div class="moments" id="moments"></div>
 <h3>2. The programme: two or three actions</h3>
 <div class="picks" id="picks"></div>
+<div id="ownbox" class="ownbox"><label class="f" for="own">Your action</label><input id="own" type="text" maxlength="160" placeholder="What VÉRA would do, in one sentence"><label class="f" for="ownm">How would you measure it?</label><input id="ownm" type="text" maxlength="160" placeholder="Which number you would watch, and when"></div>
 <label class="f" for="why">3. The data point that justifies your choice</label>
 <textarea id="why" placeholder="For example: 63% of in-store buyers walk in with brands already in mind…"></textarea>
 <label class="f" for="doubt">4. The data point that would change your mind</label>
@@ -179,9 +190,10 @@ textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:1
 #rivelazione .note{color:#a39d94}
 .qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;margin:18px 0}
 .qs button{text-align:left;background:#24211f;color:#f4f1ec;border:1px solid #3a3632;padding:12px 14px;height:auto;font-weight:500}
-.qs button[aria-pressed=true]{border-color:var(--or)}
+.qs button[aria-pressed=true]{border-color:var(--or)}.qs button:disabled{opacity:.4;cursor:not-allowed}
 .ans{background:#24211f;border-left:4px solid var(--or);border-radius:10px;padding:14px 16px;margin:12px 0}
 .ans b.q{display:block;color:#fff;margin-bottom:6px}.ans p{color:#e4dfd7;margin:.3em 0}.ans .luca{color:#cfc9c0;font-style:italic}
+.crit{background:#24211f;border-radius:14px;padding:16px 18px;margin:16px 0}.crit h3{color:#fff}.crit .cm{font-size:18px;color:#fff}.crit li{margin:6px 0;color:#e4dfd7}
 .ans .num{font:800 34px/1.1 "Inter Tight",sans-serif;color:var(--or)}
 
 </style>
@@ -246,6 +258,8 @@ const CH=[
 {t:'VÉRA along the journey',b:'Different bases: these are not stages of a funnel',r:[['Knows VÉRA, at least by name (of 600)',420,600],['Has VÉRA in mind before buying (of 276)',40,276,1],['Mentioned by AI assistants (of 60 answers)',4,60]]}];
 $('charts').innerHTML=CH.map(c=>`<div class="card"><h3>${c.t}</h3>${c.r.map(([l,n,d,h])=>`<div class="bar${h?' hi':''}"><div class="l"><span>${l}</span><b>${(n/d*100).toFixed(n/d<.2?1:0)}%</b></div><div class="t"><i style="width:${n/d*100}%"></i></div></div>`).join('')}<p class="note">${c.b}</p></div>`).join('');
 const PP=[['Marta','Commuter. Weighs practicality, looks and price together: a weakness can be offset by a strength.'],['Paolo','After a bottle soaked his backpack, he rules out any that cannot guarantee it will not leak.'],['Sofia','What it says about her matters. She chose the one she saw a colleague using.'],['Davide','Asks an AI assistant for a shortlist of three, then checks reviews and product pages.'],['Anna','Went into the supermarket for something else, saw a bottle on promotion and took it.']];
+const OT=[["Marco · Sales", "+18%", "VÉRA sales in the 12 large-retail stores with the trial display, autumn 2025, against +3% in the others. The distributor proposes rolling it out to all 160 stores: it would cost 60% of the spring budget."], ["Giulia · Marketing", "12–18 months", "The time it took, in two similar companies Giulia knows, for word of mouth to start moving sales."], ["Luca · Research", "3.9 of 5", "VÉRA’s average rating across 380 online reviews, against 4.4 for the category average. Many negative reviews mention leaks from the cap."], ["Giulia · Marketing", "18,400", "VÉRA’s Instagram followers, +9% in 2026, with an engagement rate of 2.1%."], ["Luca · Research", "67%", "Of respondents say sustainability matters when choosing a bottle."], ["Luca · Research", "1.6 litres", "The water drunk on average each day by bottle users. The favourite colour is black, chosen by 34%."]];
+$('other').innerHTML=OT.map(([w,n,t])=>`<div><span>${w}</span><b>${n}</b><p>${t}</p></div>`).join('');
 $('people').innerHTML=PP.map(([n,t])=>`<div><b>${n}</b><p>${t}</p></div>`).join('');
 const MO=[['con','Initial consideration','The brands people have in mind before looking'],['val','Evaluation','Comparisons, advice, reviews, trials'],['acq','Purchase','In store, online or as a gift'],['dop','After purchase','Use, spare parts, word of mouth']];
 const IN=[
@@ -254,7 +268,10 @@ const IN=[
 ['i3','Verifiable reviews on leak-proofing and spare parts','Concrete proof where people check',['con','val'],'d'],
 ['i4','Clear content for AI assistants','Public, verifiable information that AI answers draw on',['con'],'d'],
 ['i5','Train staff in specialist shops','The people who advise at the shelf',['acq'],'f'],
-['i6','Displays and materials in large retail','Get noticed by people who walk in with no idea',['acq'],'f'],
+['i6','Roll the display out to all 160 distributor stores','The distributor’s proposal, after the autumn trial',['acq'],'f'],
+['i12','A social media campaign for VÉRA','More content and sponsored posts on Instagram',['con'],'d'],
+['i13','Respond to the negative reviews about the cap','Explain what has changed, where people read',['val'],'d'],
+['i14','An action of your own','An idea that is not on the list',['con','val','acq','dop'],'o'],
 ['i7','Promotions in large retail','Temporary shelf discounts',['acq'],'p'],
 ['i8','Gift bottles for companies and events','Reach people who do not choose for themselves',['acq'],'f'],
 ['i9','Easier-to-find support and spare parts','Improve the experience after purchase',['dop'],'f'],
@@ -264,17 +281,22 @@ $('moments').innerHTML=MO.map(([v,t,s])=>`<label class="opt"><input type="radio"
 $('picks').innerHTML=IN.map(([id,t,s])=>`<label class="opt"><input type="checkbox" id="${id}" value="${id}"><span><b>${t}</b><span>${s}</span></span></label>`).join('');
 const P={marta:['Marta',[5,2,3],false],sofia:['Sofia',[2,6,2],false],paolo:['Paolo',[2,5,3],true]};
 const AT=[['Practicality',9,6,7],['Design',5,9,7],['Value for money',8,5,7],['Leak-proofing',9,7,8]];
-let S={mo:'',pk:[],why:'',doubt:'',draft:false,first:null,q:[],done:false,per:'marta',w:[5,2,3],th:false,vd:5};
+let S={mo:'',pk:[],why:'',doubt:'',own:'',ownm:'',reply:'',sent:null,draft:false,first:null,q:[],done:false,per:'marta',w:[5,2,3],th:false,vd:5};
 const pick=()=>IN.filter(i=>S.pk.includes(i[0]));
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nm=p=>p[0]==='i14'&&S.own.trim()?esc(S.own.trim()):p[1];
 function syncForm(){
  MO.forEach(([v])=>{const e=$('m_'+v);e.checked=S.mo===v;e.disabled=S.done});
  $('go').textContent=S.draft?'Proposal updated: go back to Luca':'Take the proposal to Luca';
  IN.forEach(([id])=>{const e=$(id);e.checked=S.pk.includes(id);e.disabled=S.done||(!e.checked&&S.pk.length>=3)});
  $('why').value=S.why;$('doubt').value=S.doubt;$('why').disabled=$('doubt').disabled=S.done;
- const ok=S.mo&&S.pk.length>=2&&S.why.trim();
+ const oo=!S.pk.includes('i14')||(S.own.trim()&&S.ownm.trim());
+ $('ownbox').classList.toggle('on',S.pk.includes('i14'));if($('own').value!==S.own)$('own').value=S.own;if($('ownm').value!==S.ownm)$('ownm').value=S.ownm;$('own').disabled=$('ownm').disabled=S.done;
+ const ok=S.mo&&S.pk.length>=2&&S.why.trim()&&oo;
  $('go').disabled=S.done||!ok;
- $('cnt').textContent=S.done?'Final proposal confirmed.':S.draft&&ok?'Luca has your proposal: you can still change it.':(!S.mo?'Choose a moment.':S.pk.length<2?`Actions chosen: ${S.pk.length} of 2–3.`:!S.why.trim()?'Write the data point that guides you.':'Ready to take to Luca.');
+ $('cnt').textContent=S.done?'Final proposal confirmed.':S.draft&&ok?'Luca has your proposal: you can still change it.':(!S.mo?'Choose a moment.':S.pk.length<2?`Actions chosen: ${S.pk.length} of 2–3.`:!oo?'Describe your action and how you would measure it.':!S.why.trim()?'Write the data point that guides you.':'Ready to take to Luca.');
 }
+const CM={"con": "Focusing on the lists only makes sense if you know how to measure it. Sales will move late, and in June the board wants a signal: what will you bring in June?", "val": "People who have VÉRA on their list already choose it often. If you act on evaluation, how many people are you really reaching? Those with VÉRA on their list are 40 of 276.", "acq": "People buy in store, but 63% walk in with a list and almost always stick to it. That leaves the 92 with no clear idea, who choose mostly on price: how do you win them without discounts?", "dop": "After purchase concerns people who already own VÉRA. How do you get from there to people who do not think of it, and how long will it take? And we do not have satisfaction data yet."},CI={"i1": "You cannot buy recommendations. What do you actually give VÉRA users to talk about it, without it looking like advertising?", "i2": "Recognisable how, without changing the product? Elena has ruled out new products: the sign has to fit within that constraint.", "i3": "Customers write reviews, not VÉRA. How do you make them verifiable without them looking staged?", "i4": "AI accounts for 11% of lists, 30 people of 480. Is it worth one action in three of the programme?", "i5": "Staff advice drives 24 purchases out of 480. Is that small, or are these the most valuable customers? You need to tell me which.", "i6": "60% of the budget on a 12-store trial. Do you know how those stores were chosen, and what happened afterwards?", "i7": "Elena has ruled out price changes. Is a promotion a price change?", "i8": "With gifts, the person choosing is not the person using the bottle. Are you talking to the right person?", "i9": "It works on people who have already bought. How do you connect it to the moment you chose?", "i10": "It is a new product, and Elena has ruled that out. What justifies the exception?", "i11": "It is a new digital system, and Elena has ruled that out. What justifies the exception?", "i12": "The 18,400 followers already know VÉRA. Is the problem people who do not know it, or people who know it and do not think of it?", "i14":'Your own idea: how many people does it reach, and does the way you measure it really show whether it works?',"i13": "Replying to old reviews pushes them back to the top. Do you know how many are about a problem that still exists?"};
 const QA=[
 ['q1','Do people who have VÉRA in mind end up choosing it?','18 of 40','45%, against an average of 30% for other brands on the list.','The base is small, 40 people. I would take it as a clue: when VÉRA is considered, it does well.'],
 ['q2','Do people who know VÉRA put it on their list?','150 of 190','people with a list know VÉRA but do not think of it when they need to buy.','Awareness and consideration are not the same thing. They know the name; at the right moment it does not come to mind.'],
@@ -282,29 +304,38 @@ const QA=[
 ['q4','Do people who walk in with no idea choose VÉRA?','8 of 92','that is 9%. 41% of these customers choose on price or promotion.','At the shelf VÉRA wins little, but there discounts matter most, and Elena has ruled them out.'],
 ['q5','Why do people who know VÉRA not think of it?','We do not know','The survey did not ask.','It is the most important question, and I do not have the answer. We could run a few interviews in two weeks. Meanwhile your proposal has to hold up without knowing.'],
 ['q6','Will the use of AI keep growing like this?','Only two surveys','5% of lists in 2025, 11% in 2026.','Two points do not make a trend. We can say it is growing, not how much it will grow.'],
-['q7','Are VÉRA customers satisfied?','Ask Sara','Customer service has this data.','Not my field. Sara is bringing it to the next meeting: it matters if you think word of mouth starts after purchase.']];
+['q7','Are VÉRA customers satisfied?','Ask Sara','Customer service has this data.','Not my field. Sara is bringing it to the next meeting: it matters if you think word of mouth starts after purchase.'],
+["q8", "Did the large-retail display work?", "12 of 160 stores", "chosen by the distributor among its best sellers. The trial ran in September, during back-to-school.", "Once the display was removed, in November sales went back to where they were. I am not saying the shelf does not matter: I am saying this test does not prove it."],
+["q9", "What are the negative reviews about?", "7 in 10", "concern the old Thermal cap, replaced in March 2025. Since the change, negative reviews have fallen from 22% to 8%.", "The average rating still carries the old cap. The problem was real, and it has been fixed."],
+["q10", "Will we see a result by June?", "In the lists, yes", "We can re-measure who has VÉRA in mind with 300 interviews in June. Sales move later.", "If you focus on a moment that affects sales a year from now, measure that moment, not April’s sales."],
+["q11", "Does sustainability really drive the choice?", "9%", "of buyers name it as their main reason, against 67% who say it matters.", "What people say they value and what makes them buy are two different things."]];
+function crit(){
+ const P=S.sent||{mo:S.mo,pk:S.pk},ps=IN.filter(i=>P.pk.includes(i[0])),off=ps.filter(p=>!p[3].includes(P.mo)).length;
+ return `<div class="crit"><h3>Luca reads your proposal</h3><p class="cm">“${CM[P.mo]}”</p><ul>${ps.map(p=>`<li><b>${nm(p)}.</b> ${CI[p[0]]}</li>`).join('')}${off?`<li>${off} ${off>1?'actions work on a different moment from the one you chose. Is this a programme or a list?':'action works on a different moment from the one you chose. Is this a programme or a list?'}</li>`:''}</ul></div>`}
 function reveal(){
  const n4=$('n4');n4.classList.toggle('off',!S.draft);
  if(!S.draft){$('revbody').innerHTML='<p class="lock">Opens when you take a first proposal to Luca.</p>';return}
  const mo=MO.find(m=>m[0]===S.mo)?.[1]||'no moment';
  const asked=QA.filter(q=>S.q.includes(q[0]));
- let h=`<p>Your first proposal: <b>${MO.find(m=>m[0]===S.first.mo)[1]}</b>, with ${S.first.pk.length} actions. Luca does not tell you whether it is right: he shows you what the data say. Choose at least two questions.</p>
- <div class="qs">${QA.map(q=>`<button id="${q[0]}b" aria-pressed="${S.q.includes(q[0])}">${q[1]}</button>`).join('')}</div>`;
+ let h=`<p>Your first proposal: <b>${MO.find(m=>m[0]===S.first.mo)[1]}</b>, with ${S.first.pk.length} actions. Luca does not tell you whether it is right: he shows you what the data say. He has time for three questions: choose them well.</p>
+ ${crit()}
+ <p class="note">Questions left: ${3-S.q.length}</p><div class="qs">${QA.map(q=>`<button id="${q[0]}b" aria-pressed="${S.q.includes(q[0])}"${!S.q.includes(q[0])&&S.q.length>=3?' disabled':''}>${q[1]}</button>`).join('')}</div>`;
  h+=asked.map(q=>`<div class="ans"><b class="q">${q[1]}</b><div class="num">${q[2]}</div><p>${q[3]}</p><p class="luca">Luca: “${q[4]}”</p></div>`).join('');
- if(asked.length>=2&&!S.done)h+=`<p style="margin-top:18px">Want to change anything? You can revise the moment and actions in the section above. When you are convinced, confirm.</p><div class="row"><button class="ghost" id="back" style="color:#f4f1ec;border-color:#4a4642">Back to the proposal</button><button class="btn" id="final">Confirm the final proposal</button></div>`;
+ if(asked.length>=2&&!S.done)h+=`<p style="margin-top:18px">Want to change anything? You can revise the moment and actions in the section above. When you are convinced, confirm.</p><label class="f" for="reply">Your reply to Luca: which weak point do you address, and how?</label><textarea id="reply" placeholder="Pick the most serious weak point and answer in two lines." style="background:#24211f;color:#f4f1ec;border-color:#4a4642"></textarea><div class="row"><button class="ghost" id="back" style="color:#f4f1ec;border-color:#4a4642">Back to the proposal</button><button class="btn" id="final"${S.reply.trim()?'':' disabled'}>Confirm the final proposal</button></div>`;
  if(S.done){
   const ch=S.first.mo!==S.mo||S.first.pk.join()!==S.pk.slice().sort().join();
   const ps=pick(),out=ps.filter(p=>p[4]==='x'||p[4]==='p');
-  const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   h+=`<div class="verdict"><span class="tag">Bring this to class</span><h3>Your final proposal: ${mo}</h3><ul>
-  <li><b>Actions:</b> ${ps.map(p=>p[1]).join('; ')}.</li>
+  <li><b>Actions:</b> ${ps.map(nm).join('; ')}.</li>${S.pk.includes('i14')?`<li><b>Measure: </b>${esc(S.ownm.trim())}</li>`:''}
   <li><b>The data point that guides you:</b> ${esc(S.why.trim())}</li>
+  <li><b>Your reply to Luca:</b> ${esc(S.reply.trim())}</li>
   ${S.doubt.trim()?`<li><b>What would change your mind:</b> ${esc(S.doubt.trim())}</li>`:''}
   <li><b>Questions to Luca:</b> ${asked.length}. ${ch?'You changed your proposal after asking them: in class, be ready to say which answer convinced you.':'You did not change your proposal: in class, be ready to say which answer tested it the most.'}</li>
   ${out.length?`<li>Reread Elena’s brief: does ${out.map(o=>'“'+o[1]+'”').join(' and ')} fit within it?</li>`:''}
   </ul><p class="note" style="margin-top:12px">Write your proposal down or take a screenshot: the discussion starts here. There is no single answer: what counts is how you defend it.</p></div>`;
  }
  $('revbody').innerHTML=h;
+ const r=$('reply');if(r)r.value=S.reply;
 }
 function lab(){
  $('tabs').innerHTML=Object.entries(P).map(([k,[n]])=>`<button id="t_${k}" aria-pressed="${S.per===k}">${n}</button>`).join('')+`<button id="t_libero" aria-pressed="${S.per==='libero'}">My weights</button>`;
@@ -325,15 +356,16 @@ document.addEventListener('change',e=>{const t=e.target;
  else if(t.id==='soglia'){S.th=t.checked;lab();return}
  else return;syncForm()});
 document.addEventListener('input',e=>{const t=e.target;
- if(t.id==='why'||t.id==='doubt'){S[t.id]=t.value;syncForm()}
+ if(t.id==='why'||t.id==='doubt'||t.id==='own'||t.id==='ownm'){S[t.id]=t.value;syncForm()}
+ else if(t.id==='reply'){S.reply=t.value;const b=$('final');if(b)b.disabled=!t.value.trim()}
  else if(/^w\d$/.test(t.id)){S.w[+t.id[1]]=+t.value;S.per='libero';lab();$(t.id).focus()}
  else if(t.id==='vd'){S.vd=+t.value;lab();$('vd').focus()}});
 document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
- if(t.id==='go'){if(!S.draft){S.draft=true;S.first={mo:S.mo,pk:S.pk.slice().sort()}}all();$('rivelazione').scrollIntoView()}
- else if(/^q\d+b$/.test(t.id)){const q=t.id.slice(0,-1);if(!S.q.includes(q))S.q=[...S.q,q];reveal()}
+ if(t.id==='go'){if(!S.draft){S.draft=true;S.first={mo:S.mo,pk:S.pk.slice().sort()}}S.sent={mo:S.mo,pk:S.pk.slice()};all();$('rivelazione').scrollIntoView()}
+ else if(/^q\d+b$/.test(t.id)){const q=t.id.slice(0,-1);if(!S.q.includes(q)&&S.q.length<3)S.q=[...S.q,q];reveal()}
  else if(t.id==='back'){$('decisione').scrollIntoView()}
- else if(t.id==='final'){S.done=true;all();$('rivelazione').scrollIntoView()}
- else if(t.id==='reset'){S={...S,mo:'',pk:[],why:'',doubt:'',draft:false,first:null,q:[],done:false};all()}
+ else if(t.id==='final'){if(!S.reply.trim())return;S.sent={mo:S.mo,pk:S.pk.slice()};S.done=true;all();$('rivelazione').scrollIntoView()}
+ else if(t.id==='reset'){S={...S,mo:'',pk:[],why:'',doubt:'',draft:false,first:null,q:[],done:false,reply:'',sent:null,own:'',ownm:''};all()}
  else if(t.id.startsWith('t_')){const k=t.id.slice(2);S.per=k;if(P[k]){S.w=P[k][1].slice();S.th=P[k][2]}lab()}});
 const h=window.claude?.hot;h?.snapshot?.(()=>S);
 const start=d=>{if(d&&d.w)S={...S,...d,q:d.q||[]};all()};
