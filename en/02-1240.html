@@ -153,7 +153,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,label:focus-with
 label.f{display:block;font-weight:600;margin:14px 0 6px}
 textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink)}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
-#cnt{font-size:14px;color:var(--mut)}
+#cnt{flex-basis:100%;order:-1;font-size:15px;font-weight:600;color:var(--ord)}
 .ownbox{display:none;background:var(--pan);border-radius:12px;padding:4px 14px 14px;margin:-8px 0 22px}.ownbox.on{display:block}
 .ownbox input{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--bg);color:var(--ink)}
 </style>
@@ -245,6 +245,20 @@ input[type=range]{width:100%;accent-color:var(--or);height:32px}
 </div>
 </div></section>
 
+
+<style>
+#stampa{background:var(--pan)}
+.dl{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.dl a{display:block;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 16px;min-height:44px;font-weight:600}
+.dl a span{display:block;font-size:13px;font-weight:500;color:var(--mut)}
+#dlmsg{font-size:14px;color:var(--ord);min-height:1.2em;margin-top:8px}
+</style>
+<section class="band" id="stampa"><div class="w">
+<h3>Printable version</h3>
+<p>VÉRA’s dossier and story as PDFs, for anyone who prefers paper. They contain no solutions. Available in Italian.</p>
+<div class="dl"><a href="../it/02-1240-student-pack.pdf" download="VERA_02_Student_Pack.pdf" data-dl>Student Pack<span>Dossier · PDF in Italian</span></a><a href="../it/02-1240-company-story.pdf" download="VERA_02_Company_Story.pdf" data-dl>Company Story<span>VÉRA’s story · PDF in Italian</span></a></div>
+<div id="dlmsg" role="status"></div>
+</div></section>
 
 <footer class="band" style="padding-block:24px"><div class="w note">Marketing Decision Lab · VÉRA case · stage 02. References: Court, Elzinga, Mulder, Vetvik, “The Consumer Decision Journey”, McKinsey Quarterly, 2009; Fishbein and Ajzen, “Belief, Attitude, Intention, and Behavior”, 1975. Company, people and data are simulated.</div></footer>
 
@@ -367,6 +381,10 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)r
  else if(t.id==='final'){if(!S.reply.trim())return;S.sent={mo:S.mo,pk:S.pk.slice()};S.done=true;all();$('rivelazione').scrollIntoView()}
  else if(t.id==='reset'){S={...S,mo:'',pk:[],why:'',doubt:'',draft:false,first:null,q:[],done:false,reply:'',sent:null,own:'',ownm:''};all()}
  else if(t.id.startsWith('t_')){const k=t.id.slice(2);S.per=k;if(P[k]){S.w=P[k][1].slice();S.th=P[k][2]}lab()}});
+
+let dlx=null;const dlr=window.claude?.use?window.claude.use('downloads').then(x=>dlx=x).catch(()=>null):Promise.resolve(null);
+document.addEventListener('click',async e=>{const a=e.target.closest('a[data-dl]');if(!a||!dlx)return;e.preventDefault();
+ try{const r=await fetch(a.getAttribute('href'));if(!r.ok)throw 0;await dlx.save({filename:a.getAttribute('download'),data:await r.blob()});$('dlmsg').textContent='File downloaded.'}catch(x){$('dlmsg').textContent='Download failed: try again.'}});
 const h=window.claude?.hot;h?.snapshot?.(()=>S);
 const start=d=>{if(d&&d.w)S={...S,...d,q:d.q||[]};all()};
 h?.ready?h.ready(start):start(h?.data??{});

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" data-tappa="01">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VÉRA, stage 01</title>
+<meta name="claude:search" content="Interactive marketing case on the marketing environment and PEST analysis: the story of VÉRA, a simulated water bottle company, six real market signals and a decision to make. Students classify the signals, choose two lines of research, test them by asking the research consultant questions and bring a summary to class. Orange and black page with a sales chart, like an interactive business case.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121110);--ink:light-dark(#171615,#f1eee8);--mut:light-dark(#5c5853,#aaa49b);--or:#e87722;--ord:light-dark(#b85410,#ff9a4d);--pan:light-dark(#f4f2ef,#1e1c1a);--line:light-dark(#dedad4,#34312d);--dark:#171615}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
+p{margin:0 0 .8em;max-width:68ch}
+a{color:var(--ord)}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.w{max-width:1180px;margin:0 auto}
+.k{font-size:14px;font-weight:600;color:var(--ord);margin-bottom:6px}
+.note{font-size:13px;color:var(--mut)}
+button,select,input,textarea{font:inherit;font-size:16px}
+button{min-height:44px;border-radius:10px;border:0;padding:0 18px;font-weight:600;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,label:focus-within{outline:3px solid var(--or);outline-offset:2px}
+.btn{background:var(--or);color:#1a0d02}.btn:disabled{opacity:.45;cursor:not-allowed}
+.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--dark);color:#f4f1ec}
+.hero .hw{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,56px);color:#fff}
+.hero p{color:#d8d3cb}
+.big{font:800 clamp(64px,11vw,120px)/1 "Inter Tight",sans-serif;color:var(--or);margin:18px 0 4px}
+.hero .note{color:#a39d94}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.top a{color:#f4f1ec;font-size:14px;font-weight:600;text-decoration:none;padding:8px 12px;border:1px solid #4a4642;border-radius:999px}
+.sales{display:flex;align-items:flex-end;gap:14px;height:260px;padding-top:20px}
+.sales div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
+.sales i{display:block;width:100%;background:#4a4642;border-radius:8px 8px 0 0}
+.sales div.o i{background:var(--or)}
+.sales b{font:700 18px/1 "Inter Tight",sans-serif;color:#fff}
+.sales span{font-size:14px;color:#cfc9c0}
+@media(max-width:720px){.hero .hw{grid-template-columns:1fr}.sales{height:180px}}
+</style>
+<header class="band hero"><div class="w">
+<div class="top"><a href="index.html">← The 10 stages</a><a href="../it/01-4257.html" lang="it">Italiano</a></div>
+<div class="hw">
+<div>
+<div class="k" style="color:var(--or)">Marketing Decision Lab · Stage 01 · The market and its forces</div>
+<h1>The market is changing. But which way?</h1>
+<p>VÉRA has been selling water bottles for fourteen years. In 2026, for the first time since 2020, sales fall. Before touching product or price, Elena wants to understand. Read the market signals, choose what to investigate and test it with the research consultant.</p>
+<div class="big">−1%</div>
+<p style="margin:0">bottles sold in 2026. Is demand collapsing?</p>
+<p class="note" style="margin-top:14px">VÉRA, its people and their data are simulated. The market signals and competitor offers are real.</p>
+</div>
+<div class="sales" role="img" aria-label="Bottles sold by VÉRA: 142,000 in 2020, 315,000 in 2025, 312,000 in 2026">
+<div><b>142,000</b><i style="height:45%"></i><span>2020</span></div>
+<div><b>315,000</b><i style="height:100%"></i><span>2025</span></div>
+<div class="o"><b>312,000</b><i style="height:99%"></i><span>2026</span></div>
+</div>
+</div>
+</div></header>
+
+<style>
+.steps{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.steps .w{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px)}
+.steps a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;background:var(--pan)}
+.steps a.off{opacity:.45;pointer-events:none}
+</style>
+<nav class="steps" aria-label="Case steps"><div class="w">
+<a href="#storia">The story</a><a href="#dati">The signals</a><a href="#decisione">Your decision</a><a href="#luca" id="n4" class="off">Think it through with Luca</a>
+</div></nav>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin-top:12px}
+.cast div{background:var(--pan);border-radius:12px;padding:12px 14px}
+.cast b{display:block}.cast span{font-size:14px;color:var(--mut)}
+.quote{font-size:19px;font-weight:500}
+.chan{margin-top:10px}
+.chan .r{margin:8px 0}
+.chan .l{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.chan .t{height:10px;background:var(--line);border-radius:6px;margin-top:4px;overflow:hidden}
+.chan .t i{display:block;height:100%;background:var(--ink);border-radius:6px}
+</style>
+<section class="band" id="storia"><div class="w">
+<div class="k">The story</div>
+<h2>A solid company selling less for the first time</h2>
+<div class="two">
+<div>
+<p>Bologna, 2012. Elena Moretti and Andrea Rinaldi wonder why it is easier to buy a bottle of water than to bring one from home. Their answer is Classic: steel, half a litre, airtight seal, replaceable caps and gaskets. Then come Thermal, Active, the large retail chains, the website and corporate supplies.</p>
+<p>VÉRA has 42 employees, designs in Bologna and has partners manufacture. It knows steel, insulation, leak-proofing and spare parts; it has no software or electronics skills. It sells only in Italy.</p>
+<p>The margin is thin: of every 100 euros of revenue, about 1.45 is left before depreciation. In 2026 the result is 49,486 euros.</p>
+<h3 style="margin-top:20px">Where it sells in 2026</h3>
+<div class="chan" id="chan"></div>
+<p class="note">Shares of the 312,000 bottles sold. In large retail, the distributor sets price and shelf space.</p>
+</div>
+<div>
+<p><b>12 January 2027.</b> Elena opens the meeting:</p>
+<p class="quote">“Before touching product or price I want to understand why people buy and use a bottle, or do without one. I am approving two lines of research, not a launch and not a price change.”</p>
+<p class="note">Elena’s criteria: relevance to her goal, VÉRA’s exposure, uncertainty to reduce, possibility of checking with concrete data.</p>
+<div class="cast" id="cast"></div>
+</div>
+</div>
+</div></section>
+
+<style>
+#dati{background:var(--pan)}
+.sig{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px;margin-top:16px}
+.sig div{background:var(--bg);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.sig .id{font-size:13px;font-weight:700;color:var(--mut)}
+.sig p{margin:0;font-size:15px}
+.sig label{display:flex;gap:10px;align-items:center;font-size:14px;font-weight:600;margin-top:auto}
+.sig select{min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 8px}
+.sig .fb{font-size:14px;color:var(--ord)}
+.sig a{font-size:13px}
+.offers{width:100%;border-collapse:collapse;font-size:15px;margin-top:12px;background:var(--bg);border-radius:12px;overflow:hidden}
+.offers th,.offers td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.offers td:nth-child(3){white-space:nowrap;font-variant-numeric:tabular-nums}
+.offers tr.v td{font-weight:600}
+.ofd{margin-top:28px;background:var(--bg);border-radius:14px;padding:4px 16px 12px}.ofd summary{cursor:pointer;font:700 20px/1.2 "Inter Tight",sans-serif;padding:12px 0;min-height:44px}
+.inv{margin-top:16px;border-left:4px solid var(--or);padding:4px 0 4px 16px}.inv p{margin:0 0 .4em}
+.other{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:14px}
+.other div{background:var(--bg);border-radius:14px;padding:14px 16px}
+.other span{font-size:13px;font-weight:600;color:var(--mut)}
+.other b{display:block;font:800 30px/1.15 "Inter Tight",sans-serif;margin:4px 0}
+.other p{font-size:15px;margin:0}
+@media(max-width:600px){.offers{font-size:13px}.offers th:nth-child(4),.offers td:nth-child(4){display:none}}
+</style>
+<section class="band" id="dati"><div class="w">
+<div class="k">The signals</div>
+<h2>Six signals from the market</h2>
+<p>Real public data, from Italian and European sources. For each one, say which PEST force it belongs to: political (P), economic (E), social (S), technological (T).</p>
+<div class="sig" id="sig"></div>
+<div class="row" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center"><button class="ghost" id="chk">Compare your classification</button><span class="note" id="chkn"></span></div>
+<p class="note" style="margin-top:10px">Public sources consulted in December 2026; links lead to the original documents, in Italian.</p>
+<details class="ofd"><summary>The offers around VÉRA</summary>
+<div class="scroll"><table class="offers" id="offers"></table></div>
+<p class="note" style="margin-top:8px">Prices taken from the official websites on 16 and 17 December 2026, without promotions. Sizes and features differ: prices are not directly comparable. Benefits summarise the makers’ descriptions.</p></details>
+<div class="inv"><h3>The competitor you do not see</h3><p>Someone thirsty away from home may buy no bottle at all: they can buy bottled water, use a dispenser, refill the bottle they already have or one they were given.</p><p class="note">There is no reliable public estimate of the Italian bottle market or of brand shares: the table describes offers, not sales.</p></div>
+<h3 style="margin-top:30px">On the meeting table</h3>
+<div class="other" id="other"></div>
+<p class="note" style="margin-top:14px">The other data brought to the meeting. Not all of it matters for the decision. VÉRA data simulated.</p>
+</div></section>
+
+<style>
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin:14px 0 22px}
+.opt{display:flex;gap:10px;align-items:flex-start;background:var(--pan);border:2px solid transparent;border-radius:12px;padding:12px 14px;cursor:pointer;min-height:44px}
+.opt input{margin-top:4px;accent-color:var(--or);width:18px;height:18px;flex:none}
+.opt b{display:block}.opt span{font-size:14px;color:var(--mut)}
+.opt:has(input:checked){border-color:var(--or)}
+.opt:has(input:disabled:not(:checked)){opacity:.5}
+label.f{display:block;font-weight:600;margin:14px 0 6px}
+textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+#cnt{flex-basis:100%;order:-1;font-size:15px;font-weight:600;color:var(--ord)}
+</style>
+<section class="band" id="decisione"><div class="w">
+<div class="k">Your decision</div>
+<h2>Two lines, one decision</h2>
+<p>There is no list of right answers: choose two lines and take them to Luca. He does not have the solution: he finds a weak point in every choice, and with him you can check what we know and what we are only assuming.</p>
+<h3>1. The two lines to investigate</h3>
+<div class="picks" id="picks"></div>
+<h3>2. What do you say to Marco?</h3>
+<p class="note" style="margin-top:-4px">Marco wants a 10% discount right away: retailers are asking for promotions.</p>
+<div class="picks" id="marco"></div>
+<label class="f" for="why">3. The signal and the mechanism that justify your choice</label>
+<textarea id="why" placeholder="For example: E02, spending grows less than prices, so…"></textarea>
+<label class="f" for="ver">4. How would you check the two lines?</label>
+<textarea id="ver" placeholder="Which data would you collect, from whom, and what would tell you that you are wrong?"></textarea>
+<label class="f" for="doubt">5. The excluded line that convinces you most, and the data that would change your mind</label>
+<textarea id="doubt" placeholder="Which line did you leave out reluctantly?"></textarea>
+<div class="row"><button class="btn" id="go" disabled>Take the proposal to Luca</button><button class="ghost" id="reset">Start again</button><span id="cnt"></span></div>
+</div></section>
+
+<style>
+#luca{background:var(--dark);color:#f4f1ec}
+#luca h2{color:#fff}
+#luca .note{color:#a39d94}
+.lock{opacity:.6;font-style:italic}
+.crit{background:#24211f;border-radius:14px;padding:16px 18px;margin:16px 0}.crit h3{color:#fff}.crit .cm{font-size:18px;color:#fff}.crit li{margin:6px 0;color:#e4dfd7}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;margin:18px 0}
+.qs button{text-align:left;background:#24211f;color:#f4f1ec;border:1px solid #3a3632;padding:12px 14px;height:auto;font-weight:500}
+.qs button[aria-pressed=true]{border-color:var(--or)}.qs button:disabled{opacity:.4;cursor:not-allowed}
+.ans{background:#24211f;border-left:4px solid var(--or);border-radius:10px;padding:14px 16px;margin:12px 0}
+.ans b.q{display:block;color:#fff;margin-bottom:6px}.ans p{color:#e4dfd7;margin:.3em 0}.ans .luca{color:#cfc9c0;font-style:italic}
+.ans .num{font:800 34px/1.1 "Inter Tight",sans-serif;color:var(--or)}
+.verdict{background:#24211f;border-radius:14px;padding:18px 20px;margin-top:18px}
+.verdict h3{color:#fff}.verdict li{margin:6px 0;color:#e4dfd7}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--or);color:#1a0d02;margin-bottom:10px}
+#luca label.f{color:#fff}
+</style>
+<section class="band" id="luca"><div class="w">
+<div class="k" style="color:var(--or)">Think it through with Luca</div>
+<h2>What do we know, and what are we assuming?</h2>
+<div id="lbody"><p class="lock">Opens when you take a first proposal to Luca.</p></div>
+</div></section>
+
+<style>
+#stampa{background:var(--pan)}
+.dl{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.dl a{display:block;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 16px;min-height:44px;font-weight:600}
+.dl a span{display:block;font-size:13px;font-weight:500;color:var(--mut)}
+#dlmsg{font-size:14px;color:var(--ord);min-height:1.2em;margin-top:8px}
+</style>
+<section class="band" id="stampa"><div class="w">
+<h3>Printable version</h3>
+<p>VÉRA’s dossier and story as PDFs, for anyone who prefers paper. They contain no solutions. Available in Italian.</p>
+<div class="dl"><a href="../it/01-4257-student-pack.pdf" download="VERA_01_Student_Pack.pdf" data-dl>Student Pack<span>Dossier · PDF in Italian</span></a><a href="../it/01-4257-company-story.pdf" download="VERA_01_Company_Story.pdf" data-dl>Company Story<span>VÉRA’s story · PDF in Italian</span></a></div>
+<div id="dlmsg" role="status"></div>
+</div></section>
+
+<footer class="band" style="padding-block:24px"><div class="w note">Marketing Decision Lab · VÉRA case · stage 01. Signals from ISTAT, the European Union and the University of Bologna; offers from the makers’ websites. Company, people and internal data simulated.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const D={"chan": [["Large retail chains", 45, "45%"], ["Specialist shops", 25, "25%"], ["Companies and institutions", 20, "20%"], ["Own website", 10, "10%"]], "cast": [["Elena Moretti", "CEO and co-founder", "How do we grow again without losing who we are?"], ["Andrea Rinaldi", "Product and quality", "Which innovation really improves a bottle?"], ["Marco Bellini", "Sales", "How do we respond to cheaper rivals?"], ["Giulia Ferri", "Marketing", "Why should anyone choose us?"], ["Sara Conti", "Customer service and parts", "What happens to customers after they buy?"], ["Luca Martini", "Research consultant", "What do we know, and what are we assuming?"]], "sig": [["E01", "In 2025, 83.3% of residents aged 11 and over drink at least half a litre of mineral water a day; 29.9% of households do not trust tap water.", ["S"], "S: habits and trust. It does not say how many bottles are needed.", "ISTAT, water statistics, 2023–2025", "https://www.istat.it/wp-content/uploads/2026/03/GMA2026_Focus_DEF.pdf"], ["E02", "Average monthly household spending in 2025: €2,782 against €2,755 in 2024 (+1.0%), with consumer prices +1.6%. 33.8% of households say they cut spending on drinks (35.3% in 2024).", ["E"], "E: budgets under pressure, but cuts on drinks are falling.", "ISTAT, household consumption spending, 2025", "https://www.istat.it/comunicato-stampa/spese-per-consumi-delle-famiglie-anno-2025/"], ["E03", "In 2024, 58.1% of residents aged 14 and over are worried about climate change; 38.1% about waste.", ["S"], "S, or environmental in PESTEL: a stated concern, not a behaviour.", "ISTAT, environmental concerns, 2024", "https://www.istat.it/wp-content/uploads/2025/02/TODAY_COMPORTAMENTI_AMBIENTALI.pdf"], ["E04", "EU Regulation 2025/40, generally applicable from 12 August 2026, introduces measures on packaging, including prevention and reuse.", ["P"], "P, or legal in PESTEL: it concerns packaging; it does not oblige anyone to buy bottles.", "Regulation (EU) 2025/40", "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32025R0040"], ["E05", "The University of Bologna’s Plastop project has given out more than 37,000 bottles and installed over 100 microfiltered water dispensers.", ["P", "S"], "P or S: a local institutional response, not a national measure.", "University of Bologna, Plastop", "https://www.unibo.it/it/ateneo/statuto-norme-strategie-bilanci/impegno-per-ambiente/ambiente-usare-meglio-energia-spazi-e-risorse"], ["E06", "In 2025, 49% of people aged 14 and over bought online in the previous 12 months; 16.4% of companies with at least 10 employees use AI (8.2% in 2024).", ["T"], "T: digital channels and AI in companies, not demand for smart bottles.", "ISTAT, citizens and ICT 2025; companies and ICT 2025", "https://www.istat.it/wp-content/uploads/2026/04/Testo-integrale-e-nota-metodologica.pdf"]], "offh": ["Brand", "Product", "Price", "Stated benefits"], "off": [["Quechua (Decathlon)", "Trekking 900, insulated, 500 ml", "€12.99", "Insulation, lightness, quick opening"], ["VÉRA", "Classic, 500 ml", "€14.90", "Everyday practicality, leak-proofing, spare parts"], ["VÉRA", "Active, 750 ml", "€16.90", "Easy opening and capacity"], ["24Bottles", "Urban Bottle, non-insulated, 500 ml", "€20.00", "Lightness and portability"], ["VÉRA", "Thermal, insulated, 500 ml", "€22.90", "Insulation and durability"], ["Guzzini", "Color On The Go, insulated, 500 ml", "€33.00", "Design, insulation, travel"], ["24Bottles", "Clima Bottle Carrara, insulated, 500 ml", "€35.00", "Thermal comfort, decorative finish"], ["Stanley 1913", "Quencher H2.0, insulated, 1.18 l", "€55.00", "Large capacity, three ways to drink"], ["BRITA", "LARQ iQ, filtering, with app, 680 ml", "€124.99", "Filtration, self-cleaning, app"]], "ot": [["Marco · Sales", "−10%", "Orders from the 60 panel stores to the distributor in 2026. Marco thinks prices are too high, and retailers are asking for more promotions."], ["Marco · Sales", "€12.99", "Quechua’s 500 ml insulated bottle, against €22.90 for Thermal."], ["Andrea · Product", "€124.99", "BRITA’s filtering bottle with a hydration app. Andrea is convinced the future is connected."], ["Giulia · Marketing", "+38%", "Visits to VÉRA’s website in 2026. The website sells 10% of the bottles."], ["Sara · Customer service", "95,000", "Accessories sold in 2026: caps, gaskets, brushes."], ["Marco · Sales", "56%", "VÉRA’s deliveries to the North of Italy. Centre 26%, South and Islands 18%."]], "MK": [["sconto", "Yes, a 10% discount right away: retailers are asking for it"], ["promo", "A temporary promotion in large retail only"], ["aspetta", "No: first we understand where the fall comes from"], ["ordini", "We ask distributors why they are ordering less"]], "CMK": {"sconto": "Elena has ruled out price changes, and a 10% discount would cost about 306,000 euros of revenue. Do you already know that price is the problem?", "promo": "A promotion is a price change, even if temporary. And in large retail the distributor sets the price: who pays for the discount?", "aspetta": "Waiting has a cost: retailers want promotions today. What do you tell Marco in the meantime, and how much time do you ask for?", "ordini": "Good question, but orders and sales are two different things. Do you know which data to ask distributors for?"}, "F": [["fA", "A · Digital and connected technology", "Understand whether technology is changing how people choose or use a bottle."], ["fB", "B · Affordability", "Understand whether prices, budgets and choice thresholds are changing."], ["fC", "C · Usage occasions and habits", "Understand when, where and why people use a bottle or do not."], ["fD", "D · Reuse and the institutional channel", "Understand whether policies and infrastructure create B2B opportunities or replace individual purchases."]], "CF": {"fA": "E06 covers the whole population and companies, not bottles. And VÉRA has no software skills: what would you do with the answer?", "fB": "Average spending does not show what people spend on bottles, and cuts on drinks are falling. What makes you think price is the problem?", "fC": "83.3% drink mineral water: that is not 83 potential customers in 100. How do you tell a habit from a purchase?", "fD": "The regulation concerns packaging; it does not oblige anyone to buy bottles. And a bottle given away by an institution can replace a purchase: opportunity or threat?"}, "CP": {"fBfC": "Need and affordability, but you leave out digital and institutions. If three companies asked for a proposal next month, would you be ready?", "fAfC": "You leave out economic pressure, just as retailers are asking for promotions. What do you say to Marco?", "fCfD": "Two lines that may study the same thing from two sides: Plastop counts for both. What does D ask that C does not already ask?", "fAfB": "You will know how people choose and how much they spend, but not when and why a bottle gets used. Is that what Elena wants to understand?", "fBfD": "Affordability and institutions. Who studies the habits of people who use a bottle every day?", "fAfD": "Technology and institutions, that is, channels. Elena wants to understand why people buy and use: where will you find that?"}, "QA": [["q1", "Is the fall in sales coming from customers?", "+2.6%", "sales to customers in the 60 panel stores, while their orders to the distributor fall by 10%.", "In 2026 those stores sold more than they ordered: they used up their stock. The panel does not represent all 420 stores, but the fall does not look like customers leaving."], ["q2", "Has store stock changed?", "−3,000 units", "In the panel, stock falls from 7,000 to 4,000.", "Opening stock plus orders minus sales: the numbers add up. But I cannot tell whether distributors chose this or had it forced on them."], ["q3", "Are customers leaving us because of price?", "We do not know", "No data links the fall to price.", "Quechua is cheaper, that is true. But a competitor is not a market force, and today we have no evidence that price explains the fall."], ["q4", "What would a 10% discount cost?", "€306,000", "of lost bottle revenue at unchanged volumes, against a result of €49,486.", "The result would go into the red. A discount can be done, but first we need to know it is needed."], ["q5", "Does AI in companies mean customers want smart bottles?", "No", "The 16.4% concerns companies, not consumers, and not bottles.", "It says technology is changing how companies work. It says nothing about how people choose a bottle: we would have to ask."], ["q6", "Is the 83.3% who drink mineral water our market?", "No", "It is people who drink at least half a litre of mineral water a day, bottle or not.", "It shows how widespread the habit is, not how many bottles could be sold. And people who do not trust tap water might never fill a bottle."], ["q7", "Will the EU regulation make people buy more bottles?", "Not directly", "It concerns packaging, from prevention to reuse.", "It may make reuse more normal. But between a packaging rule and a till receipt there are many steps."], ["q8", "Do the bottles given away by Plastop help or hurt VÉRA?", "Both", "37,000 bottles given out and more than 100 dispensers.", "They build the reuse habit, but someone given a free bottle may not buy another. It is a single case: I cannot tell how much it weighs."], ["q9", "Do we have data on who uses our bottles?", "A survey never discussed", "In 2026 I collected an exploratory survey that management has not yet examined.", "We can analyse it in two weeks. Today we know well who we sell to, much less who actually drinks."], ["q10", "Are households spending less?", "−0.6% in real terms", "Spending grows by 1.0%, prices by 1.6%.", "There is pressure. But households cutting on drinks fall from 35.3% to 33.8%: the signal points both ways."], ["q11", "Does 56% in the North mean customers live there?", "No", "It is where VÉRA delivers, not where customers live.", "A warehouse in Milan can supply shops all over Italy. We do not need it for today’s decision."], ["q12", "How far can we trust these signals?", "Two are statements", "The 58.1% worried about climate and the 33.8% who cut spending on drinks tell us what people say, not what they do.", "People do not always do what they say. These are good clues for choosing what to study, not proof of how people behave."]], "t": {"cls": "Force:", "chkd": "Overlaps are legitimate, if you can explain the mechanism.", "go1": "Take the proposal to Luca", "go2": "Proposal updated: go back to Luca", "c_done": "Final proposal confirmed.", "c_draft": "Luca has your proposal: you can still change it.", "c_pick": "Lines chosen: # of 2.", "c_why": "Write the signal and mechanism that guide you.", "c_mk": "Choose what to say to Marco.", "c_ver": "Write how you would check the lines.", "l_mk": "On Marco.", "v_mk": "Your answer to Marco:", "v_ver": "How you check:", "c_ready": "Ready to take to Luca.", "l_read": "Luca reads your proposal", "oq": "“", "cq": "”", "l_lock": "Opens when you take a first proposal to Luca.", "l_first": "Your first proposal: <b>#</b>. Luca does not tell you whether it is right: he shows you what the data say. He has time for three questions: choose them well.", "left": "Questions left: ", "l_change": "Want to change anything? You can revise the lines in the section above.", "l_reply": "Your reply to Luca: which weak point do you address, and how?", "l_replyph": "Pick the most serious weak point and answer in two lines.", "back": "Back to the proposal", "final": "Confirm the final proposal", "v_tag": "Bring this to class", "v_h": "Your final proposal: ", "v_why": "The signal that guides you:", "v_doubt": "The excluded line and what would change your mind:", "v_reply": "Your reply to Luca:", "v_q": "Questions to Luca:", "v_ch": "You changed your proposal after asking them: in class, be ready to say which answer convinced you.", "v_noch": "You did not change your proposal: in class, be ready to say which answer tested it the most.", "v_note": "Write your proposal down or take a screenshot: the discussion starts here. In class, some replies to Luca will be read aloud.", "dl_ok": "File downloaded.", "dl_ko": "Download failed: try again."}};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('chan').innerHTML=D.chan.map(([l,n,q])=>`<div class="r"><div class="l"><span>${l}</span><b>${q}</b></div><div class="t"><i style="width:${n}%"></i></div></div>`).join('');
+$('cast').innerHTML=D.cast.map(([n,r,q])=>`<div><b>${n}</b><span>${r}</span><p style="margin:6px 0 0;font-size:15px">${q}</p></div>`).join('');
+$('offers').innerHTML=`<tr>${D.offh.map(h=>`<th>${h}</th>`).join('')}</tr>`+D.off.map(r=>`<tr class="${r[0]==='VÉRA'?'v':''}">${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('');
+$('other').innerHTML=D.ot.map(([w,n,t])=>`<div><span>${w}</span><b>${n}</b><p>${t}</p></div>`).join('');
+$('marco').innerHTML=D.MK.map(([id,t])=>`<label class="opt"><input type="radio" name="mk" id="mk_${id}" value="${id}"><span><b>${t}</b></span></label>`).join('');
+$('picks').innerHTML=D.F.map(([id,t,s])=>`<label class="opt"><input type="checkbox" id="${id}" value="${id}"><span><b>${t}</b><span>${s}</span></span></label>`).join('');
+let S={pk:[],mk:'',why:'',ver:'',doubt:'',reply:'',sent:null,draft:false,first:null,q:[],done:false,cls:{},chk:false};
+function sig(){
+ $('sig').innerHTML=D.sig.map(([id,txt,ok,fb,src,url])=>`<div><span class="id">${id}</span><p>${txt}</p><label>${D.t.cls}<select id="c_${id}"><option value="">—</option>${['P','E','S','T'].map(x=>`<option${S.cls[id]===x?' selected':''}>${x}</option>`).join('')}</select></label>${S.chk?`<span class="fb">${ok.includes(S.cls[id]||'-')?'✓ ':''}${fb}</span>`:''}<a href="${url}">${src}</a></div>`).join('');
+ $('chkn').textContent=S.chk?D.t.chkd:'';
+}
+const pick=()=>D.F.filter(f=>S.pk.includes(f[0]));
+function syncForm(){
+ D.F.forEach(([id])=>{const e=$(id);e.checked=S.pk.includes(id);e.disabled=S.done||(!e.checked&&S.pk.length>=2)});
+ D.MK.forEach(([id])=>{const e=$('mk_'+id);e.checked=S.mk===id;e.disabled=S.done});
+ ['why','ver','doubt'].forEach(k=>{if($(k).value!==S[k])$(k).value=S[k];$(k).disabled=S.done});
+ $('go').textContent=S.draft?D.t.go2:D.t.go1;
+ const ok=S.pk.length===2&&S.mk&&S.why.trim()&&S.ver.trim();
+ $('go').disabled=S.done||!ok;
+ $('cnt').textContent=S.done?D.t.c_done:S.draft&&ok?D.t.c_draft:(S.pk.length<2?D.t.c_pick.replace('#',S.pk.length):!S.mk?D.t.c_mk:!S.why.trim()?D.t.c_why:!S.ver.trim()?D.t.c_ver:D.t.c_ready);
+}
+function crit(){
+ const P=S.sent||{pk:S.pk,mk:S.mk},k=P.pk.slice().sort().join('');
+ return `<div class="crit"><h3>${D.t.l_read}</h3><p class="cm">${D.t.oq}${D.CP[k]||''}${D.t.cq}</p><ul>${D.F.filter(f=>P.pk.includes(f[0])).map(f=>`<li><b>${f[1]}.</b> ${D.CF[f[0]]}</li>`).join('')}${P.mk?`<li><b>${D.t.l_mk}</b> ${D.CMK[P.mk]}</li>`:''}</ul></div>`}
+function luca(){
+ $('n4').classList.toggle('off',!S.draft);
+ if(!S.draft){$('lbody').innerHTML=`<p class="lock">${D.t.l_lock}</p>`;return}
+ const asked=D.QA.filter(q=>S.q.includes(q[0]));
+ let h=`<p>${D.t.l_first.replace('#',D.F.filter(f=>S.first.includes(f[0])).map(f=>f[1]).join(' + '))}</p>${crit()}<p class="note">${D.t.left}${3-S.q.length}</p><div class="qs">${D.QA.map(q=>`<button id="${q[0]}b" aria-pressed="${S.q.includes(q[0])}"${!S.q.includes(q[0])&&S.q.length>=3?' disabled':''}>${q[1]}</button>`).join('')}</div>`;
+ h+=asked.map(q=>`<div class="ans"><b class="q">${q[1]}</b><div class="num">${q[2]}</div><p>${q[3]}</p><p class="luca">Luca: ${D.t.oq}${q[4]}${D.t.cq}</p></div>`).join('');
+ if(asked.length>=2&&!S.done)h+=`<p style="margin-top:18px">${D.t.l_change}</p><label class="f" for="reply">${D.t.l_reply}</label><textarea id="reply" placeholder="${D.t.l_replyph}" style="background:#24211f;color:#f4f1ec;border-color:#4a4642"></textarea><div class="row"><button class="ghost" id="back" style="color:#f4f1ec;border-color:#4a4642">${D.t.back}</button><button class="btn" id="final"${S.reply.trim()?'':' disabled'}>${D.t.final}</button></div>`;
+ if(S.done){
+  const ch=S.first.join()!==S.pk.slice().sort().join();
+  h+=`<div class="verdict"><span class="tag">${D.t.v_tag}</span><h3>${D.t.v_h}${pick().map(f=>f[1]).join(' + ')}</h3><ul>
+  <li><b>${D.t.v_mk}</b> ${D.MK.find(m=>m[0]===S.mk)?.[1]||''}</li>
+  <li><b>${D.t.v_why}</b> ${esc(S.why.trim())}</li>
+  <li><b>${D.t.v_ver}</b> ${esc(S.ver.trim())}</li>
+  ${S.doubt.trim()?`<li><b>${D.t.v_doubt}</b> ${esc(S.doubt.trim())}</li>`:''}
+  <li><b>${D.t.v_reply}</b> ${esc(S.reply.trim())}</li>
+  <li><b>${D.t.v_q}</b> ${asked.length}. ${ch?D.t.v_ch:D.t.v_noch}</li>
+  </ul><p class="note" style="margin-top:12px">${D.t.v_note}</p></div>`;
+ }
+ $('lbody').innerHTML=h;const r=$('reply');if(r)r.value=S.reply;
+}
+function all(){sig();syncForm();luca()}
+document.addEventListener('change',e=>{const t=e.target;
+ if(t.id.startsWith('c_')){S.cls={...S.cls,[t.id.slice(2)]:t.value};if(S.chk)sig();return}
+ if(t.name==='mk'){S.mk=t.value;syncForm();return}
+ if(D.F.some(f=>f[0]===t.id)){S.pk=t.checked?[...S.pk,t.id]:S.pk.filter(x=>x!==t.id);syncForm()}});
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.id==='why'||t.id==='doubt'||t.id==='ver'){S[t.id]=t.value;syncForm()}
+ else if(t.id==='reply'){S.reply=t.value;const b=$('final');if(b)b.disabled=!t.value.trim()}});
+let dlx=null;if(window.claude?.use)window.claude.use('downloads').then(x=>dlx=x).catch(()=>null);
+document.addEventListener('click',async e=>{
+ const a=e.target.closest('a[data-dl]');
+ if(a){if(!dlx)return;e.preventDefault();try{const r=await fetch(a.getAttribute('href'));if(!r.ok)throw 0;await dlx.save({filename:a.getAttribute('download'),data:await r.blob()});$('dlmsg').textContent=D.t.dl_ok}catch(x){$('dlmsg').textContent=D.t.dl_ko}return}
+ const t=e.target.closest('button');if(!t)return;
+ if(t.id==='chk'){S.chk=true;sig()}
+ else if(t.id==='go'){if(!S.draft){S.draft=true;S.first=S.pk.slice().sort()}S.sent={pk:S.pk.slice(),mk:S.mk};all();$('luca').scrollIntoView()}
+ else if(/^q\d+b$/.test(t.id)){const q=t.id.slice(0,-1);if(!S.q.includes(q)&&S.q.length<3)S.q=[...S.q,q];luca()}
+ else if(t.id==='back'){$('decisione').scrollIntoView()}
+ else if(t.id==='final'){if(!S.reply.trim())return;S.sent={pk:S.pk.slice(),mk:S.mk};S.done=true;all();$('luca').scrollIntoView()}
+ else if(t.id==='reset'){S={...S,pk:[],mk:'',why:'',ver:'',doubt:'',reply:'',sent:null,draft:false,first:null,q:[],done:false};all()}});
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+const start=d=>{if(d&&d.cls)S={...S,...d,q:d.q||[]};all()};
+h?.ready?h.ready(start):start(h?.data??{});
+}
+</script>
+</body>
+</html>
