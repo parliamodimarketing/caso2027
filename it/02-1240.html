@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="it" data-tappa="02">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VÉRA, tappa 02</title>
+<meta name="claude:search" content="Caso didattico interattivo di marketing sul comportamento del consumatore: la storia di VÉRA, un'azienda simulata di borracce, i dati di una ricerca e una decisione da prendere. Lo studente legge i dati, propone una priorità e un programma, la discute con il consulente di ricerca facendogli domande sui dati, prova un simulatore di scelta multiattributo e porta in aula un riepilogo della propria proposta. Pagina arancio e nera con l'illustrazione di una borraccia, simile a un business case interattivo o a un laboratorio decisionale.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121110);--ink:light-dark(#171615,#f1eee8);--mut:light-dark(#5c5853,#aaa49b);--or:#e87722;--ord:light-dark(#b85410,#ff9a4d);--pan:light-dark(#f4f2ef,#1e1c1a);--line:light-dark(#dedad4,#34312d);--dark:#171615}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
+p{margin:0 0 .8em;max-width:68ch}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.w{max-width:1180px;margin:0 auto}
+.k{font-size:14px;font-weight:600;color:var(--ord);margin-bottom:6px}
+.note{font-size:13px;color:var(--mut)}
+button,select,input,textarea{font:inherit;font-size:16px}
+button{min-height:44px;border-radius:10px;border:0;padding:0 18px;font-weight:600;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,label:focus-within{outline:3px solid var(--or);outline-offset:2px}
+.btn{background:var(--or);color:#1a0d02}.btn:disabled{opacity:.45;cursor:not-allowed}
+.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--dark);color:#f4f1ec}
+.hero .hw{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,56px);color:#fff}
+.hero p{color:#d8d3cb}
+.big{font:800 clamp(64px,11vw,120px)/1 "Inter Tight",sans-serif;color:var(--or);margin:18px 0 4px}
+.hero .note{color:#a39d94}
+.hero svg{width:100%;max-height:440px}
+@media(max-width:720px){.hero .hw{grid-template-columns:1fr}.hero svg{max-height:260px}}
+</style>
+<header class="band hero">
+<div class="w" style="display:block"><style>.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}.top a{color:#f4f1ec;font-size:14px;font-weight:600;text-decoration:none;padding:8px 12px;border:1px solid #4a4642;border-radius:999px;min-height:36px}</style>
+<div class="top"><a href="index.html">← Le 10 tappe</a><a href="../en/02-1240.html" lang="en">English</a></div>
+<div class="hw">
+<div>
+<div class="k" style="color:var(--or)">Marketing Decision Lab · Tappa 02 · Il percorso di scelta</div>
+<h1>Dove si decide la scelta di una borraccia?</h1>
+<p>VÉRA vende borracce da quattordici anni. Nel 2026, per la prima volta, le vendite scendono. Leggi i dati, costruisci una proposta al posto del management e mettila alla prova con il consulente di ricerca.</p>
+<div class="big">52%</div>
+<p style="margin:0">delle ultime borracce è stato comprato in un negozio. Ma è lì che si decide?</p>
+<p class="note" style="margin-top:14px">VÉRA, le persone e tutti i dati sono simulati a fini didattici.</p>
+</div>
+<svg viewBox="0 0 320 440" role="img" aria-label="Illustrazione di una borraccia VÉRA in acciaio con fascia arancione">
+<defs>
+<linearGradient id="st" x1="0" x2="1"><stop offset="0" stop-color="#6d6a66"/><stop offset=".35" stop-color="#e9e6e1"/><stop offset=".6" stop-color="#b9b5af"/><stop offset="1" stop-color="#55524e"/></linearGradient>
+<linearGradient id="cp" x1="0" x2="1"><stop offset="0" stop-color="#1d1c1b"/><stop offset=".4" stop-color="#4a4744"/><stop offset="1" stop-color="#121110"/></linearGradient>
+</defs>
+<ellipse cx="170" cy="418" rx="110" ry="14" fill="#000" opacity=".45"/>
+<path d="M118 70h84v26c28 14 44 34 44 64v230c0 18-14 30-32 30H106c-18 0-32-12-32-30V160c0-30 16-50 44-64z" fill="url(#st)"/>
+<rect x="74" y="230" width="172" height="74" fill="#e87722"/>
+<rect x="74" y="230" width="34" height="74" fill="#000" opacity=".18"/>
+<rect x="212" y="230" width="34" height="74" fill="#000" opacity=".22"/>
+<text x="160" y="276" text-anchor="middle" font-family="Inter Tight,sans-serif" font-weight="800" font-size="30" fill="#1a0d02" letter-spacing="1">VÉRA</text>
+<rect x="112" y="22" width="96" height="52" rx="12" fill="url(#cp)"/>
+<rect x="136" y="8" width="48" height="20" rx="8" fill="#2c2a28"/>
+<path d="M98 120c-6 30-6 230 0 270" stroke="#fff" stroke-width="5" opacity=".45" fill="none" stroke-linecap="round"/>
+</svg>
+</div>
+</div>
+</header>
+
+<style>
+.steps{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.steps .w{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px)}
+.steps a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;background:var(--pan)}
+.steps a.off{opacity:.45;pointer-events:none}
+</style>
+<nav class="steps" aria-label="Fasi del caso"><div class="w" id="nav">
+<a href="#storia">La storia</a><a href="#dati">I dati</a><a href="#decisione">La tua decisione</a><a href="#rivelazione" id="n4" class="off">Ragiona con Luca</a><a href="#laboratorio">Le regole di scelta</a>
+</div></nav>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.cast div{background:var(--pan);border-radius:12px;padding:12px 14px}
+.cast b{display:block}.cast span{font-size:14px;color:var(--mut)}
+.prev{border-left:4px solid var(--or);padding:4px 0 4px 16px;margin:18px 0}
+</style>
+<section class="band" id="storia"><div class="w">
+<div class="k">La storia</div>
+<h2>Un’azienda solida che ha smesso di crescere</h2>
+<div class="two">
+<div>
+<p>Bologna, 2012. Elena Moretti e Andrea Rinaldi si chiedono perché sia più comodo comprare una bottiglia d’acqua che portarsela da casa. La loro risposta è Classic: acciaio, mezzo litro, chiusura ermetica, tappi e guarnizioni sostituibili. Poi arrivano Thermal, Active, la grande distribuzione, il sito, le forniture alle aziende.</p>
+<p>Tra il 2020 e il 2025 le vendite passano da 142.000 a 315.000 borracce. Nel 2026 scendono a 312.000. Quasi una borraccia su due passa dalla grande distribuzione, dove VÉRA non decide né il prezzo né lo scaffale.</p>
+<div class="prev"><b>Dove eravamo rimasti.</b> Il 12 gennaio Elena ha deciso di non toccare né prodotto né prezzo prima di capire. Marco ha scoperto che nei negozi del panel le vendite ai clienti crescono, mentre i distributori riducono le scorte. Resta la domanda vera: perché VÉRA non cresce?</div>
+</div>
+<div>
+<p><b>14 gennaio 2027.</b> Luca, il consulente di ricerca, presenta un’indagine su 600 persone. Elena è chiara:</p>
+<p style="font-size:19px;font-weight:500">«Per la primavera abbiamo il budget ordinario. Voglio una sola priorità: il momento del percorso di scelta su cui puntare. Poi un programma coerente di due o tre interventi per agire lì.»</p>
+<p class="note">Vincolo: nessun cambio di prezzo, nessun nuovo prodotto, nessun nuovo sistema digitale.</p>
+<div class="cast">
+<div><b>Elena</b><span>CEO e cofondatrice</span></div><div><b>Giulia</b><span>Marketing</span></div><div><b>Marco</b><span>Commerciale</span></div><div><b>Luca</b><span>Ricerca</span></div>
+</div>
+</div>
+</div>
+</div></section>
+
+<style>
+#dati{background:var(--pan)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;margin-top:18px}
+.card{background:var(--bg);border-radius:14px;padding:18px 18px 14px}
+.bar{margin:10px 0}
+.bar .l{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.bar .l b{font-variant-numeric:tabular-nums}
+.bar .t{height:10px;background:var(--line);border-radius:6px;margin-top:4px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--ink);border-radius:6px}
+.bar.hi .t i{background:var(--or)}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-top:22px}
+.people div{background:var(--bg);border-radius:14px;padding:14px 16px}
+.people b{font-family:"Inter Tight",sans-serif;font-size:18px}
+.people p{font-size:15px;margin:4px 0 0}
+</style>
+<section class="band" id="dati"><div class="w">
+<div class="k">I dati di Luca</div>
+<h2>Come arriva una borraccia nelle mani di chi la usa</h2>
+<p>Indagine VÉRA 2026. 480 persone hanno ricevuto una borraccia nuova negli ultimi 24 mesi. Attenzione alle basi: ogni percentuale è calcolata su un gruppo diverso.</p>
+<div class="grid3" id="charts"></div>
+<h3 style="margin-top:30px">Cinque modi di scegliere</h3>
+<div class="people" id="people"></div>
+<p class="note" style="margin-top:14px">Campione non probabilistico; profili esemplari, non singole interviste. Dati simulati.</p>
+</div></section>
+
+<style>
+.moments{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:14px 0 22px}
+.opt{display:flex;gap:10px;align-items:flex-start;background:var(--pan);border:2px solid transparent;border-radius:12px;padding:12px 14px;cursor:pointer;min-height:44px}
+.opt input{margin-top:4px;accent-color:var(--or);width:18px;height:18px;flex:none}
+.opt b{display:block}.opt span{font-size:14px;color:var(--mut)}
+.opt:has(input:checked){border-color:var(--or)}
+.opt:has(input:disabled:not(:checked)){opacity:.5}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px;margin:14px 0 22px}
+label.f{display:block;font-weight:600;margin:14px 0 6px}
+textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+#cnt{font-size:14px;color:var(--mut)}
+</style>
+<section class="band" id="decisione"><div class="w">
+<div class="k">La tua decisione</div>
+<h2>Una priorità, un programma</h2>
+<p>Nessun elenco di risposte giuste: costruisci una prima proposta e portala a Luca. Lui non ha la soluzione: ha i dati della ricerca, e con lui puoi verificarla, scoprire che cosa non si sa e cambiarla se serve.</p>
+<h3>1. Il momento su cui puntare</h3>
+<div class="moments" id="moments"></div>
+<h3>2. Il programma: da due a tre interventi</h3>
+<div class="picks" id="picks"></div>
+<label class="f" for="why">3. Il dato che giustifica la tua scelta</label>
+<textarea id="why" placeholder="Per esempio: il 63% di chi compra in negozio entra già con dei brand in mente…"></textarea>
+<label class="f" for="doubt">4. Il dato che ti farebbe cambiare idea</label>
+<textarea id="doubt" placeholder="Che cosa dovrebbe risultare per farti scegliere un altro momento?"></textarea>
+<div class="row"><button class="btn" id="go" disabled>Porta la proposta a Luca</button><button class="ghost" id="reset">Ricomincia</button><span id="cnt"></span></div>
+</div></section>
+
+<style>
+#rivelazione{background:var(--dark);color:#f4f1ec}
+#rivelazione h2{color:#fff}
+.rev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}
+.rev div{border-top:3px solid #4a4642;padding-top:12px}
+.rev div.o{border-color:var(--or)}
+.rev b{display:block;font:800 clamp(40px,7vw,72px)/1 "Inter Tight",sans-serif;color:#fff}
+.rev div.o b{color:var(--or)}
+.rev span{font-size:15px;color:#cfc9c0}
+@media(max-width:600px){.rev{grid-template-columns:1fr}}
+.verdict{background:#24211f;border-radius:14px;padding:18px 20px;margin-top:18px}
+.verdict h3{color:#fff}.verdict li{margin:6px 0;color:#e4dfd7}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--or);color:#1a0d02;margin-bottom:10px}
+.lock{opacity:.6;font-style:italic}
+#rivelazione .note{color:#a39d94}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;margin:18px 0}
+.qs button{text-align:left;background:#24211f;color:#f4f1ec;border:1px solid #3a3632;padding:12px 14px;height:auto;font-weight:500}
+.qs button[aria-pressed=true]{border-color:var(--or)}
+.ans{background:#24211f;border-left:4px solid var(--or);border-radius:10px;padding:14px 16px;margin:12px 0}
+.ans b.q{display:block;color:#fff;margin-bottom:6px}.ans p{color:#e4dfd7;margin:.3em 0}.ans .luca{color:#cfc9c0;font-style:italic}
+.ans .num{font:800 34px/1.1 "Inter Tight",sans-serif;color:var(--or)}
+
+</style>
+<section class="band" id="rivelazione"><div class="w">
+<div class="k" style="color:var(--or)">Ragiona con Luca</div>
+<h2>Quali domande faresti per mettere alla prova la tua proposta?</h2>
+<div id="revbody"><p class="lock">Si apre quando porti a Luca una prima proposta.</p></div>
+</div></section>
+
+<style>
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);margin-top:18px}
+@media(max-width:800px){.lab{grid-template-columns:1fr}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{background:var(--pan);color:var(--ink)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.sl{margin:12px 0}
+.sl label{display:flex;justify-content:space-between;font-weight:600;font-size:15px}
+input[type=range]{width:100%;accent-color:var(--or);height:32px}
+.chk{display:flex;gap:10px;align-items:center;margin-top:12px;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--or)}
+.score{margin:12px 0}
+.score .l{display:flex;justify-content:space-between;font-weight:600}
+.score .t{height:26px;background:var(--pan);border-radius:8px;overflow:hidden;margin-top:4px}
+.score .t i{display:block;height:100%;background:var(--mut);border-radius:8px;transition:width .3s}
+.score.win .t i{background:var(--or)}
+.score.out{opacity:.4}
+.att{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+.att th,.att td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right}
+.att th:first-child,.att td:first-child{text-align:left}
+.formula{background:var(--pan);border-radius:10px;padding:10px 14px;font-size:15px;margin-top:14px}
+</style>
+<section class="band" id="laboratorio"><div class="w">
+<div class="k">Laboratorio</div>
+<h2>Entrare nella lista non basta: conta come si sceglie</h2>
+<p>Stesse tre borracce, persone diverse. Cambia i pesi o prova una persona: con il modello multiattributo, una semplificazione didattica del modello di Fishbein, un difetto si compensa con un pregio. Con una soglia, no.</p>
+<div class="lab">
+<div>
+<div class="tabs" id="tabs"></div>
+<div id="sliders"></div>
+<label class="chk"><input type="checkbox" id="soglia"> Soglia: escludi chi ha una tenuta inferiore a 8</label>
+<div class="sl"><label for="vd"><span>E se VÉRA migliorasse il design?</span><span id="vdv"></span></label><input type="range" id="vd" min="5" max="9" step="1" value="5"></div>
+</div>
+<div>
+<div id="scores"></div>
+<div class="formula" id="formula"></div>
+<div class="scroll"><table class="att" id="att"></table></div>
+<p class="note" style="margin-top:10px">X e Y sono alternative fittizie. Valutazioni da 0 a 10, simulate.</p>
+</div>
+</div>
+</div></section>
+
+
+<footer class="band" style="padding-block:24px"><div class="w note">Marketing Decision Lab · caso VÉRA · tappa 02. Riferimenti: Court, Elzinga, Mulder, Vetvik, «The Consumer Decision Journey», McKinsey Quarterly, 2009; Fishbein e Ajzen, «Belief, Attitude, Intention, and Behavior», 1975. Azienda, persone e dati simulati.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const CH=[
+{t:'Come è arrivata l’ultima borraccia',b:'Base: 480 persone',r:[['Negozio di grande distribuzione',163,480],['Negozio specializzato',87,480],['Online',144,480],['Regalo o azienda',86,480]]},
+{t:'Tra chi ha comprato in negozio',b:'Base: 250 persone',r:[['Entrato con 1–3 brand in mente',158,250,1],['… e ha comprato uno di quelli',123,250],['Entrato senza un’idea precisa',92,250],['… e ha scelto per prezzo o promozione',38,250]]},
+{t:'Da dove nasce la lista',b:'Base: 276 persone con una lista. Nel 2025 l’AI era al 5%.',r:[['Consigli di amici e colleghi',105,276],['Prodotto visto usare da altri',75,276],['Ricerche online e recensioni',66,276],['Risposte di un assistente AI',30,276,1]]},
+{t:'VÉRA nel percorso',b:'Basi diverse: non sono le tappe di un imbuto',r:[['Conosce VÉRA, almeno di nome (su 600)',420,600],['Ha VÉRA in mente prima di comprare (su 276)',40,276,1],['Citata da assistenti AI (su 60 risposte)',4,60]]}];
+$('charts').innerHTML=CH.map(c=>`<div class="card"><h3>${c.t}</h3>${c.r.map(([l,n,d,h])=>`<div class="bar${h?' hi':''}"><div class="l"><span>${l}</span><b>${(n/d*100).toFixed(n/d<.2?1:0).replace('.',',')}%</b></div><div class="t"><i style="width:${n/d*100}%"></i></div></div>`).join('')}<p class="note">${c.b}</p></div>`).join('');
+const PP=[['Marta','Pendolare. Mette insieme praticità, aspetto e prezzo: un difetto si compensa con un pregio.'],['Paolo','Dopo una borraccia che gli ha bagnato lo zaino, esclude chi non garantisce la tenuta.'],['Sofia','Conta che cosa dice di lei. Ha scelto quella vista a una collega.'],['Davide','Chiede a un assistente AI una rosa di tre, poi controlla recensioni e schede.'],['Anna','Entrata al supermercato per altro, ha visto una borraccia in promozione e l’ha presa.']];
+$('people').innerHTML=PP.map(([n,t])=>`<div><b>${n}</b><p>${t}</p></div>`).join('');
+const MO=[['con','Considerazione iniziale','I brand che si hanno in mente prima di cercare'],['val','Valutazione','Confronti, consigli, recensioni, prove'],['acq','Acquisto','In negozio, online o in regalo'],['dop','Dopo l’acquisto','Uso, ricambi, passaparola']];
+const IN=[
+['i1','Far consigliare VÉRA da chi la usa','Occasioni e ragioni per parlarne con amici e colleghi',['con'],'f'],
+['i2','Rendere VÉRA riconoscibile quando è in uso','Un segno visibile che la fa notare a chi la vede',['con'],'f'],
+['i3','Recensioni verificabili su tenuta e ricambi','Prove concrete dove le persone controllano',['con','val'],'d'],
+['i4','Contenuti chiari per gli assistenti AI','Informazioni pubbliche e verificabili su cui l’AI risponde',['con'],'d'],
+['i5','Formare il personale dei negozi specializzati','Chi consiglia allo scaffale',['acq'],'f'],
+['i6','Espositore e materiali in grande distribuzione','Farsi notare da chi entra senza un’idea',['acq'],'f'],
+['i7','Promozioni in grande distribuzione','Sconti temporanei a scaffale',['acq'],'p'],
+['i8','Borracce regalo per aziende ed eventi','Arrivare a chi non sceglie da sé',['acq'],'f'],
+['i9','Assistenza e ricambi più facili da trovare','Rendere migliore l’esperienza dopo l’acquisto',['dop'],'f'],
+['i10','Ridisegnare la borraccia','Nuove forme e colori',['val'],'x'],
+['i11','Una nuova app per l’idratazione','Un servizio digitale dedicato',['dop'],'x']];
+$('moments').innerHTML=MO.map(([v,t,s])=>`<label class="opt"><input type="radio" name="mo" id="m_${v}" value="${v}"><span><b>${t}</b><span>${s}</span></span></label>`).join('');
+$('picks').innerHTML=IN.map(([id,t,s])=>`<label class="opt"><input type="checkbox" id="${id}" value="${id}"><span><b>${t}</b><span>${s}</span></span></label>`).join('');
+const P={marta:['Marta',[5,2,3],false],sofia:['Sofia',[2,6,2],false],paolo:['Paolo',[2,5,3],true]};
+const AT=[['Praticità',9,6,7],['Design',5,9,7],['Convenienza',8,5,7],['Tenuta',9,7,8]];
+let S={mo:'',pk:[],why:'',doubt:'',draft:false,first:null,q:[],done:false,per:'marta',w:[5,2,3],th:false,vd:5};
+const pick=()=>IN.filter(i=>S.pk.includes(i[0]));
+function syncForm(){
+ MO.forEach(([v])=>{const e=$('m_'+v);e.checked=S.mo===v;e.disabled=S.done});
+ $('go').textContent=S.draft?'Proposta aggiornata: torna da Luca':'Porta la proposta a Luca';
+ IN.forEach(([id])=>{const e=$(id);e.checked=S.pk.includes(id);e.disabled=S.done||(!e.checked&&S.pk.length>=3)});
+ $('why').value=S.why;$('doubt').value=S.doubt;$('why').disabled=$('doubt').disabled=S.done;
+ const ok=S.mo&&S.pk.length>=2&&S.why.trim();
+ $('go').disabled=S.done||!ok;
+ $('cnt').textContent=S.done?'Proposta finale confermata.':S.draft&&ok?'Luca ha la tua proposta: puoi ancora cambiarla.':(!S.mo?'Scegli un momento.':S.pk.length<2?`Interventi scelti: ${S.pk.length} di 2–3.`:!S.why.trim()?'Scrivi il dato che ti guida.':'Pronta da confermare.');
+}
+const QA=[
+['q1','Chi ha VÉRA tra i brand in mente, poi la sceglie?','18 su 40','45%, contro il 30% medio degli altri brand quando sono nella lista.','La base è piccola, 40 persone. Lo prenderei come un indizio: quando VÉRA viene considerata, se la cava bene.'],
+['q2','Chi conosce VÉRA, la mette nella lista?','150 su 190','delle persone con una lista conoscono VÉRA ma non ci pensano quando devono comprare.','Notorietà e considerazione non sono la stessa cosa. Il nome lo sanno; al momento giusto non viene in mente.'],
+['q3','Da dove arriva chi ha VÉRA in mente?','45% dai consigli','30% da una borraccia vista in uso, 20% da ricerche e recensioni, 5% dall’AI. Base: 40 persone.','Chi pensa a VÉRA ci arriva soprattutto da persone e oggetti visti. Quasi mai dall’AI: non so dire se è perché l’AI non la conosce o perché chi la usa non è chi usa l’AI.'],
+['q4','Chi entra in negozio senza idee, sceglie VÉRA?','8 su 92','cioè il 9%. Il 41% di questi clienti sceglie per prezzo o promozione.','Allo scaffale VÉRA vince poco, ma lì conta soprattutto lo sconto, che Elena ha escluso.'],
+['q5','Perché chi conosce VÉRA non ci pensa?','Non lo sappiamo','La ricerca non l’ha chiesto.','È la domanda più importante, e non ho la risposta. Potremmo fare qualche intervista in due settimane. Intanto la vostra proposta deve reggere anche senza saperlo.'],
+['q6','L’uso dell’AI continuerà a crescere così?','Due sole rilevazioni','5% delle liste nel 2025, 11% nel 2026.','Con due punti non si fa una tendenza. Possiamo dire che cresce, non quanto crescerà.'],
+['q7','I clienti di VÉRA sono soddisfatti?','Chiedete a Sara','Questi dati li ha l’assistenza clienti.','Non è il mio campo. Sara li porta alla prossima riunione: sono utili se pensate che il passaparola parta dal dopo acquisto.']];
+function reveal(){
+ const n4=$('n4');n4.classList.toggle('off',!S.draft);
+ if(!S.draft){$('revbody').innerHTML='<p class="lock">Si apre quando porti a Luca una prima proposta.</p>';return}
+ const mo=MO.find(m=>m[0]===S.mo)?.[1]||'nessun momento';
+ const asked=QA.filter(q=>S.q.includes(q[0]));
+ let h=`<p>La tua prima proposta: <b>${MO.find(m=>m[0]===S.first.mo)[1]}</b>, con ${S.first.pk.length} interventi. Luca non ti dice se è giusta: ti fa vedere che cosa dicono i dati. Scegli almeno due domande.</p>
+ <div class="qs">${QA.map(q=>`<button id="${q[0]}b" aria-pressed="${S.q.includes(q[0])}">${q[1]}</button>`).join('')}</div>`;
+ h+=asked.map(q=>`<div class="ans"><b class="q">${q[1]}</b><div class="num">${q[2]}</div><p>${q[3]}</p><p class="luca">Luca: «${q[4]}»</p></div>`).join('');
+ if(asked.length>=2&&!S.done)h+=`<p style="margin-top:18px">Vuoi cambiare qualcosa? Puoi rivedere momento e interventi nella sezione sopra. Quando sei convinto, conferma.</p><div class="row"><button class="ghost" id="back" style="color:#f4f1ec;border-color:#4a4642">Torna alla proposta</button><button class="btn" id="final">Conferma la proposta finale</button></div>`;
+ if(S.done){
+  const ch=S.first.mo!==S.mo||S.first.pk.join()!==S.pk.slice().sort().join();
+  const ps=pick(),out=ps.filter(p=>p[4]==='x'||p[4]==='p');
+  const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  h+=`<div class="verdict"><span class="tag">Da portare in aula</span><h3>La tua proposta finale: ${mo}</h3><ul>
+  <li><b>Interventi:</b> ${ps.map(p=>p[1]).join('; ')}.</li>
+  <li><b>Il dato che ti guida:</b> ${esc(S.why.trim())}</li>
+  ${S.doubt.trim()?`<li><b>Che cosa ti farebbe cambiare idea:</b> ${esc(S.doubt.trim())}</li>`:''}
+  <li><b>Domande a Luca:</b> ${asked.length}. ${ch?'Hai cambiato la proposta dopo averle fatte: in aula preparati a dire quale risposta ti ha convinto.':'Non hai cambiato la proposta: in aula preparati a dire quale risposta l’ha messa più alla prova.'}</li>
+  ${out.length?`<li>Rileggi il mandato di Elena: ${out.map(o=>'«'+o[1]+'»').join(' e ')} ci rientra?</li>`:''}
+  </ul><p class="note" style="margin-top:12px">Annota la proposta o fai uno screenshot: la discussione parte da qui. Non c’è una risposta unica: conta come la difendi.</p></div>`;
+ }
+ $('revbody').innerHTML=h;
+}
+function lab(){
+ $('tabs').innerHTML=Object.entries(P).map(([k,[n]])=>`<button id="t_${k}" aria-pressed="${S.per===k}">${n}</button>`).join('')+`<button id="t_libero" aria-pressed="${S.per==='libero'}">I miei pesi</button>`;
+ $('sliders').innerHTML=['Praticità','Design','Convenienza'].map((a,i)=>`<div class="sl"><label for="w${i}"><span>Peso di ${a.toLowerCase()}</span><span>${Math.round(S.w[i]/S.w.reduce((x,y)=>x+y,0)*100)}%</span></label><input type="range" id="w${i}" min="0" max="10" value="${S.w[i]}"></div>`).join('');
+ $('soglia').checked=S.th;$('vd').value=S.vd;$('vdv').textContent=S.vd;
+ const at=AT.map(r=>r.slice());at[1][1]=S.vd;
+ const tw=S.w.reduce((x,y)=>x+y,0)||1,ws=S.w.map(x=>x/tw);
+ const sc=['VÉRA','X','Y'].map((n,j)=>({n,v:ws.reduce((s,w,i)=>s+w*at[i][j+1],0),out:S.th&&at[3][j+1]<8}));
+ const best=sc.filter(s=>!s.out).sort((a,b)=>b.v-a.v)[0];
+ $('scores').innerHTML=sc.map(s=>`<div class="score${s===best?' win':''}${s.out?' out':''}"><div class="l"><span>${s.n}${s.out?' · esclusa dalla soglia':s===best?' · scelta':''}</span><span>${s.v.toFixed(1).replace('.',',')}</span></div><div class="t"><i style="width:${s.v*10}%"></i></div></div>`).join('');
+ const v=sc[0];$('formula').innerHTML=`VÉRA = ${ws.map((w,i)=>`${w.toFixed(2).replace('.',',')} × ${at[i][1]}`).join(' + ')} = <b>${v.v.toFixed(1).replace('.',',')}</b>`;
+ $('att').innerHTML=`<tr><th>Attributo</th><th>VÉRA</th><th>X</th><th>Y</th></tr>`+at.map(r=>`<tr><td>${r[0]}</td>${r.slice(1).map(x=>`<td>${x}</td>`).join('')}</tr>`).join('');
+}
+function all(){syncForm();reveal();lab()}
+document.addEventListener('change',e=>{const t=e.target;
+ if(t.name==='mo')S.mo=t.value;
+ else if(IN.some(i=>i[0]===t.id))S.pk=t.checked?[...S.pk,t.id]:S.pk.filter(x=>x!==t.id);
+ else if(t.id==='soglia'){S.th=t.checked;lab();return}
+ else return;syncForm()});
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.id==='why'||t.id==='doubt'){S[t.id]=t.value;syncForm()}
+ else if(/^w\d$/.test(t.id)){S.w[+t.id[1]]=+t.value;S.per='libero';lab();$(t.id).focus()}
+ else if(t.id==='vd'){S.vd=+t.value;lab();$('vd').focus()}});
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+ if(t.id==='go'){if(!S.draft){S.draft=true;S.first={mo:S.mo,pk:S.pk.slice().sort()}}all();$('rivelazione').scrollIntoView()}
+ else if(/^q\d+b$/.test(t.id)){const q=t.id.slice(0,-1);if(!S.q.includes(q))S.q=[...S.q,q];reveal()}
+ else if(t.id==='back'){$('decisione').scrollIntoView()}
+ else if(t.id==='final'){S.done=true;all();$('rivelazione').scrollIntoView()}
+ else if(t.id==='reset'){S={...S,mo:'',pk:[],why:'',doubt:'',draft:false,first:null,q:[],done:false};all()}
+ else if(t.id.startsWith('t_')){const k=t.id.slice(2);S.per=k;if(P[k]){S.w=P[k][1].slice();S.th=P[k][2]}lab()}});
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+const start=d=>{if(d&&d.w)S={...S,...d,q:d.q||[]};all()};
+h?.ready?h.ready(start):start(h?.data??{});
+}
+</script>
+</body>
+</html>
