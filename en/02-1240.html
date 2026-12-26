@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VÉRA, stage 02</title>
-<meta name="claude:search" content="Interactive marketing case on consumer behaviour: the story of VÉRA, a simulated water bottle company, the data from a survey and a decision to make. Students read the data, propose a priority and a programme, test it by asking the research consultant questions, try a multi-attribute choice simulator and bring a summary of their proposal to class. Orange and black page with a water bottle illustration, like an interactive business case or decision lab.">
+<meta name="claude:search" content="Interactive marketing case on consumer behaviour: the story of VÉRA, a simulated water bottle company, four choice profiles, perceived ratings of VÉRA and two alternatives, and the multi-attribute model with a threshold. Students reconstruct how each profile chooses, set a priority, discuss it with the company team and bring a summary to class. Orange and black page, like an interactive business case.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -16,60 +16,50 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-
 h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0 0 .4em}
 h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
 p{margin:0 0 .8em;max-width:68ch}
+a{color:var(--ord)}
 .band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
 .w{max-width:1180px;margin:0 auto}
 .k{font-size:14px;font-weight:600;color:var(--ord);margin-bottom:6px}
 .note{font-size:13px;color:var(--mut)}
 button,select,input,textarea{font:inherit;font-size:16px}
 button{min-height:44px;border-radius:10px;border:0;padding:0 18px;font-weight:600;cursor:pointer}
-button:focus-visible,input:focus-visible,textarea:focus-visible,label:focus-within{outline:3px solid var(--or);outline-offset:2px}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,label:focus-within{outline:3px solid var(--or);outline-offset:2px}
 .btn{background:var(--or);color:#1a0d02}.btn:disabled{opacity:.45;cursor:not-allowed}
 .ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body>
-
-<style>
+<body><style>
 .hero{background:var(--dark);color:#f4f1ec}
-.hero .hw{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero .hw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
 .hero h1{font-size:clamp(34px,5.4vw,56px);color:#fff}
 .hero p{color:#d8d3cb}
-.big{font:800 clamp(64px,11vw,120px)/1 "Inter Tight",sans-serif;color:var(--or);margin:18px 0 4px}
+.big{font:800 clamp(52px,8vw,96px)/1 "Inter Tight",sans-serif;color:var(--or);margin:18px 0 4px}
 .hero .note{color:#a39d94}
-.hero svg{width:100%;max-height:440px}
-@media(max-width:720px){.hero .hw{grid-template-columns:1fr}.hero svg{max-height:260px}}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.top a{color:#f4f1ec;font-size:14px;font-weight:600;text-decoration:none;padding:8px 12px;border:1px solid #4a4642;border-radius:999px}
+.ppl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ppl div{background:#24211f;border-radius:14px;padding:14px 16px}
+.ppl b{display:block;color:#fff;font:700 18px/1.2 "Inter Tight",sans-serif;margin-bottom:4px}
+.ppl span{font-size:14px;color:#d8d3cb}
+.lvl{display:inline-block;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;background:#2c2926;color:#f4f1ec;margin-top:10px}
+@media(max-width:720px){.hero .hw{grid-template-columns:1fr}}
+@media(max-width:420px){.ppl{grid-template-columns:1fr}}
 </style>
-<header class="band hero">
-<div class="w" style="display:block"><style>.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}.top a{color:#f4f1ec;font-size:14px;font-weight:600;text-decoration:none;padding:8px 12px;border:1px solid #4a4642;border-radius:999px;min-height:36px}</style>
+<header class="band hero"><div class="w">
 <div class="top"><a href="index.html">← The 10 stages</a><a href="../it/02-1240.html" lang="it">Italiano</a></div>
 <div class="hw">
 <div>
-<div class="k" style="color:var(--or)">Marketing Decision Lab · Stage 02 · The decision journey</div>
-<h1>Where is the choice of a water bottle made?</h1>
-<p>VÉRA has been selling water bottles for fourteen years. In 2026, for the first time, sales fall. Read the data, build a proposal in management’s place and test it with the research consultant.</p>
-<div class="big">52%</div>
-<p style="margin:0">of the most recent bottles were bought in a shop. But is that where the choice is made?</p>
+<div class="k" style="color:var(--or)">Marketing Decision Lab · Stage 02 · Consumer behaviour</div>
+<h1>Who chooses VÉRA, and why?</h1>
+<p>Luca presents the research collected in 2026: four ways of choosing a bottle. Reconstruct how each one chooses, then give Elena VÉRA’s priority and test it with the team.</p>
+<div class="big">600</div>
+<p style="margin:0">people answered Luca’s survey. Here are four ways of choosing.</p>
 <p class="note" style="margin-top:14px">VÉRA, its people and all data are simulated for teaching purposes.</p>
 </div>
-<svg viewBox="0 0 320 440" role="img" aria-label="Illustration of a steel VÉRA water bottle with an orange band">
-<defs>
-<linearGradient id="st" x1="0" x2="1"><stop offset="0" stop-color="#6d6a66"/><stop offset=".35" stop-color="#e9e6e1"/><stop offset=".6" stop-color="#b9b5af"/><stop offset="1" stop-color="#55524e"/></linearGradient>
-<linearGradient id="cp" x1="0" x2="1"><stop offset="0" stop-color="#1d1c1b"/><stop offset=".4" stop-color="#4a4744"/><stop offset="1" stop-color="#121110"/></linearGradient>
-</defs>
-<ellipse cx="170" cy="418" rx="110" ry="14" fill="#000" opacity=".45"/>
-<path d="M118 70h84v26c28 14 44 34 44 64v230c0 18-14 30-32 30H106c-18 0-32-12-32-30V160c0-30 16-50 44-64z" fill="url(#st)"/>
-<rect x="74" y="230" width="172" height="74" fill="#e87722"/>
-<rect x="74" y="230" width="34" height="74" fill="#000" opacity=".18"/>
-<rect x="212" y="230" width="34" height="74" fill="#000" opacity=".22"/>
-<text x="160" y="276" text-anchor="middle" font-family="Inter Tight,sans-serif" font-weight="800" font-size="30" fill="#1a0d02" letter-spacing="1">VÉRA</text>
-<rect x="112" y="22" width="96" height="52" rx="12" fill="url(#cp)"/>
-<rect x="136" y="8" width="48" height="20" rx="8" fill="#2c2a28"/>
-<path d="M98 120c-6 30-6 230 0 270" stroke="#fff" stroke-width="5" opacity=".45" fill="none" stroke-linecap="round"/>
-</svg>
+<div class="ppl" id="ppl" aria-label="The four choice profiles"></div>
 </div>
-</div>
-</header>
+</div></header>
 
 <style>
 .steps{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -77,174 +67,149 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,label:focus-with
 .steps a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;background:var(--pan)}
 .steps a.off{opacity:.45;pointer-events:none}
 </style>
-<nav class="steps" aria-label="Case steps"><div class="w" id="nav">
-<a href="#storia">The story</a><a href="#dati">The data</a><a href="#decisione">Your decision</a><a href="#rivelazione" id="n4" class="off">Think it through with Luca</a><a href="#laboratorio">Choice rules</a>
+<nav class="steps" aria-label="Case steps"><div class="w">
+<a href="#storia">The story</a><a href="#dati">Luca’s data</a><a href="#calcolo">The calculation</a><a href="#decisione">Your decision</a><a href="#luca" id="n4" class="off">Think it through with the team</a>
 </div></nav>
 
 <style>
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
-.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin-top:12px}
 .cast div{background:var(--pan);border-radius:12px;padding:12px 14px}
 .cast b{display:block}.cast span{font-size:14px;color:var(--mut)}
-.prev{border-left:4px solid var(--or);padding:4px 0 4px 16px;margin:18px 0}
+.quote{font-size:19px;font-weight:500}
+.prev{background:var(--pan);border-radius:12px;padding:12px 14px;font-size:15px}
 </style>
 <section class="band" id="storia"><div class="w">
 <div class="k">The story</div>
-<h2>A solid company that has stopped growing</h2>
+<h2>Before choosing whom to target</h2>
 <div class="two">
 <div>
-<p>Bologna, 2012. Elena Moretti and Andrea Rinaldi wonder why it is easier to buy a bottle of water than to bring one from home. Their answer is Classic: steel, half a litre, airtight seal, replaceable caps and gaskets. Then come Thermal, Active, the supermarket chains, the website and corporate supplies.</p>
-<p>Between 2020 and 2025 sales grow from 142,000 to 315,000 bottles. In 2026 they fall to 312,000. Almost one bottle in two is sold through large retail chains, where VÉRA controls neither the price nor the shelf.</p>
-<div class="prev"><b>Where we left off.</b> On 12 January Elena decided not to touch product or price before understanding more. Marco found that in the panel shops sales to customers are growing, while distributors are cutting their stock. The real question remains: why is VÉRA not growing?</div>
+<p class="prev"><b>Where we left off.</b> On 12 January Elena chose two forces to study, habits and pressure on budgets, and recognised a company that grew as product-oriented. She asked Luca to present the research collected in 2026.</p>
+<p>Luca ran 12 exploratory interviews and an online survey of 600 adults who own a bottle or considered buying one in the last 12 months. He followed the two leads from the PESTEL: the occasions when a bottle is used, outside the home, at work, in sport, and the weight of price when budgets are tight. From the interviews he drew four profiles: they are not real people but ways of choosing.</p>
+<p>He asked them to rate VÉRA and two alternatives, X and Y, on practicality, design, value for money and leak-proofing. These are perceived ratings: they say how people see the bottles, not how they are made.</p>
 </div>
 <div>
-<p><b>14 January 2027.</b> Luca, the research consultant, presents a survey of 600 people. Elena is clear:</p>
-<p style="font-size:19px;font-weight:500">“For the spring we have the ordinary budget. I want one priority: the moment of the decision journey we focus on. Then a coherent programme of two or three actions to work on it. In June the board will want to see a signal.”</p>
-<p class="note">Constraint: no price changes, no new products, no new digital systems.</p>
-<div class="cast">
-<div><b>Elena</b><span>CEO and co-founder</span></div><div><b>Giulia</b><span>Marketing</span></div><div><b>Marco</b><span>Sales</span></div><div><b>Luca</b><span>Research</span></div>
-</div>
+<p><b>14 January 2027.</b> Elena opens the meeting:</p>
+<p class="quote">“Before deciding whom to target I want to understand how people choose a bottle, and where VÉRA loses. Tell me what our priority is, and how we will know we got it right.”</p>
+<p class="note">Constraints: no new products, no price changes.</p>
+<div class="cast" id="cast"></div>
 </div>
 </div>
 </div></section>
 
 <style>
 #dati{background:var(--pan)}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;margin-top:18px}
-.card{background:var(--bg);border-radius:14px;padding:18px 18px 14px}
-.bar{margin:10px 0}
-.bar .l{display:flex;justify-content:space-between;gap:10px;font-size:14px}
-.bar .l b{font-variant-numeric:tabular-nums}
-.bar .t{height:10px;background:var(--line);border-radius:6px;margin-top:4px;overflow:hidden}
-.bar .t i{display:block;height:100%;background:var(--ink);border-radius:6px}
-.bar.hi .t i{background:var(--or)}
-.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-top:22px}
-.people div{background:var(--bg);border-radius:14px;padding:14px 16px}
-.people b{font-family:"Inter Tight",sans-serif;font-size:18px}
-.people p{font-size:15px;margin:4px 0 0}
+.scroll{overflow-x:auto}
+.tp{width:100%;border-collapse:collapse;background:var(--bg);border-radius:12px;overflow:hidden;font-size:15px;margin-top:14px}
+.tp th,.tp td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tp td.n,.tp th.n{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
 .other{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:14px}
 .other div{background:var(--bg);border-radius:14px;padding:14px 16px}
 .other span{font-size:13px;font-weight:600;color:var(--mut)}
 .other b{display:block;font:800 30px/1.15 "Inter Tight",sans-serif;margin:4px 0}
 .other p{font-size:15px;margin:0}
+.cj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin-top:12px}
+.cj div{background:var(--bg);border-radius:14px;padding:14px 16px}.cj b{display:block;margin-bottom:6px}
+.cj ol{margin:0;padding-left:18px;font-size:15px}.cj li{margin:3px 0}.cj li span{display:block;font-size:12px;font-weight:700;color:var(--mut)}
+.orx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:12px}
+.orx h4{margin:0 0 8px;font-size:15px}.orx .r{margin:6px 0}.orx .l{display:flex;justify-content:space-between;font-size:14px;gap:8px}
+.orx .t{height:10px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:3px}.orx .t i{display:block;height:100%;background:var(--or);border-radius:4px}
+@media(max-width:620px){.orx{grid-template-columns:1fr}}
 </style>
 <section class="band" id="dati"><div class="w">
 <div class="k">Luca’s data</div>
-<h2>How a bottle reaches the person who uses it</h2>
-<p>VÉRA survey 2026. 480 people received a new bottle in the last 24 months. Watch the bases: each percentage is calculated on a different group.</p>
-<div class="grid3" id="charts"></div>
-<h3 style="margin-top:30px">Five ways of choosing</h3>
-<div class="people" id="people"></div>
-<p class="note" style="margin-top:14px">Non-probability sample; illustrative profiles, not individual interviews. Simulated data.</p>
+<h2>How people see VÉRA and the alternatives</h2>
+<p>Ratings go from 0 to 10. X and Y are fictional alternatives.</p>
+<h3 style="margin-top:22px">Perceived ratings</h3>
+<div class="scroll"><table class="tp" id="at"></table></div>
+<h3 style="margin-top:26px">How much each attribute matters to each person</h3>
+<div class="scroll"><table class="tp" id="wt"></table></div>
+<p style="margin-top:8px">Davide’s weights were not measured.</p>
+<p class="note" style="margin-top:8px">Non-probability sample, not representative of the market. The profiles are teaching vignettes, not single interviews. Simulated data.</p>
+<h3 style="margin-top:30px">Each person’s journey</h3>
+<div class="cj" id="cj"></div>
+<h3 style="margin-top:30px">Where choice starts, and where people compare</h3>
+<div class="orx" id="orx"></div>
+<p class="note" style="margin-top:8px">Same survey, 600 people. The first list covers the first bottle considered by all respondents, the second the first encounter with VÉRA of people who know it, the third the main source of people who compare before buying. One answer per person. Simulated data.</p>
+
 <h3 style="margin-top:30px">On the meeting table</h3>
 <div class="other" id="other"></div>
-<p class="note" style="margin-top:14px">The other data brought to the meeting. Not all of it matters for the decision. Simulated data.</p>
+<p class="note" style="margin-top:14px">The other data brought to the meeting. Not all of it matters for the decision. VÉRA data simulated; competitor prices taken from official websites in December 2026.</p>
 </div></section>
 
 <style>
-.moments{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:14px 0 22px}
+.fx{background:var(--pan);border-radius:14px;padding:14px 16px;margin-top:14px;font-size:16px}
+.sc input{width:3.6em;min-height:40px;border:1px solid var(--line);border-radius:8px;padding:0 6px;background:var(--bg);color:var(--ink);font-size:16px}
+.sc .ok{color:var(--ord);font-weight:700}.sc .ko{color:#b3261e;font-weight:600;font-size:14px}
+.adv{margin-top:16px;border:2px solid var(--or);border-radius:16px;padding:16px 18px}
+</style>
+<section class="band" id="calcolo"><div class="w">
+<div class="k">The calculation</div>
+<h2>Each bottle’s score</h2>
+<p>With the multi-attribute model each bottle gets a score: the sum of its ratings, each multiplied by the weight the person gives it.</p>
+<div class="fx"><b>Score</b> = practicality weight × practicality + design weight × design + value weight × value. For example, Marta with VÉRA: 0.5 × 9 + 0.2 × 5 + 0.3 × 8 = 7.9.</div>
+<div id="scbox"></div>
+<p class="note" style="margin-top:10px">The weighted sum is a teaching version, not the original formulation of Fishbein’s model.</p>
+</div></section>
+
+<style>
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin:14px 0 22px}
 .opt{display:flex;gap:10px;align-items:flex-start;background:var(--pan);border:2px solid transparent;border-radius:12px;padding:12px 14px;cursor:pointer;min-height:44px}
 .opt input{margin-top:4px;accent-color:var(--or);width:18px;height:18px;flex:none}
 .opt b{display:block}.opt span{font-size:14px;color:var(--mut)}
 .opt:has(input:checked){border-color:var(--or)}
-.opt:has(input:disabled:not(:checked)){opacity:.5}
-.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px;margin:14px 0 22px}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 18px}
+.who div{background:var(--pan);border-radius:12px;padding:12px 14px}
+.who label{display:block;font-weight:700;margin-bottom:6px}
+.who select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:var(--bg);color:var(--ink);font-size:16px}
+@media(max-width:620px){.who{grid-template-columns:1fr}}
 label.f{display:block;font-weight:600;margin:14px 0 6px}
 textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink)}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
 #cnt{flex-basis:100%;order:-1;font-size:15px;font-weight:600;color:var(--ord)}
-.ownbox{display:none;background:var(--pan);border-radius:12px;padding:4px 14px 14px;margin:-8px 0 22px}.ownbox.on{display:block}
-.ownbox input{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--bg);color:var(--ink)}
 </style>
 <section class="band" id="decisione"><div class="w">
 <div class="k">Your decision</div>
-<h2>One priority, one programme</h2>
-<p>There is no list of right answers: build a first proposal and take it to Luca. He does not have the solution: he has the research data, and he finds a weak point in every proposal. With him you can test it, find out what is not known and change it if needed.</p>
-<h3>1. The moment to focus on</h3>
-<div class="moments" id="moments"></div>
-<h3>2. The programme: two or three actions</h3>
+<h2>How they choose, and what VÉRA does</h2>
+<p>First reconstruct each person’s choice, then set the priority. The team answers both, each from their own point of view: sometimes with an objection, sometimes with an OK.</p>
+<h3>1. Which bottle does each person choose?</h3>
+<div class="who" id="who"></div>
+<label class="f" for="expl">2. Explain in your own words how you reconstructed the three choices.</label>
+<textarea id="expl" data-min="30" placeholder="For each one: what decided the choice?"></textarea>
+<h3 style="margin-top:22px">3. VÉRA’s priority</h3>
 <div class="picks" id="picks"></div>
-<div id="ownbox" class="ownbox"><label class="f" for="own">Your action</label><input id="own" type="text" maxlength="160" placeholder="What VÉRA would do, in one sentence"><label class="f" for="ownm">How would you measure it?</label><input id="ownm" type="text" maxlength="160" placeholder="Which number you would watch, and when"></div>
-<label class="f" for="why">3. The data point that justifies your choice</label>
-<textarea id="why" placeholder="For example: 63% of in-store buyers walk in with brands already in mind…"></textarea>
-<label class="f" for="doubt">4. The data point that would change your mind</label>
-<textarea id="doubt" placeholder="What would have to be true for you to choose another moment?"></textarea>
-<div class="row"><button class="btn" id="go" disabled>Take the proposal to Luca</button><button class="ghost" id="reset">Start again</button><span id="cnt"></span></div>
+<label class="f" for="why">4. The data that justifies your choice</label>
+<textarea id="why" placeholder="For example: the weight of design for Sofia…"></textarea>
+<label class="f" for="ver">5. How would you know, by June, that you got it right?</label>
+<textarea id="ver" placeholder="What would you measure, and what would tell you that you were wrong?"></textarea>
+<label class="f" for="doubt">6. The excluded priority that convinces you most</label>
+<textarea id="doubt" placeholder="Which one did you leave out reluctantly, and why?"></textarea>
+<div class="row"><button class="btn" id="go" disabled>Take the proposal to the team</button><button class="ghost" id="reset">Start again</button><span id="cnt"></span></div>
 </div></section>
 
 <style>
-#rivelazione{background:var(--dark);color:#f4f1ec}
-#rivelazione h2{color:#fff}
-.rev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}
-.rev div{border-top:3px solid #4a4642;padding-top:12px}
-.rev div.o{border-color:var(--or)}
-.rev b{display:block;font:800 clamp(40px,7vw,72px)/1 "Inter Tight",sans-serif;color:#fff}
-.rev div.o b{color:var(--or)}
-.rev span{font-size:15px;color:#cfc9c0}
-@media(max-width:600px){.rev{grid-template-columns:1fr}}
-.verdict{background:#24211f;border-radius:14px;padding:18px 20px;margin-top:18px}
-.verdict h3{color:#fff}.verdict li{margin:6px 0;color:#e4dfd7}
-.tag{display:inline-block;font-size:14px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--or);color:#1a0d02;margin-bottom:10px}
+#luca{background:var(--dark);color:#f4f1ec}
+#luca h2{color:#fff}
+#luca .note{color:#a39d94}
 .lock{opacity:.6;font-style:italic}
-#rivelazione .note{color:#a39d94}
+.crit{background:#24211f;border-radius:14px;padding:16px 18px;margin:16px 0}.crit h3{color:#fff}.crit li{margin:6px 0;color:#e4dfd7}
 .qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;margin:18px 0}
 .qs button{text-align:left;background:#24211f;color:#f4f1ec;border:1px solid #3a3632;padding:12px 14px;height:auto;font-weight:500}
 .qs button[aria-pressed=true]{border-color:var(--or)}.qs button:disabled{opacity:.4;cursor:not-allowed}
 .ans{background:#24211f;border-left:4px solid var(--or);border-radius:10px;padding:14px 16px;margin:12px 0}
 .ans b.q{display:block;color:#fff;margin-bottom:6px}.ans p{color:#e4dfd7;margin:.3em 0}.ans .luca{color:#cfc9c0;font-style:italic}
-.crit{background:#24211f;border-radius:14px;padding:16px 18px;margin:16px 0}.crit h3{color:#fff}.crit .cm{font-size:18px;color:#fff}.crit li{margin:6px 0;color:#e4dfd7}
 .ans .num{font:800 34px/1.1 "Inter Tight",sans-serif;color:var(--or)}
-
+.verdict{background:#24211f;border-radius:14px;padding:18px 20px;margin-top:18px}
+.verdict h3{color:#fff}.verdict li{margin:6px 0;color:#e4dfd7}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--or);color:#1a0d02;margin-bottom:10px}
+#luca label.f{color:#fff}
 </style>
-<section class="band" id="rivelazione"><div class="w">
-<div class="k" style="color:var(--or)">Think it through with Luca</div>
-<h2>Which questions would you ask to test your proposal?</h2>
-<div id="revbody"><p class="lock">Opens when you take a first proposal to Luca.</p></div>
+<section class="band" id="luca"><div class="w">
+<div class="k" style="color:var(--or)">Think it through with the team</div>
+<h2>What does the team think?</h2>
+<div id="lbody"><p class="lock">Opens when you take a first proposal to the team.</p></div>
 </div></section>
-
-<style>
-.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);margin-top:18px}
-@media(max-width:800px){.lab{grid-template-columns:1fr}}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-.tabs button{background:var(--pan);color:var(--ink)}
-.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.sl{margin:12px 0}
-.sl label{display:flex;justify-content:space-between;font-weight:600;font-size:15px}
-input[type=range]{width:100%;accent-color:var(--or);height:32px}
-.chk{display:flex;gap:10px;align-items:center;margin-top:12px;min-height:44px}
-.chk input{width:20px;height:20px;accent-color:var(--or)}
-.score{margin:12px 0}
-.score .l{display:flex;justify-content:space-between;font-weight:600}
-.score .t{height:26px;background:var(--pan);border-radius:8px;overflow:hidden;margin-top:4px}
-.score .t i{display:block;height:100%;background:var(--mut);border-radius:8px;transition:width .3s}
-.score.win .t i{background:var(--or)}
-.score.out{opacity:.4}
-.att{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
-.att th,.att td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right}
-.att th:first-child,.att td:first-child{text-align:left}
-.formula{background:var(--pan);border-radius:10px;padding:10px 14px;font-size:15px;margin-top:14px}
-</style>
-<section class="band" id="laboratorio"><div class="w">
-<div class="k">Lab</div>
-<h2>Getting on the list is not enough: how people choose matters</h2>
-<p>Same three bottles, different people. Change the weights or try a person: in the multi-attribute model, a teaching simplification of Fishbein’s model, a weakness can be offset by a strength. With a threshold, it cannot.</p>
-<div class="lab">
-<div>
-<div class="tabs" id="tabs"></div>
-<div id="sliders"></div>
-<label class="chk"><input type="checkbox" id="soglia"> Threshold: exclude bottles with leak-proofing below 8</label>
-<div class="sl"><label for="vd"><span>What if VÉRA improved its design?</span><span id="vdv"></span></label><input type="range" id="vd" min="5" max="9" step="1" value="5"></div>
-</div>
-<div>
-<div id="scores"></div>
-<div class="formula" id="formula"></div>
-<div class="scroll"><table class="att" id="att"></table></div>
-<p class="note" style="margin-top:10px">X and Y are fictitious alternatives. Ratings from 0 to 10, simulated.</p>
-</div>
-</div>
-</div></section>
-
 
 <style>
 #stampa{background:var(--pan)}
@@ -255,140 +220,89 @@ input[type=range]{width:100%;accent-color:var(--or);height:32px}
 </style>
 <section class="band" id="stampa"><div class="w">
 <h3>Printable version</h3>
-<p>VÉRA’s dossier and story as PDFs, for anyone who prefers paper. They contain no solutions. Available in Italian.</p>
+<p>The stage dossier and VÉRA’s story as PDFs, for anyone who prefers paper. They contain no solutions. Available in Italian.</p>
 <div class="dl"><a href="../it/02-1240-student-pack.pdf" download="VERA_02_Student_Pack.pdf" data-dl>Student Pack<span>Dossier · PDF in Italian</span></a><a href="../it/02-1240-company-story.pdf" download="VERA_02_Company_Story.pdf" data-dl>Company Story<span>VÉRA’s story · PDF in Italian</span></a></div>
 <div id="dlmsg" role="status"></div>
 </div></section>
 
-<footer class="band" style="padding-block:24px"><div class="w note">Marketing Decision Lab · VÉRA case · stage 02. References: Court, Elzinga, Mulder, Vetvik, “The Consumer Decision Journey”, McKinsey Quarterly, 2009; Fishbein and Ajzen, “Belief, Attitude, Intention, and Behavior”, 1975. Company, people and data are simulated.</div></footer>
+<footer class="band" style="padding-block:24px"><div class="w note">Marketing Decision Lab · VÉRA case · stage 02. References: Fishbein and Ajzen, “Belief, Attitude, Intention, and Behavior”, 1975; Court, Elzinga, Mulder and Vetvik, “The Consumer Decision Journey”, McKinsey Quarterly, 2009. Company, people and data simulated.</div></footer>
 
 <script>
 {
 const $=id=>document.getElementById(id);
-const CH=[
-{t:'How the latest bottle arrived',b:'Base: 480 people',r:[['Large retail chain',163,480],['Specialist shop',87,480],['Online',144,480],['Gift or employer',86,480]]},
-{t:'Among in-store buyers',b:'Base: 250 people',r:[['Walked in with 1–3 brands in mind',158,250,1],['… and bought one of them',123,250],['Walked in with no clear idea',92,250],['… and chose on price or promotion',38,250]]},
-{t:'Where the list comes from',b:'Base: 276 people with a list. In 2025 AI was at 5%.',r:[['Advice from friends and colleagues',105,276],['Product seen in use by others',75,276],['Online searches and reviews',66,276],['Answers from an AI assistant',30,276,1]]},
-{t:'VÉRA along the journey',b:'Different bases: these are not stages of a funnel',r:[['Knows VÉRA, at least by name (of 600)',420,600],['Has VÉRA in mind before buying (of 276)',40,276,1],['Mentioned by AI assistants (of 60 answers)',4,60]]}];
-$('charts').innerHTML=CH.map(c=>`<div class="card"><h3>${c.t}</h3>${c.r.map(([l,n,d,h])=>`<div class="bar${h?' hi':''}"><div class="l"><span>${l}</span><b>${(n/d*100).toFixed(n/d<.2?1:0)}%</b></div><div class="t"><i style="width:${n/d*100}%"></i></div></div>`).join('')}<p class="note">${c.b}</p></div>`).join('');
-const PP=[['Marta','Commuter. Weighs practicality, looks and price together: a weakness can be offset by a strength.'],['Paolo','After a bottle soaked his backpack, he rules out any that cannot guarantee it will not leak.'],['Sofia','What it says about her matters. She chose the one she saw a colleague using.'],['Davide','Asks an AI assistant for a shortlist of three, then checks reviews and product pages.'],['Anna','Went into the supermarket for something else, saw a bottle on promotion and took it.']];
-const OT=[["Marco · Sales", "+18%", "VÉRA sales in the 12 large-retail stores with the trial display, autumn 2025, against +3% in the others. The distributor proposes rolling it out to all 160 stores: it would cost 60% of the spring budget."], ["Giulia · Marketing", "12–18 months", "The time it took, in two similar companies Giulia knows, for word of mouth to start moving sales."], ["Luca · Research", "3.9 of 5", "VÉRA’s average rating across 380 online reviews, against 4.4 for the category average. Many negative reviews mention leaks from the cap."], ["Giulia · Marketing", "18,400", "VÉRA’s Instagram followers, +9% in 2026, with an engagement rate of 2.1%."], ["Luca · Research", "67%", "Of respondents say sustainability matters when choosing a bottle."], ["Luca · Research", "1.6 litres", "The water drunk on average each day by bottle users. The favourite colour is black, chosen by 34%."]];
-$('other').innerHTML=OT.map(([w,n,t])=>`<div><span>${w}</span><b>${n}</b><p>${t}</p></div>`).join('');
-$('people').innerHTML=PP.map(([n,t])=>`<div><b>${n}</b><p>${t}</p></div>`).join('');
-const MO=[['con','Initial consideration','The brands people have in mind before looking'],['val','Evaluation','Comparisons, advice, reviews, trials'],['acq','Purchase','In store, online or as a gift'],['dop','After purchase','Use, spare parts, word of mouth']];
-const IN=[
-['i1','Get users to recommend VÉRA','Occasions and reasons to talk about it with friends and colleagues',['con'],'f'],
-['i2','Make VÉRA recognisable when in use','A visible sign that gets it noticed by people who see it',['con'],'f'],
-['i3','Verifiable reviews on leak-proofing and spare parts','Concrete proof where people check',['con','val'],'d'],
-['i4','Clear content for AI assistants','Public, verifiable information that AI answers draw on',['con'],'d'],
-['i5','Train staff in specialist shops','The people who advise at the shelf',['acq'],'f'],
-['i6','Roll the display out to all 160 distributor stores','The distributor’s proposal, after the autumn trial',['acq'],'f'],
-['i12','A social media campaign for VÉRA','More content and sponsored posts on Instagram',['con'],'d'],
-['i13','Respond to the negative reviews about the cap','Explain what has changed, where people read',['val'],'d'],
-['i14','An action of your own','An idea that is not on the list',['con','val','acq','dop'],'o'],
-['i7','Promotions in large retail','Temporary shelf discounts',['acq'],'p'],
-['i8','Gift bottles for companies and events','Reach people who do not choose for themselves',['acq'],'f'],
-['i9','Easier-to-find support and spare parts','Improve the experience after purchase',['dop'],'f'],
-['i10','Redesign the bottle','New shapes and colours',['val'],'x'],
-['i11','A new hydration app','A dedicated digital service',['dop'],'x']];
-$('moments').innerHTML=MO.map(([v,t,s])=>`<label class="opt"><input type="radio" name="mo" id="m_${v}" value="${v}"><span><b>${t}</b><span>${s}</span></span></label>`).join('');
-$('picks').innerHTML=IN.map(([id,t,s])=>`<label class="opt"><input type="checkbox" id="${id}" value="${id}"><span><b>${t}</b><span>${s}</span></span></label>`).join('');
-const P={marta:['Marta',[5,2,3],false],sofia:['Sofia',[2,6,2],false],paolo:['Paolo',[2,5,3],true]};
-const AT=[['Practicality',9,6,7],['Design',5,9,7],['Value for money',8,5,7],['Leak-proofing',9,7,8]];
-let S={mo:'',pk:[],why:'',doubt:'',own:'',ownm:'',reply:'',sent:null,draft:false,first:null,q:[],done:false,per:'marta',w:[5,2,3],th:false,vd:5};
-const pick=()=>IN.filter(i=>S.pk.includes(i[0]));
+const D={"PP": [["Marta", "Commuter. Weighs practicality, design and value for money, each with its own weight."], ["Paolo", "A bottle once soaked his backpack. He wants leak-proofing of at least 8 out of 10; among those he accepts, he uses his weights."], ["Sofia", "Design and social meaning matter more than value for money. She accepts trade-offs."], ["Davide", "Starts from a shortlist suggested by an AI assistant, then checks reviews and product sheets. The final decision is his."]], "cast": [["Elena", "CEO and co-founder"], ["Luca", "Research"], ["Giulia", "Marketing"], ["Marco", "Sales"], ["Andrea", "Product"], ["Sara", "Customer service and parts"]], "ath": ["Attribute", "VÉRA", "X", "Y"], "AT": [["Practicality", "9", "6", "7"], ["Design", "5", "9", "7"], ["Perceived value for money", "8", "5", "7"], ["Leak-proofing", "9", "7", "8"]], "wth": ["Person", "Practicality", "Design", "Value"], "WT": [["Marta", "0.5", "0.2", "0.3"], ["Sofia", "0.2", "0.6", "0.2"], ["Paolo", "0.2", "0.5", "0.3"], ["Davide", "—", "—", "—"]], "ot": [["Luca · Research", "22%", "Rule out a bottle if leak-proofing is not guaranteed: 132 people out of 600."], ["Luca · Research", "42%", "Name price as an important criterion: 252 people out of 600."], ["Luca · Research", "34%", "Name price as a non-negotiable limit: 204 people out of 600."], ["Marco · Sales", "€12.99", "Quechua’s 500 ml insulated bottle. VÉRA’s Thermal costs €22.90."], ["Andrea · Product", "€124.99", "BRITA’s filtering bottle, with an app that tracks how much you drink."]], "SC": {"marta": {"vera": 7.9, "x": 6.3, "y": 7.0}, "sofia": {"vera": 6.4, "x": 7.6, "y": 7.0}, "paolo": {"vera": 6.7, "x": 7.2, "y": 7.0}}, "OK": {"marta": "vera", "sofia": "x", "paolo": "y"}, "CH": {"marta": {"ok": ["Luca", "Yes."], "x": ["Luca", "Check Marta’s choice again."], "y": ["Luca", "Check Marta’s choice again."]}, "sofia": {"ok": ["Giulia", "X, yes. And if our design went from 5 to 7, what would change for Sofia?"], "vera": ["Luca", "Check Sofia’s choice again."], "y": ["Luca", "Check Sofia’s choice again."]}, "paolo": {"ok": ["Andrea", "Y, yes. But Y beats us by three tenths: where do we lose them?"], "x": ["Luca", "Check Paolo’s choice again: reread his profile."], "vera": ["Luca", "Check Paolo’s choice again: reread his profile."]}}, "P": [["uso", "Be seen in use", "Where consideration starts: VÉRA bottles in the hands of people using them, at work and in their free time."], ["tenuta", "Make leak-proofing verifiable", "Where people compare: reviews, product sheets and proof on leak-proofing and spare parts."], ["indagare", "Before investing, understand which benefits matter", "New interviews with people who choose X and Y."], ["ai", "Get into AI assistants’ shortlists", "For people who, like Davide, start there."], ["design", "Improve the design", "It is the attribute where VÉRA scores lowest."], ["prezzo", "Communicate value for money", "Price matters: 42% and 34% of respondents say so."]], "CP": {"tenuta": ["Marco", "Leak-proofing is a condition for 22%. And the others: how do they get to consider us?"], "indagare": ["Luca", "The 12 interviews already tell us what Sofia and Paolo look for. What do you expect to find out that is new, and what does VÉRA do in the meantime?"], "design": ["Andrea", "Changing the design means a new product, and Elena ruled that out. And for Marta design weighs 0.2: whom do we win and whom do we risk losing?"], "prezzo": ["Luca", "42% and 34% come from two different questions: they do not add up, and I do not know how many people are in both. And VÉRA’s value for money is already rated 8 out of 10."], "ai": ["Luca", "Davide starts from AI, but then checks reviews and sheets. What if we get shortlisted and lose there?"], "uso": ["Andrea", "With a design score of 5, who notices it? And in corporate supplies the purchasing office chooses the bottle, not the people who use it."]}, "QA": [["q1", "Who answered the survey?", "600 adults", "who own a bottle or considered buying one in the last 12 months. Non-probability sample.", "It does not represent the Italian market.", "Luca"], ["q3", "How much does price matter?", "42% and 34%", "42% name it as an important criterion, 34% as a non-negotiable limit. Two distinct questions.", "Those are the two price questions we asked.", "Luca"], ["q4", "What does AI do in Davide’s choice?", "A shortlist", "Davide starts from the bottles the AI suggests, then checks reviews and sheets.", "We do not know how many people do as he does.", "Luca"], ["q5", "Is our leak-proofing really a 9?", "9 out of 10", "It is the leak-proofing perceived by respondents.", "We have never compared it with X and Y in the lab.", "Andrea"], ["q6", "Why does our design score 5?", "We do not know", "The research measures the score, not the reason.", "Nobody explained it in the interviews.", "Giulia"], ["q8", "Are our customers satisfied?", "On 19 January", "Sara brings the survey of people who bought VÉRA to the next meeting.", "I will bring them that morning.", "Sara"], ["q10", "Who has seen VÉRA in use?", "19%", "of people who know VÉRA first met it that way.", "Corporate supplies are 20% of our sales.", "Giulia"]], "t": {"dec": ".", "who": {"marta": "Marta", "sofia": "Sofia", "paolo": "Paolo"}, "sel": "Choose…", "bn": {"vera": "VÉRA", "x": "X", "y": "Y"}, "sc_h": "Person", "go1": "Take the proposal to the team", "go2": "Proposal updated: go back to the team", "c_done": "Final proposal confirmed.", "c_draft": "The team has your proposal: you can still change it.", "c_ch": "Say what Marta, Sofia and Paolo choose.", "c_expl": "Explain how you reconstructed the choices:", "c_left": "one or two sentences will do, # more characters.", "c_pick": "Choose the priority.", "c_why": "Write the data that guides you.", "c_ver": "Write how you would know you got it right.", "c_ready": "Ready to take to the team.", "l_read": "The team reads your proposal", "oq": "“", "cq": "”", "l_lock": "Opens when you take a first proposal to the team.", "l_first": "Your first proposal: <b>#</b>. The team does not tell you whether it is right: each person answers on their own ground, and sometimes you just get an OK. You have time for three questions: choose them well.", "left": "Questions left: ", "l_change": "Want to change anything? You can revise the proposal in the section above.", "l_reply": "Your reply: which objection do you address, and how?", "l_replyph": "Pick the most serious objection and answer in two lines.", "back": "Back to the proposal", "final": "Confirm the final proposal", "v_tag": "Bring this to class", "v_h": "Your priority: ", "v_ch": "The choices:", "v_expl": "How they choose:", "v_why": "The data that guides you:", "v_ver": "How you check it:", "v_doubt": "The excluded priority:", "v_reply": "Your reply to the team:", "v_q": "Questions to the team:", "v_chg": "You changed your priority after asking them: in class, be ready to say which answer convinced you.", "v_noch": "You did not change your priority: in class, be ready to say which answer tested it the most.", "v_note": "Write your proposal down or take a screenshot: the discussion starts here.", "dl_ok": "File downloaded.", "dl_ko": "Download failed: try again.", "a_h": "Calculate the scores", "a_p": "Calculate each bottle’s score for Marta, Sofia and Paolo, to one decimal place. Your numbers reach your lecturer with your proposal.", "a_ko": "", "c_sc": "Calculate all nine scores.", "v_sc": "Your scores:"}, "CJ": [["Marta", [["Considers", "A colleague’s bottle, seen on the train"], ["Looks into it", "Compares in a shop"], ["Decides", "With her weights"]]], ["Paolo", [["Considers", "After the leak in his backpack, looks for a bottle that holds"], ["Looks into it", "Reviews on leak-proofing"], ["Decides", "Excludes bottles that leak, then uses his weights"]]], ["Sofia", [["Considers", "X, used by colleagues and on profiles she follows"], ["Looks into it", "Watches how others carry it"], ["Decides", "The one that says something about her"]]], ["Davide", [["Considers", "The shortlist from an AI assistant"], ["Looks into it", "Reviews and product sheets"], ["Decides", "On his own, after checking"]]]], "OR": [["All respondents", [["Seen used by others", 31], ["Advice from friends or colleagues", 24], ["Online reviews and comparisons", 18], ["In a shop", 14], ["Social media and creators", 8], ["AI assistant", 5]]], ["People who know VÉRA: first encounter", [["In a shop", 46], ["Seen in use", 19], ["Advice", 15], ["Online", 14], ["Other", 6]]], ["People who compare before buying: where they mainly look", [["Online reviews and comparisons", 38], ["In a shop, asking or trying", 33], ["Asking people who already use one", 21], ["AI assistant", 8]]]]};
+const ADV=true;
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const nm=p=>p[0]==='i14'&&S.own.trim()?esc(S.own.trim()):p[1];
+const f1=x=>x.toFixed(1).replace('.',D.t.dec);
+const num=v=>parseFloat(String(v).replace(',','.'));
+const B=['vera','x','y'],PE=['marta','sofia','paolo'];
+$('ppl').innerHTML=D.PP.map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join('');
+$('cast').innerHTML=D.cast.map(([n,r])=>`<div><b>${n}</b><span>${r}</span></div>`).join('');
+$('at').innerHTML=`<tr>${D.ath.map((h,i)=>`<th class="${i?'n':''}">${h}</th>`).join('')}</tr>`+D.AT.map(r=>`<tr>${r.map((x,i)=>`<td class="${i?'n':''}">${x}</td>`).join('')}</tr>`).join('');
+$('wt').innerHTML=`<tr>${D.wth.map((h,i)=>`<th class="${i?'n':''}">${h}</th>`).join('')}</tr>`+D.WT.map(r=>`<tr>${r.map((x,i)=>`<td class="${i?'n':''}">${x}</td>`).join('')}</tr>`).join('');
+$('cj').innerHTML=D.CJ.map(([n,st])=>`<div><b>${n}</b><ol>${st.map(([h,t])=>`<li><span>${h}</span>${t}</li>`).join('')}</ol></div>`).join('');
+$('orx').innerHTML=D.OR.map(([h,rows])=>`<div><h4>${h}</h4>${rows.map(([l,v])=>`<div class="r"><div class="l"><span>${l}</span><b>${v}%</b></div><div class="t"><i style="width:${v}%"></i></div></div>`).join('')}</div>`).join('');
+$('other').innerHTML=D.ot.map(([w,n,t])=>`<div><span>${w}</span><b>${n}</b><p>${t}</p></div>`).join('');
+$('who').innerHTML=PE.map(p=>`<div><label for="ch_${p}">${D.t.who[p]}</label><select id="ch_${p}"><option value="">${D.t.sel}</option>${B.map(b=>`<option value="${b}">${D.t.bn[b]}</option>`).join('')}</select></div>`).join('');
+$('picks').innerHTML=D.P.map(([id,t,s])=>`<label class="opt"><input type="radio" name="pj" id="${id}" value="${id}"><span><b>${t}</b><span>${s}</span></span></label>`).join('');
+const head=`<tr><th>${D.t.sc_h}</th>${B.map(b=>`<th class="n">${D.t.bn[b]}</th>`).join('')}</tr>`;
+if(!ADV){$('scbox').innerHTML=`<div class="scroll"><table class="tp sc">${head}${PE.map(p=>`<tr><td>${D.t.who[p]}</td>${B.map(b=>`<td class="n">${f1(D.SC[p][b])}</td>`).join('')}</tr>`).join('')}</table></div>`}
+else{$('scbox').innerHTML=`<div class="adv"><h3>${D.t.a_h}</h3><p>${D.t.a_p}</p><div class="scroll"><table class="tp sc">${head}${PE.map(p=>`<tr><td>${D.t.who[p]}</td>${B.map(b=>`<td class="n"><input id="s_${p}_${b}" inputmode="decimal" aria-label="${D.t.who[p]} ${D.t.bn[b]}"><div id="k_${p}_${b}"></div></td>`).join('')}</tr>`).join('')}</table></div></div>`}
+let S={ch:{},expl:'',pest:'',pj:'',why:'',ver:'',doubt:'',reply:'',sent:null,draft:false,first:'',q:[],done:false,sc:{}};
+function calc(){if(!ADV)return;PE.forEach(p=>B.forEach(b=>{const id=p+'_'+b,e=$('s_'+id),k=$('k_'+id),v=num(S.sc[id]||'');if(e.value!==(S.sc[id]||''))e.value=S.sc[id]||'';e.disabled=S.done;k.innerHTML=''}))}
+const chOk=()=>PE.every(p=>S.ch[p]);
 function syncForm(){
- MO.forEach(([v])=>{const e=$('m_'+v);e.checked=S.mo===v;e.disabled=S.done});
- $('go').textContent=S.draft?'Proposal updated: go back to Luca':'Take the proposal to Luca';
- IN.forEach(([id])=>{const e=$(id);e.checked=S.pk.includes(id);e.disabled=S.done||(!e.checked&&S.pk.length>=3)});
- $('why').value=S.why;$('doubt').value=S.doubt;$('why').disabled=$('doubt').disabled=S.done;
- const oo=!S.pk.includes('i14')||(S.own.trim()&&S.ownm.trim());
- $('ownbox').classList.toggle('on',S.pk.includes('i14'));if($('own').value!==S.own)$('own').value=S.own;if($('ownm').value!==S.ownm)$('ownm').value=S.ownm;$('own').disabled=$('ownm').disabled=S.done;
- const ok=S.mo&&S.pk.length>=2&&S.why.trim()&&oo;
+ PE.forEach(p=>{const e=$('ch_'+p);if(e.value!==(S.ch[p]||''))e.value=S.ch[p]||'';e.disabled=S.done});
+ D.P.forEach(([id])=>{const e=$(id);e.checked=S.pj===id;e.disabled=S.done});
+ ['expl','why','ver','doubt'].forEach(k=>{if($(k).value!==S[k])$(k).value=S[k];$(k).disabled=S.done});
+ $('go').textContent=S.draft?D.t.go2:D.t.go1;
+ const scOk=!ADV||PE.every(p=>B.every(c=>isFinite(num(S.sc[p+'_'+c]||''))));
+ const ok=scOk&&chOk()&&S.expl.trim().length>=30&&S.pj&&S.why.trim()&&S.ver.trim();
  $('go').disabled=S.done||!ok;
- $('cnt').textContent=S.done?'Final proposal confirmed.':S.draft&&ok?'Luca has your proposal: you can still change it.':(!S.mo?'Choose a moment.':S.pk.length<2?`Actions chosen: ${S.pk.length} of 2–3.`:!oo?'Describe your action and how you would measure it.':!S.why.trim()?'Write the data point that guides you.':'Ready to take to Luca.');
+ $('cnt').textContent=S.done?D.t.c_done:S.draft&&ok?D.t.c_draft:(!scOk?D.t.c_sc:!chOk()?D.t.c_ch:S.expl.trim().length<30?D.t.c_expl+' '+D.t.c_left.replace('#',30-S.expl.trim().length):!S.pj?D.t.c_pick:!S.why.trim()?D.t.c_why:!S.ver.trim()?D.t.c_ver:D.t.c_ready);
 }
-const CM={"con": "Focusing on the lists only makes sense if you know how to measure it. Sales will move late, and in June the board wants a signal: what will you bring in June?", "val": "People who have VÉRA on their list already choose it often. If you act on evaluation, how many people are you really reaching? Those with VÉRA on their list are 40 of 276.", "acq": "People buy in store, but 63% walk in with a list and almost always stick to it. That leaves the 92 with no clear idea, who choose mostly on price: how do you win them without discounts?", "dop": "After purchase concerns people who already own VÉRA. How do you get from there to people who do not think of it, and how long will it take? And we do not have satisfaction data yet."},CI={"i1": "You cannot buy recommendations. What do you actually give VÉRA users to talk about it, without it looking like advertising?", "i2": "Recognisable how, without changing the product? Elena has ruled out new products: the sign has to fit within that constraint.", "i3": "Customers write reviews, not VÉRA. How do you make them verifiable without them looking staged?", "i4": "AI accounts for 11% of lists, 30 people of 480. Is it worth one action in three of the programme?", "i5": "Staff advice drives 24 purchases out of 480. Is that small, or are these the most valuable customers? You need to tell me which.", "i6": "60% of the budget on a 12-store trial. Do you know how those stores were chosen, and what happened afterwards?", "i7": "Elena has ruled out price changes. Is a promotion a price change?", "i8": "With gifts, the person choosing is not the person using the bottle. Are you talking to the right person?", "i9": "It works on people who have already bought. How do you connect it to the moment you chose?", "i10": "It is a new product, and Elena has ruled that out. What justifies the exception?", "i11": "It is a new digital system, and Elena has ruled that out. What justifies the exception?", "i12": "The 18,400 followers already know VÉRA. Is the problem people who do not know it, or people who know it and do not think of it?", "i14":'Your own idea: how many people does it reach, and does the way you measure it really show whether it works?',"i13": "Replying to old reviews pushes them back to the top. Do you know how many are about a problem that still exists?"};
-const QA=[
-['q1','Do people who have VÉRA in mind end up choosing it?','18 of 40','45%, against an average of 30% for other brands on the list.','The base is small, 40 people. I would take it as a clue: when VÉRA is considered, it does well.'],
-['q2','Do people who know VÉRA put it on their list?','150 of 190','people with a list know VÉRA but do not think of it when they need to buy.','Awareness and consideration are not the same thing. They know the name; at the right moment it does not come to mind.'],
-['q3','Where do people who have VÉRA in mind come from?','45% from advice','30% from a bottle seen in use, 20% from searches and reviews, 5% from AI. Base: 40 people.','People who think of VÉRA get there mostly through people and objects they have seen. Almost never through AI: I cannot tell whether AI does not know VÉRA or whether VÉRA users are not AI users.'],
-['q4','Do people who walk in with no idea choose VÉRA?','8 of 92','that is 9%. 41% of these customers choose on price or promotion.','At the shelf VÉRA wins little, but there discounts matter most, and Elena has ruled them out.'],
-['q5','Why do people who know VÉRA not think of it?','We do not know','The survey did not ask.','It is the most important question, and I do not have the answer. We could run a few interviews in two weeks. Meanwhile your proposal has to hold up without knowing.'],
-['q6','Will the use of AI keep growing like this?','Only two surveys','5% of lists in 2025, 11% in 2026.','Two points do not make a trend. We can say it is growing, not how much it will grow.'],
-['q7','Are VÉRA customers satisfied?','Ask Sara','Customer service has this data.','Not my field. Sara is bringing it to the next meeting: it matters if you think word of mouth starts after purchase.'],
-["q8", "Did the large-retail display work?", "12 of 160 stores", "chosen by the distributor among its best sellers. The trial ran in September, during back-to-school.", "Once the display was removed, in November sales went back to where they were. I am not saying the shelf does not matter: I am saying this test does not prove it."],
-["q9", "What are the negative reviews about?", "7 in 10", "concern the old Thermal cap, replaced in March 2025. Since the change, negative reviews have fallen from 22% to 8%.", "The average rating still carries the old cap. The problem was real, and it has been fixed."],
-["q10", "Will we see a result by June?", "In the lists, yes", "We can re-measure who has VÉRA in mind with 300 interviews in June. Sales move later.", "If you focus on a moment that affects sales a year from now, measure that moment, not April’s sales."],
-["q11", "Does sustainability really drive the choice?", "9%", "of buyers name it as their main reason, against 67% who say it matters.", "What people say they value and what makes them buy are two different things."]];
-function crit(){
- const P=S.sent||{mo:S.mo,pk:S.pk},ps=IN.filter(i=>P.pk.includes(i[0])),off=ps.filter(p=>!p[3].includes(P.mo)).length;
- return `<div class="crit"><h3>Luca reads your proposal</h3><p class="cm">“${CM[P.mo]}”</p><ul>${ps.map(p=>`<li><b>${nm(p)}.</b> ${CI[p[0]]}</li>`).join('')}${off?`<li>${off} ${off>1?'actions work on a different moment from the one you chose. Is this a programme or a list?':'action works on a different moment from the one you chose. Is this a programme or a list?'}</li>`:''}</ul></div>`}
-function reveal(){
- const n4=$('n4');n4.classList.toggle('off',!S.draft);
- if(!S.draft){$('revbody').innerHTML='<p class="lock">Opens when you take a first proposal to Luca.</p>';return}
- const mo=MO.find(m=>m[0]===S.mo)?.[1]||'no moment';
- const asked=QA.filter(q=>S.q.includes(q[0]));
- let h=`<p>Your first proposal: <b>${MO.find(m=>m[0]===S.first.mo)[1]}</b>, with ${S.first.pk.length} actions. Luca does not tell you whether it is right: he shows you what the data say. He has time for three questions: choose them well.</p>
- ${crit()}
- <p class="note">Questions left: ${3-S.q.length}</p><div class="qs">${QA.map(q=>`<button id="${q[0]}b" aria-pressed="${S.q.includes(q[0])}"${!S.q.includes(q[0])&&S.q.length>=3?' disabled':''}>${q[1]}</button>`).join('')}</div>`;
- h+=asked.map(q=>`<div class="ans"><b class="q">${q[1]}</b><div class="num">${q[2]}</div><p>${q[3]}</p><p class="luca">Luca: “${q[4]}”</p></div>`).join('');
- if(asked.length>=2&&!S.done)h+=`<p style="margin-top:18px">Want to change anything? You can revise the moment and actions in the section above. When you are convinced, confirm.</p><label class="f" for="reply">Your reply to Luca: which weak point do you address, and how?</label><textarea id="reply" placeholder="Pick the most serious weak point and answer in two lines." style="background:#24211f;color:#f4f1ec;border-color:#4a4642"></textarea><div class="row"><button class="ghost" id="back" style="color:#f4f1ec;border-color:#4a4642">Back to the proposal</button><button class="btn" id="final"${S.reply.trim()?'':' disabled'}>Confirm the final proposal</button></div>`;
- if(S.done){
-  const ch=S.first.mo!==S.mo||S.first.pk.join()!==S.pk.slice().sort().join();
-  const ps=pick(),out=ps.filter(p=>p[4]==='x'||p[4]==='p');
-  h+=`<div class="verdict"><span class="tag">Bring this to class</span><h3>Your final proposal: ${mo}</h3><ul>
-  <li><b>Actions:</b> ${ps.map(nm).join('; ')}.</li>${S.pk.includes('i14')?`<li><b>Measure: </b>${esc(S.ownm.trim())}</li>`:''}
-  <li><b>The data point that guides you:</b> ${esc(S.why.trim())}</li>
-  <li><b>Your reply to Luca:</b> ${esc(S.reply.trim())}</li>
-  ${S.doubt.trim()?`<li><b>What would change your mind:</b> ${esc(S.doubt.trim())}</li>`:''}
-  <li><b>Questions to Luca:</b> ${asked.length}. ${ch?'You changed your proposal after asking them: in class, be ready to say which answer convinced you.':'You did not change your proposal: in class, be ready to say which answer tested it the most.'}</li>
-  ${out.length?`<li>Reread Elena’s brief: does ${out.map(o=>'“'+o[1]+'”').join(' and ')} fit within it?</li>`:''}
-  </ul><p class="note" style="margin-top:12px">Write your proposal down or take a screenshot: the discussion starts here. There is no single answer: what counts is how you defend it.</p></div>`;
- }
- $('revbody').innerHTML=h;
- const r=$('reply');if(r)r.value=S.reply;
+const P=id=>D.P.find(p=>p[0]===id);
+function crit(){const s=S.sent||{pj:S.pj,ch:S.ch},c=D.CP[s.pj];
+ const lines=PE.map(p=>{const v=s.ch[p],r=D.CH[p][v===D.OK[p]?'ok':v];return r?`<li><b>${D.t.who[p]}</b> · ${r[0]}: ${D.t.oq}${r[1]}${D.t.cq}</li>`:''}).join('');
+ return `<div class="crit"><h3>${D.t.l_read}</h3><ul>${lines}<li><b>${P(s.pj)[1]}</b> · ${c[0]}: ${D.t.oq}${c[1]}${D.t.cq}</li></ul></div>`}
+function luca(){
+ $('n4').classList.toggle('off',!S.draft);
+ if(!S.draft){$('lbody').innerHTML=`<p class="lock">${D.t.l_lock}</p>`;return}
+ const asked=D.QA.filter(q=>S.q.includes(q[0]));
+ let h=`<p>${D.t.l_first.replace('#',P(S.first)[1])}</p>${crit()}<p class="note">${D.t.left}${3-S.q.length}</p><div class="qs">${D.QA.map(q=>`<button id="${q[0]}b" aria-pressed="${S.q.includes(q[0])}"${!S.q.includes(q[0])&&S.q.length>=3?' disabled':''}>${q[1]}</button>`).join('')}</div>`;
+ h+=asked.map(q=>`<div class="ans"><b class="q">${q[1]}</b><div class="num">${q[2]}</div><p>${q[3]}</p><p class="luca">${q[5]}: ${D.t.oq}${q[4]}${D.t.cq}</p></div>`).join('');
+ if(asked.length>=2&&!S.done)h+=`<p style="margin-top:18px">${D.t.l_change}</p><label class="f" for="reply">${D.t.l_reply}</label><textarea id="reply" placeholder="${D.t.l_replyph}" style="background:#24211f;color:#f4f1ec;border-color:#4a4642"></textarea><div class="row"><button class="ghost" id="back" style="color:#f4f1ec;border-color:#4a4642">${D.t.back}</button><button class="btn" id="final"${S.reply.trim()?'':' disabled'}>${D.t.final}</button></div>`;
+ if(S.done){const ch=S.first!==S.pj;
+  h+=`<div class="verdict"><span class="tag">${D.t.v_tag}</span><h3>${D.t.v_h}${P(S.pj)[1]}</h3><ul>
+  ${ADV?`<li><b>${D.t.v_sc}</b> ${PE.map(p=>`${D.t.who[p]}: ${B.map(c=>`${D.t.bn[c]} ${esc(S.sc[p+'_'+c]||'')}`).join(', ')}`).join(' · ')}</li>`:''}<li><b>${D.t.v_ch}</b> ${PE.map(p=>`${D.t.who[p]}: ${D.t.bn[S.ch[p]]}`).join(' · ')}</li>
+  <li><b>${D.t.v_expl}</b> ${esc(S.expl.trim())}</li>
+  <li><b>${D.t.v_why}</b> ${esc(S.why.trim())}</li><li><b>${D.t.v_ver}</b> ${esc(S.ver.trim())}</li>
+  ${S.doubt.trim()?`<li><b>${D.t.v_doubt}</b> ${esc(S.doubt.trim())}</li>`:''}
+  <li><b>${D.t.v_reply}</b> ${esc(S.reply.trim())}</li><li><b>${D.t.v_q}</b> ${asked.length}. ${ch?D.t.v_chg:D.t.v_noch}</li>
+  </ul><p class="note" style="margin-top:12px">${D.t.v_note}</p></div>`}
+ $('lbody').innerHTML=h;const r=$('reply');if(r)r.value=S.reply;
 }
-function lab(){
- $('tabs').innerHTML=Object.entries(P).map(([k,[n]])=>`<button id="t_${k}" aria-pressed="${S.per===k}">${n}</button>`).join('')+`<button id="t_libero" aria-pressed="${S.per==='libero'}">My weights</button>`;
- $('sliders').innerHTML=['Practicality','Design','Value for money'].map((a,i)=>`<div class="sl"><label for="w${i}"><span>Weight of ${a.toLowerCase()}</span><span>${Math.round(S.w[i]/S.w.reduce((x,y)=>x+y,0)*100)}%</span></label><input type="range" id="w${i}" min="0" max="10" value="${S.w[i]}"></div>`).join('');
- $('soglia').checked=S.th;$('vd').value=S.vd;$('vdv').textContent=S.vd;
- const at=AT.map(r=>r.slice());at[1][1]=S.vd;
- const tw=S.w.reduce((x,y)=>x+y,0)||1,ws=S.w.map(x=>x/tw);
- const sc=['VÉRA','X','Y'].map((n,j)=>({n,v:ws.reduce((s,w,i)=>s+w*at[i][j+1],0),out:S.th&&at[3][j+1]<8}));
- const best=sc.filter(s=>!s.out).sort((a,b)=>b.v-a.v)[0];
- $('scores').innerHTML=sc.map(s=>`<div class="score${s===best?' win':''}${s.out?' out':''}"><div class="l"><span>${s.n}${s.out?' · excluded by threshold':s===best?' · chosen':''}</span><span>${s.v.toFixed(1)}</span></div><div class="t"><i style="width:${s.v*10}%"></i></div></div>`).join('');
- const v=sc[0];$('formula').innerHTML=`VÉRA = ${ws.map((w,i)=>`${w.toFixed(2)} × ${at[i][1]}`).join(' + ')} = <b>${v.v.toFixed(1)}</b>`;
- $('att').innerHTML=`<tr><th>Attribute</th><th>VÉRA</th><th>X</th><th>Y</th></tr>`+at.map(r=>`<tr><td>${r[0]}</td>${r.slice(1).map(x=>`<td>${x}</td>`).join('')}</tr>`).join('');
-}
-function all(){syncForm();reveal();lab()}
-document.addEventListener('change',e=>{const t=e.target;
- if(t.name==='mo')S.mo=t.value;
- else if(IN.some(i=>i[0]===t.id))S.pk=t.checked?[...S.pk,t.id]:S.pk.filter(x=>x!==t.id);
- else if(t.id==='soglia'){S.th=t.checked;lab();return}
- else return;syncForm()});
+function all(){syncForm();luca();calc()}
+document.addEventListener('change',e=>{const t=e.target;if(t.name==='pj'){S.pj=t.value;syncForm()}else if(t.id&&t.id.startsWith('ch_')){S.ch={...S.ch,[t.id.slice(3)]:t.value};syncForm()}});
 document.addEventListener('input',e=>{const t=e.target;
- if(t.id==='why'||t.id==='doubt'||t.id==='own'||t.id==='ownm'){S[t.id]=t.value;syncForm()}
+ if(['expl','why','ver','doubt'].includes(t.id)){S[t.id]=t.value;syncForm()}
  else if(t.id==='reply'){S.reply=t.value;const b=$('final');if(b)b.disabled=!t.value.trim()}
- else if(/^w\d$/.test(t.id)){S.w[+t.id[1]]=+t.value;S.per='libero';lab();$(t.id).focus()}
- else if(t.id==='vd'){S.vd=+t.value;lab();$('vd').focus()}});
-document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
- if(t.id==='go'){if(!S.draft){S.draft=true;S.first={mo:S.mo,pk:S.pk.slice().sort()}}S.sent={mo:S.mo,pk:S.pk.slice()};all();$('rivelazione').scrollIntoView()}
- else if(/^q\d+b$/.test(t.id)){const q=t.id.slice(0,-1);if(!S.q.includes(q)&&S.q.length<3)S.q=[...S.q,q];reveal()}
+ else if(t.id&&t.id.startsWith('s_')){S.sc={...S.sc,[t.id.slice(2)]:t.value};calc();syncForm()}});
+let dlx=null;if(window.claude?.use)window.claude.use('downloads').then(x=>dlx=x).catch(()=>null);
+document.addEventListener('click',async e=>{
+ const a=e.target.closest('a[data-dl]');
+ if(a){if(!dlx)return;e.preventDefault();try{const r=await fetch(a.getAttribute('href'));if(!r.ok)throw 0;await dlx.save({filename:a.getAttribute('download'),data:await r.blob()});$('dlmsg').textContent=D.t.dl_ok}catch(x){$('dlmsg').textContent=D.t.dl_ko}return}
+ const t=e.target.closest('button');if(!t)return;
+ if(t.id==='go'){if(!S.draft){S.draft=true;S.first=S.pj}S.sent={pj:S.pj,ch:{...S.ch}};all();$('luca').scrollIntoView()}
+ else if(/^q\d+b$/.test(t.id)){const q=t.id.slice(0,-1);if(!S.q.includes(q)&&S.q.length<3)S.q=[...S.q,q];luca()}
  else if(t.id==='back'){$('decisione').scrollIntoView()}
- else if(t.id==='final'){if(!S.reply.trim())return;S.sent={mo:S.mo,pk:S.pk.slice()};S.done=true;all();$('rivelazione').scrollIntoView()}
- else if(t.id==='reset'){S={...S,mo:'',pk:[],why:'',doubt:'',draft:false,first:null,q:[],done:false,reply:'',sent:null,own:'',ownm:''};all()}
- else if(t.id.startsWith('t_')){const k=t.id.slice(2);S.per=k;if(P[k]){S.w=P[k][1].slice();S.th=P[k][2]}lab()}});
-
-let dlx=null;const dlr=window.claude?.use?window.claude.use('downloads').then(x=>dlx=x).catch(()=>null):Promise.resolve(null);
-document.addEventListener('click',async e=>{const a=e.target.closest('a[data-dl]');if(!a||!dlx)return;e.preventDefault();
- try{const r=await fetch(a.getAttribute('href'));if(!r.ok)throw 0;await dlx.save({filename:a.getAttribute('download'),data:await r.blob()});$('dlmsg').textContent='File downloaded.'}catch(x){$('dlmsg').textContent='Download failed: try again.'}});
+ else if(t.id==='final'){if(!S.reply.trim())return;S.sent={pj:S.pj,ch:{...S.ch}};S.done=true;all();$('luca').scrollIntoView()}
+ else if(t.id==='reset'){S={...S,ch:{},expl:'',pest:'',pj:'',why:'',ver:'',doubt:'',reply:'',sent:null,draft:false,first:'',q:[],done:false};all()}});
 const h=window.claude?.hot;h?.snapshot?.(()=>S);
-const start=d=>{if(d&&d.w)S={...S,...d,q:d.q||[]};all()};
+const start=d=>{if(d&&'pj' in d)S={...S,...d,ch:d.ch||{},q:d.q||[],sc:d.sc||{}};all()};
 h?.ready?h.ready(start):start(h?.data??{});
 }
 </script>
+<script src="../vera.js"></script>
 </body>
 </html>

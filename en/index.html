@@ -83,10 +83,10 @@ button{min-height:44px;border-radius:10px;border:0;padding:0 18px;font-weight:60
 <script>
 {
 const T=[
-['01','12 January','The market and its forces','Which two lines of research should be approved before touching product or price?',1],
-['02','14 January','The decision journey','Which moment of the decision journey should VÉRA focus on, and with what programme?',1],
-['03','19 January','Customer experience','Which customer problem should be solved first?',0],
-['04','21 January','Segmentation, targeting, positioning','Which segment should VÉRA target to grow without losing its core customers?',0],
+['01','12 January','The market and its forces','Which two market forces matter most for VÉRA?',1],
+['02','14 January','Consumer behaviour','How do people choose a bottle, and what is VÉRA’s priority?',1],
+['03','19 January','Customer experience','What experience to offer, and from which moment of the journey to start?',1],
+['04','21 January','Segmentation, targeting, positioning','Which customers to target, and which need to serve first?',1],
 ['05','26 January','Brand identity and image','Which brand expression should be adopted, from packaging to website?',0],
 ['06','28 January','Relevance, growth and architecture','With which brand architecture should a new bottle be launched?',0],
 ['07','11 February','Distribution','Where should the new line be available at first?',0],
@@ -94,18 +94,20 @@ const T=[
 ['09','18 February','Price','At what retail price should it be launched?',0],
 ['10','25 February','Communication and the plan','Who should the launch communication budget be aimed at?',0]];
 const $=id=>document.getElementById(id);
+const ADV=['03'];
 const mem=n=>{try{return localStorage.getItem('vera-'+n)}catch(e){return null}};
 $('track').innerHTML=T.map(t=>`<i class="${t[4]?'on':''}"></i>`).join('');
-$('list').innerHTML=T.map(([n,d,ti,q,on])=>`<article class="st${on?' open':''}"><div class="n">${n}</div><div><div class="d">Stage ${n} · ${d}</div><h2>${ti}</h2><p>${q}</p></div><div class="act">${on?`<form id="f${n}" data-n="${n}"><label class="note" for="k${n}" style="flex-basis:100%">Stage key</label><input id="k${n}" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="off" value="${mem(n)||''}" placeholder="0000"><button type="submit">Open</button><span class="msg" id="m${n}" role="status"></span></form>`:`<span class="soon">Coming · ${d}</span>`}</div></article>`).join('');
-document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,n=f.dataset.n,k=$('k'+n).value.trim(),m=$('m'+n);
+$('list').innerHTML=T.map(([n,d,ti,q,on])=>`<article class="st${on?' open':''}"><div class="n">${n}</div><div><div class="d">Stage ${n} · ${d}</div><h2>${ti}</h2><p>${q}</p>${ADV.includes(n)?`<span class="note">Base and advanced</span>`:''}</div><div class="act">${on?`<form id="f${n}" data-n="${n}"><label class="note" for="k${n}" style="flex-basis:100%">Stage key</label><input id="k${n}" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="off" value="${mem(n)||''}" placeholder="0000">${ADV.includes(n)?`<button type="submit" value="b">Open basic</button><button type="submit" value="a">Open advanced</button>`:`<button type="submit">Open</button>`}<span class="msg" id="m${n}" role="status"></span></form>`:`<span class="soon">Coming · ${d}</span>`}</div></article>`).join('');
+document.addEventListener('submit',async e=>{e.preventDefault();const LIV=e.submitter&&e.submitter.value==='a'?'a':'b';const f=e.target,n=f.dataset.n,k=$('k'+n).value.trim(),m=$('m'+n);
  if(!/^\d{4}$/.test(k)){m.textContent='The key has four digits.';return}
  m.textContent='Checking the key…';
- const url=`${n}-${k}.html`;
+ const url=`${n}-${k}.html`,adv=LIV==='a'&&ADV.includes(n)?`${n}-${k}-a.html`:'';
  try{const r=await fetch(url,{cache:'no-store'});const t=r.ok?await r.text():'';
-  if(t.includes(`data-tappa="${n}"`)){try{localStorage.setItem('vera-'+n,k)}catch(x){}location.href=url}
+  if(t.includes(`data-tappa="${n}"`)){try{localStorage.setItem('vera-'+n,k)}catch(x){}if(adv){try{const ra=await fetch(adv,{cache:'no-store'});if(ra.ok&&(await ra.text()).includes(`data-tappa="${n}"`)){location.href=adv;return}}catch(x){}}location.href=url}
   else m.textContent='Invalid key. Check with your instructor.'}
  catch(x){m.textContent='I cannot check the key right now: try again shortly.'}});
 }
 </script>
+<script src="../vera.js"></script>
 </body>
 </html>

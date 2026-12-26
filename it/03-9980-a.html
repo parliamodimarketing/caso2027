@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="it" data-tappa="03">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VÉRA, tappa 03</title>
+<meta name="claude:search" content="Caso didattico interattivo di marketing sull'esperienza del cliente: la storia di VÉRA, un'azienda simulata di borracce, i touchpoint lungo il percorso del cliente, l'NPS di 300 clienti, le recensioni online, la quota con il modello di Parfitt e Collins e una decisione da prendere. Pagina arancio e nera, simile a un business case interattivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121110);--ink:light-dark(#171615,#f1eee8);--mut:light-dark(#5c5853,#aaa49b);--or:#e87722;--ord:light-dark(#b85410,#ff9a4d);--pan:light-dark(#f4f2ef,#1e1c1a);--line:light-dark(#dedad4,#34312d);--dark:#171615}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
+p{margin:0 0 .8em;max-width:68ch}
+a{color:var(--ord)}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.w{max-width:1180px;margin:0 auto}
+.k{font-size:14px;font-weight:600;color:var(--ord);margin-bottom:6px}
+.note{font-size:13px;color:var(--mut)}
+button,select,input,textarea{font:inherit;font-size:16px}
+button{min-height:44px;border-radius:10px;border:0;padding:0 18px;font-weight:600;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,label:focus-within{outline:3px solid var(--or);outline-offset:2px}
+.btn{background:var(--or);color:#1a0d02}.btn:disabled{opacity:.45;cursor:not-allowed}
+.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--dark);color:#f4f1ec}
+.hero .hw{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,56px);color:#fff}
+.hero p{color:#d8d3cb}
+.big{font:800 clamp(52px,8vw,96px)/1 "Inter Tight",sans-serif;color:var(--or);margin:18px 0 4px}
+.hero .note{color:#a39d94}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.top a{color:#f4f1ec;font-size:14px;font-weight:600;text-decoration:none;padding:8px 12px;border:1px solid #4a4642;border-radius:999px}
+.nps{display:grid;gap:14px}
+.nps .r b{display:flex;justify-content:space-between;color:#fff;font:700 16px/1.2 "Inter Tight",sans-serif;margin-bottom:6px}
+.nps .bar{display:flex;height:22px;border-radius:6px;overflow:hidden;gap:2px}
+.nps .bar i{display:block;height:100%}
+.nps .p{background:var(--or)}.nps .n{background:#6d6a66}.nps .d{background:#c9c4bd}
+.nps .lg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:#cfc9c0}
+.nps .lg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.lvl{display:inline-block;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;background:#2c2926;color:#f4f1ec;margin-top:10px}
+@media(max-width:720px){.hero .hw{grid-template-columns:1fr}}
+</style>
+<header class="band hero"><div class="w">
+<div class="top"><a href="index.html">← Le 10 tappe</a><a href="../en/03-9980-a.html" lang="en">English</a></div>
+<div class="hw">
+<div>
+<div class="k" style="color:var(--or)">Marketing Decision Lab · Tappa 03 · L’esperienza del cliente</div>
+<h1>I clienti sono contenti. Allora dove li perdiamo?</h1>
+<p>Sara ha i dati di 300 clienti, Luca le recensioni online del 2026. Elena può finanziare un solo intervento prima delle trattative con i distributori. Leggi i dati lungo il percorso del cliente, scegli da dove partire e mettilo alla prova con il team.</p>
+<div class="big">85%</div>
+<p style="margin:0">dei clienti è soddisfatto del prodotto. Allora va tutto bene?</p>
+<span class="lvl">Livello avanzato</span>
+<p class="note" style="margin-top:14px">VÉRA, le persone e tutti i dati sono simulati a fini didattici.</p>
+</div>
+<div class="nps" role="img" aria-label="NPS per gruppo: −30 tra i 60 clienti con un problema di assistenza o ricambi, +45 tra i 240 senza problemi, +30 sul totale">
+<div class="r"><b><span>Con un problema di assistenza o ricambi (60)</span><span>NPS −30</span></b><div class="bar"><i class="d" style="width:50%"></i><i class="n" style="width:30%"></i><i class="p" style="width:20%"></i></div></div>
+<div class="r"><b><span>Senza problemi segnalati (240)</span><span>NPS +45</span></b><div class="bar"><i class="d" style="width:12.5%"></i><i class="n" style="width:30%"></i><i class="p" style="width:57.5%"></i></div></div>
+<div class="r"><b><span>Tutti i clienti (300)</span><span>NPS +30</span></b><div class="bar"><i class="d" style="width:20%"></i><i class="n" style="width:30%"></i><i class="p" style="width:50%"></i></div></div>
+<div class="lg"><span style="--c:#c9c4bd">Detrattori 0–6</span><span style="--c:#6d6a66">Passivi 7–8</span><span style="--c:var(--or)">Promotori 9–10</span></div>
+</div>
+</div>
+</div></header>
+
+<style>
+.steps{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.steps .w{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px)}
+.steps a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;background:var(--pan)}
+.steps a.off{opacity:.45;pointer-events:none}
+</style>
+<nav class="steps" aria-label="Fasi del caso"><div class="w">
+<a href="#storia">La storia</a><a href="#dati">I dati di Sara</a><a href="#quota">La quota</a><a href="#decisione">La tua decisione</a><a href="#luca" id="n4" class="off">Ragiona con il team</a>
+</div></nav>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin-top:12px}
+.cast div{background:var(--pan);border-radius:12px;padding:12px 14px}
+.cast b{display:block}.cast span{font-size:14px;color:var(--mut)}
+.quote{font-size:19px;font-weight:500}
+.prev{background:var(--pan);border-radius:12px;padding:12px 14px;font-size:15px}
+</style>
+<section class="band" id="storia"><div class="w">
+<div class="k">La storia</div>
+<h2>Un solo intervento, prima delle trattative</h2>
+<div class="two">
+<div>
+<p class="prev"><b>Dove eravamo rimasti.</b> Il 12 gennaio VÉRA si è riconosciuta come un’azienda cresciuta orientata al prodotto e, dalla PESTEL, ha scelto due forze da seguire: le abitudini e le occasioni d’uso fuori casa, e la pressione sui budget. Il 14 gennaio i percorsi di scelta hanno mostrato che la prima borraccia considerata nasce soprattutto vedendola usare da altri o su consiglio, mentre chi conosce VÉRA l’ha incontrata quasi sempre in negozio. Elena ha deciso di puntare prima sulla visibilità in uso e poi su una tenuta verificabile dove le persone confrontano. Ma chi vede una VÉRA in uso vede anche come regge nel tempo: ora tocca ai clienti che VÉRA ha già.</p>
+<p>VÉRA promette borracce che durano: tappi e guarnizioni si sostituiscono. Sara Conti coordina assistenza e ricambi e ha raccolto un’indagine su 300 clienti che hanno comprato e usato una borraccia VÉRA nel 2026. Luca ha letto le 1.500 recensioni online di VÉRA dello stesso anno.</p>
+<p>A marzo cominciano le trattative con i distributori: vorranno sapere perché dare più spazio a VÉRA.</p>
+</div>
+<div>
+<p><b>19 gennaio 2027.</b> Elena apre la riunione:</p>
+<p class="quote">«Posso finanziare un solo intervento, pronto prima delle trattative di marzo. Ditemi quale esperienza vogliamo offrire ai nostri clienti, e da quale momento del loro percorso partire.»</p>
+<p class="note">Vincoli: niente nuovi prodotti, niente cambi di prezzo, un solo intervento pronto prima delle trattative di marzo.</p>
+<div class="cast" id="cast"></div>
+</div>
+</div>
+</div></section>
+
+<style>
+#dati{background:var(--pan)}
+.scroll{overflow-x:auto}
+.tp{width:100%;min-width:560px;border-collapse:collapse;background:var(--bg);border-radius:12px;overflow:hidden;font-size:15px;margin-top:14px}
+.tp th,.tp td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tp td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.other{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:14px}
+.other div{background:var(--bg);border-radius:14px;padding:14px 16px}
+.other span{font-size:13px;font-weight:600;color:var(--mut)}
+.other b{display:block;font:800 30px/1.15 "Inter Tight",sans-serif;margin:4px 0}
+.other p{font-size:15px;margin:0}
+.rv{max-width:620px;margin-top:12px}.rv .r{margin:8px 0}.rv .l{display:flex;justify-content:space-between;font-size:15px;gap:8px}
+.rv .t{height:10px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:3px}.rv .t i{display:block;height:100%;background:var(--or);border-radius:4px}
+</style>
+<section class="band" id="dati"><div class="w">
+<div class="k">I dati di Sara</div>
+<h2>Dove si rompe l’esperienza, momento per momento</h2>
+<p>L’indagine post-acquisto di Sara su 300 clienti. I problemi si sovrappongono: un cliente può segnalarne più di uno.</p>
+<div class="scroll"><table class="tp" id="tp"></table></div>
+<p class="note" style="margin-top:8px">Campione volontario, reclutato tramite sito, rivenditori e forniture: possibile autoselezione. I detrattori non si sommano. Sono associazioni, non cause. Dati simulati.</p>
+<h3 style="margin-top:30px">Che cosa dicono le recensioni negative</h3>
+<p>Delle 1.500 recensioni online di VÉRA del 2026, 180 sono negative (1–2 stelle): il 12%. Ecco di che cosa parlano.</p>
+<div class="rv" id="rv"></div>
+<p class="quote" style="margin-top:14px">Luca: «Le recensioni negative sono poche, ma sono quelle che chi confronta legge per prime.»</p>
+<p class="note" style="margin-top:8px">Tema principale di ciascuna recensione. Chi scrive sceglie di farlo: non è un campione. Dati simulati.</p>
+<h3 style="margin-top:30px">Sul tavolo della riunione</h3>
+<div class="other" id="other"></div>
+<p class="note" style="margin-top:14px">Gli altri dati portati in riunione. Non tutti servono alla decisione. Dati simulati.</p>
+</div></section>
+
+<style>
+#quota .pc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px;align-items:stretch}
+#quota .pc div{background:var(--pan);border-radius:14px;padding:14px 16px}
+#quota .pc span{font-size:13px;font-weight:600;color:var(--mut);display:block}
+#quota .pc b{font:800 30px/1.15 "Inter Tight",sans-serif;display:block;margin:4px 0}
+#quota .pc small{font-size:13px;color:var(--mut)}
+#quota .pc div.res{background:var(--dark);color:#fff}#quota .pc div.res span,#quota .pc div.res small{color:#cfc9c0}#quota .pc div.res b{color:var(--or)}
+.adv{margin-top:26px;border:2px solid var(--or);border-radius:16px;padding:18px 20px}
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.2fr);gap:10px;align-items:end;margin-top:12px}
+.calc label{font-size:14px;font-weight:600}
+.calc input{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--bg);color:var(--ink)}
+.calc output{font:800 28px/44px "Inter Tight",sans-serif;color:var(--ord)}
+.eff{min-width:520px}.eff input{width:5.5em;min-height:40px;border:1px solid var(--line);border-radius:8px;padding:0 8px;background:var(--bg);color:var(--ink)}
+.eff .ok{color:var(--ord);font-weight:700}
+@media(max-width:760px){#quota .pc{grid-template-columns:repeat(2,minmax(0,1fr))}.calc{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="quota"><div class="w">
+<div class="k">La quota</div>
+<h2>Da che cosa dipende la quota di VÉRA</h2>
+<p>Luca scompone la quota con il modello di Parfitt e Collins: quota = penetrazione × riacquisto × intensità d’acquisto. Dove VÉRA è più debole della media?</p>
+<div class="pc" id="pc"></div>
+<p class="note" style="margin-top:10px">Panel simulato di 2.000 famiglie che hanno comprato almeno una borraccia tra il 2024 e il 2026. Il riacquisto è la quota degli acquisti successivi di chi ha provato VÉRA andata ancora a VÉRA. Il modello è nato per i prodotti di largo consumo; qui è applicato su tre anni.</p>
+<div id="advbox"></div>
+</div></section>
+
+<style>
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin:14px 0 22px}
+.opt{display:flex;gap:10px;align-items:flex-start;background:var(--pan);border:2px solid transparent;border-radius:12px;padding:12px 14px;cursor:pointer;min-height:44px}
+.opt input{margin-top:4px;accent-color:var(--or);width:18px;height:18px;flex:none}
+.opt b{display:block}.opt span{font-size:14px;color:var(--mut)}
+.opt:has(input:checked){border-color:var(--or)}
+label.f{display:block;font-weight:600;margin:14px 0 6px}
+textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+#cnt{flex-basis:100%;order:-1;font-size:15px;font-weight:600;color:var(--ord)}
+</style>
+<style>
+.jr{list-style:none;padding:0;margin:18px 0 6px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;position:relative}
+.jr li{position:relative;text-align:center;padding:0 2px}
+.jr li:not(:last-child)::after{content:"";position:absolute;top:27px;left:calc(50% + 30px);right:calc(-50% + 30px);height:2px;background:var(--or);opacity:.55}
+.jr .ic{width:56px;height:56px;border-radius:50%;background:var(--pan);border:2px solid var(--or);display:grid;place-items:center;margin:0 auto 8px}
+.jr .ic svg{width:28px;height:28px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.jr b{display:block;font-size:15px}.jr span{display:block;font-size:13px;color:var(--mut);line-height:1.35}
+.jrl{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mut);margin:4px 0 18px}
+.jrl svg{width:22px;height:22px;stroke:var(--or);fill:none;stroke-width:2;flex:none}
+@media(max-width:700px){.jr{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}.jr li:nth-child(3)::after{display:none}}
+</style>
+<section class="band" id="decisione"><div class="w">
+<div class="k">La tua decisione</div>
+<h2>Un momento, un intervento</h2>
+<p>Nessuna risposta giusta in elenco: scegli l’intervento e portalo al team. Sara, Marco, Andrea, Giulia, Luca ed Elena rispondono ciascuno dal suo punto di vista, a volte con un’obiezione, a volte con un ok.</p>
+<ol class="jr" id="jr" aria-label="Il percorso del cliente in sei momenti"></ol>
+<p class="jrl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/></svg>Il percorso ricomincia con il prossimo cliente.</p>
+<label class="f" for="mdv" style="font-size:1.1em">1. Il momento della verità: in quale momento del percorso il cliente decide se tornare da VÉRA? Perché?</label>
+<textarea id="mdv" data-min="20" placeholder="Il momento in cui…, perché nei dati…"></textarea>
+<h3 style="margin-top:22px">2. L’intervento da finanziare</h3>
+<div class="picks" id="picks"></div>
+<label class="f" for="why">3. Il dato che giustifica la tua scelta</label>
+<textarea id="why" placeholder="Per esempio: il divario tra attesa e percezione…"></textarea>
+<label class="f" for="ver">4. Come misureresti il risultato a marzo?</label>
+<textarea id="ver" placeholder="Quale numero guarderesti, e che cosa ti direbbe che hai sbagliato?"></textarea>
+<label class="f" for="doubt">5. L’intervento escluso che ti convince di più</label>
+<textarea id="doubt" placeholder="Quale hai lasciato fuori a malincuore, e perché?"></textarea>
+<div class="row"><button class="btn" id="go" disabled>Porta la proposta al team</button><button class="ghost" id="reset">Ricomincia</button><span id="cnt"></span></div>
+</div></section>
+
+<style>
+#luca{background:var(--dark);color:#f4f1ec}
+#luca h2{color:#fff}
+#luca .note{color:#a39d94}
+.lock{opacity:.6;font-style:italic}
+.crit{background:#24211f;border-radius:14px;padding:16px 18px;margin:16px 0}.crit h3{color:#fff}.crit li{margin:6px 0;color:#e4dfd7}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;margin:18px 0}
+.qs button{text-align:left;background:#24211f;color:#f4f1ec;border:1px solid #3a3632;padding:12px 14px;height:auto;font-weight:500}
+.qs button[aria-pressed=true]{border-color:var(--or)}.qs button:disabled{opacity:.4;cursor:not-allowed}
+.ans{background:#24211f;border-left:4px solid var(--or);border-radius:10px;padding:14px 16px;margin:12px 0}
+.ans b.q{display:block;color:#fff;margin-bottom:6px}.ans p{color:#e4dfd7;margin:.3em 0}.ans .luca{color:#cfc9c0;font-style:italic}
+.ans .num{font:800 34px/1.1 "Inter Tight",sans-serif;color:var(--or)}
+.verdict{background:#24211f;border-radius:14px;padding:18px 20px;margin-top:18px}
+.verdict h3{color:#fff}.verdict li{margin:6px 0;color:#e4dfd7}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--or);color:#1a0d02;margin-bottom:10px}
+#luca label.f{color:#fff}
+</style>
+<section class="band" id="luca"><div class="w">
+<div class="k" style="color:var(--or)">Ragiona con il team</div>
+<h2>Che cosa ne pensa il team?</h2>
+<div id="lbody"><p class="lock">Si apre quando porti al team una prima proposta.</p></div>
+</div></section>
+
+<style>
+#stampa{background:var(--pan)}
+.dl{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.dl a{display:block;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 16px;min-height:44px;font-weight:600}
+.dl a span{display:block;font-size:13px;font-weight:500;color:var(--mut)}
+#dlmsg{font-size:14px;color:var(--ord);min-height:1.2em;margin-top:8px}
+</style>
+<section class="band" id="stampa"><div class="w">
+<h3>Versione da stampare</h3>
+<p>Il dossier della tappa in PDF, per chi preferisce lavorare su carta. Non contiene le soluzioni.</p>
+<div class="dl"><a href="03-9980-student-pack.pdf" download="VERA_03_Student_Pack.pdf" data-dl>Student Pack<span>Dossier operativo · PDF</span></a></div>
+<div id="dlmsg" role="status"></div>
+</div></section>
+
+<footer class="band" style="padding-block:24px"><div class="w note">Marketing Decision Lab · caso VÉRA · tappa 03. Modello di Parfitt e Collins, Journal of Marketing Research, 1968. Azienda, persone e dati simulati.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const D={"cast": [["Elena", "CEO e cofondatrice"], ["Sara", "Assistenza e ricambi"], ["Marco", "Commerciale"], ["Andrea", "Prodotto"], ["Giulia", "Marketing"], ["Luca", "Ricerca"]], "tph": ["Momento", "Touchpoint", "Clienti che lo segnalano", "Detrattori tra loro", "Attesa / percezione (1–5)", "Divario"], "tp": [["Prima dell’acquisto", "Ricerca e scelta", "96 (32%)", "24 (25%)", "4,0 / 3,2", "−0,8"], ["Nell’uso", "Pulizia", "75 (25%)", "24 (32%)", "4,4 / 3,5", "−0,9"], ["Quando serve aiuto", "Assistenza e ricambi", "60 (20%)", "30 (50%)", "4,7 / 2,8", "−1,9"]], "ot": [["Sara · Assistenza", "1.850", "Chiamate all’assistenza nel 2026: il 38% riguarda la pulizia delle guarnizioni, il 27% i ricambi."], ["Marco · Commerciale", "2 su 3", "Le catene della grande distribuzione che chiedono schede prodotto più chiare per lo scaffale."], ["Andrea · Prodotto", "€0,04", "Il costo per pezzo di un codice stampato sul tappo, dai lotti di marzo."], ["Giulia · Marketing", "4,6 su 5", "Il voto medio nei commenti ai post di VÉRA su Instagram."], ["Marco · Commerciale", "45%", "Delle unità vendute nel 2026 passa dalla grande distribuzione."], ["Giulia · Marketing", "31%", "Delle borracce vendute nel 2026 è nera."]], "pc": [["Penetrazione", "12%", "chi ha provato VÉRA · media dei brand 11%"], ["Riacquisto", "30%", "dei loro acquisti successivi · media 38%"], ["Intensità", "0,9", "rispetto alla categoria · media 1,0"], ["Quota stimata", "3,24%", "12% × 30% × 0,9"]], "P": [["scelta", "Informazioni per scegliere", "Schede prodotto più chiare, in negozio e online: capacità, compatibilità dei tappi, lavaggio."], ["ricambi", "Ricambi facili da trovare", "Un codice stampato sul tappo e una pagina dei ricambi online."], ["pulizia", "Pulizia più semplice", "Istruzioni e una spazzola nella confezione."], ["recensioni", "Rispondere alle recensioni", "Una risposta personale a ogni recensione negativa, entro 48 ore."], ["soddisf", "Raccontare la soddisfazione", "Una campagna sull’85% di clienti soddisfatti."], ["meta", "Due interventi a metà", "Metà gruppo sulle schede, metà sui ricambi."]], "CP": {"scelta": ["Sara", "Le schede parlano a chi deve ancora comprare. E chi è già cliente e non trova un ricambio?"], "ricambi": ["Marco", "Il codice e la pagina si fanno. Ma chi entra in negozio e cerca un ricambio? Un espositore va negoziato con i distributori.", ["Giulia", "E intanto chi deve ancora sceglierci continua a leggere recensioni su capacità e tappi."]], "pulizia": ["Andrea", "Si può fare: istruzioni e una spazzola nella confezione.", ["Sara", "Chi chiama per la pulizia parla di guarnizioni. Una spazzola basta?"]], "recensioni": ["Sara", "Rispondiamo a chi scrive che non trova il ricambio, ma il ricambio resta introvabile. La recensione resta, e la nostra risposta pure."], "soddisf": ["Luca", "L’85% parla del prodotto, non dell’esperienza. E chi confronta legge le recensioni negative, non le nostre campagne."], "meta": ["Elena", "A metà forze nessuno dei due interventi è pronto prima delle trattative di marzo. Che cosa porto ai distributori?"]}, "EF": [["scelta", "Informazioni per scegliere", "Penetrazione da 12% a 13%"], ["pulizia", "Pulizia più semplice", "Intensità da 0,9 a 0,95"], ["ricambi", "Ricambi facili da trovare", "Riacquisto da 30% a 34%"], ["meta", "Due interventi a metà", "Penetrazione 12,5%, riacquisto 32%, ma dopo le trattative di marzo"]], "QA": [["q1", "Che cosa misura l’85% di soddisfatti?", "255 su 300", "si dichiarano soddisfatti del prodotto (4–5 su 5). Non è la soddisfazione per il servizio.", "È un dato sul prodotto. Chi non trova un ricambio può amare la borraccia ed essere arrabbiato con noi.", "Luca"], ["q2", "Dove stanno i detrattori?", "30 su 60", "dei detrattori ha avuto un problema di assistenza o ricambi, che riguarda solo il 20% del campione.", "Metà degli scontenti sta in un quinto dei clienti.", "Sara"], ["q3", "Quanti non trovano il ricambio?", "40 su 60", "non trovano o non riconoscono il ricambio. Di questi, uno su tre compra un’altra borraccia, spesso di un altro brand.", "Non perdiamo un ricambio da cinque euro: perdiamo il cliente.", "Sara"], ["q4", "Il riacquisto basso dipende dalla nostra dimensione?", "No", "Per il Double Jeopardy i brand piccoli hanno un riacquisto un po’ più basso. Ma la nostra penetrazione è sopra la media: ci aspetteremmo un riacquisto vicino al 38%.", "Il 30% non lo spiega la dimensione. Qualcosa fa perdere chi ci ha già provato.", "Luca"], ["q5", "Un NPS di +30 è buono?", "Dipende", "Senza un dato di settore non possiamo dirlo.", "Più del numero conta come si distribuisce: +45 tra chi non ha avuto problemi, −30 tra chi li ha avuti.", "Luca"], ["q6", "Le chiamate sulla pulizia sono tante?", "38%", "delle 1.850 chiamate all’assistenza.", "Chi chiama ha ancora voglia di risolvere. Chi non trova un ricambio non sempre chiama.", "Sara"], ["q7", "Il codice sul tappo si fa in tempo?", "Sì", "€0,04 a pezzo, sui lotti di marzo.", "La parte difficile non è il codice: è far trovare il ricambio a chi lo cerca.", "Andrea"], ["q8", "I distributori vogliono schede più chiare?", "Sì", "Lo chiedono due catene su tre.", "Le schede aiutano la vendita in negozio. Ma la trattativa la vinciamo se dimostriamo che chi compra VÉRA torna.", "Marco"], ["q9", "Possiamo misurare l’effetto sull’NPS?", "Non subito", "Nessun progetto ha un effetto misurato sull’NPS.", "Possiamo misurare che cosa succede: quanti trovano il ricambio, quanti tornano. Il resto è un’ipotesi.", "Luca"], ["q10", "Perché non due interventi a metà?", "Dopo marzo", "A metà forze nessuno dei due è pronto prima delle trattative.", "Arriverei dai distributori senza niente da mostrare.", "Elena"], ["q11", "Chi legge le recensioni negative?", "38%", "di chi confronta prima di comprare si informa soprattutto su recensioni e confronti online (indagine del 14 gennaio).", "Le negative sono poche, ma sono quelle che chi confronta legge per prime.", "Luca"], ["q12", "Su Instagram abbiamo 4,6: va tutto bene?", "4,6 su 5", "nei commenti ai post di VÉRA.", "Chi commenta un nostro post ci segue già. Chi ha un problema scrive una recensione.", "Giulia"]], "t": {"dec": ",", "go1": "Porta la proposta al team", "go2": "Proposta aggiornata: torna dal team", "c_done": "Proposta finale confermata.", "c_draft": "Il team ha la tua proposta: puoi ancora cambiarla.", "c_pick": "Scegli un intervento.", "c_why": "Scrivi il dato che ti guida.", "c_ver": "Scrivi come misureresti il risultato.", "c_ready": "Pronta da portare al team.", "l_read": "Il team legge la tua proposta", "oq": "«", "cq": "»", "l_lock": "Si apre quando porti al team una prima proposta.", "l_first": "La tua prima proposta: <b>#</b>. Il team non ti dice se è giusta: ognuno risponde sul suo terreno, e a volte ti dà solo l’ok. Avete tempo per tre domande: sceglile bene.", "left": "Domande rimaste: ", "l_change": "Vuoi cambiare qualcosa? Puoi rivedere il progetto nella sezione sopra.", "l_reply": "La tua risposta: quale obiezione risolvi, e come? Se ti hanno dato l’ok, quale dato lo conferma?", "l_replyph": "Scegli l’obiezione più seria e rispondi in due righe.", "back": "Torna alla proposta", "final": "Conferma la proposta finale", "v_tag": "Da portare in aula", "v_h": "La tua proposta finale: ", "v_why": "Il dato che ti guida:", "v_ver": "Come misuri:", "v_doubt": "L’intervento escluso:", "v_reply": "La tua risposta al team:", "v_q": "Domande al team:", "v_ch": "Hai cambiato la proposta dopo averle fatte: in aula preparati a dire quale risposta ti ha convinto.", "v_noch": "Non hai cambiato la proposta: in aula preparati a dire quale risposta l’ha messa più alla prova.", "v_note": "Annota la proposta o fai uno screenshot: la discussione parte da qui. In aula alcune risposte si leggono ad alta voce.", "dl_ok": "File scaricato.", "dl_ko": "Download non riuscito: riprova.", "a_h": "Livello avanzato · Calcola la quota dopo ciascun intervento", "a_p": "Con il modello di Parfitt e Collins calcola la quota dopo ciascun intervento, usando le stime di Luca, e scrivila con due decimali. La pagina non controlla i calcoli: li valuta il docente nel feedback.", "a_t": "Penetrazione (%)", "a_r": "Riacquisto (%)", "a_i": "Intensità", "a_q": "Quota stimata", "a_eh": "Le stime di Luca", "a_cols": ["Intervento", "Effetto stimato", "Quota dopo l’intervento"], "a_n": "Stime prudenti e simulate di Luca. Per le risposte alle recensioni e la campagna sulla soddisfazione Luca non ha una stima. A metà forze ciascun intervento è pronto dopo le trattative di marzo.", "a_ko": "Ricontrolla il calcolo.", "c_mdv": "Scrivi il momento della verità e perché.", "c_ef": "Livello avanzato: scrivi le quattro quote stimate.", "v_mdv": "Il momento della verità:"}, "RV": [["Informazioni per scegliere: capacità, compatibilità dei tappi, lavastoviglie", 36], ["Ricambi introvabili", 28], ["Pulizia difficile", 22], ["Consegna e altro", 14]], "JR": [["Scopre", "la vede usare, riceve un consiglio", "eye"], ["Si informa", "schede, negozio, recensioni", "search"], ["Compra", "in negozio o online", "bag"], ["Usa", "ogni giorno, la lava", "bottle"], ["Chiede aiuto", "un tappo, una guarnizione", "tool"], ["Racconta", "consiglia, scrive una recensione", "star"]]};
+const ADV=true;
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=x=>x.toFixed(2).replace('.',D.t.dec);
+$('cast').innerHTML=D.cast.map(([n,r])=>`<div><b>${n}</b><span>${r}</span></div>`).join('');
+$('tp').innerHTML=`<tr>${D.tph.map(h=>`<th>${h}</th>`).join('')}</tr>`+D.tp.map(r=>`<tr>${r.map((x,i)=>`<td class="${i>1?'n':''}">${x}</td>`).join('')}</tr>`).join('');
+const JI={"eye": "<path d=\"M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>", "search": "<circle cx=\"11\" cy=\"11\" r=\"6.5\"/><path d=\"M16 16l5 5\"/>", "bag": "<path d=\"M5 8h14l-1 12H6z\"/><path d=\"M9 8a3 3 0 0 1 6 0\"/>", "bottle": "<path d=\"M10 2h4v3l2 3v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8l2-3z\"/><path d=\"M8 12h8\"/>", "tool": "<path d=\"M14.5 5.5a4 4 0 0 0 4.9 5L21 12l-9 9-3-3 9-9-1.4-1.6a4 4 0 0 0-5-4.9l2.9 3-2 2z\"/>", "star": "<path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z\"/>"};
+$('jr').innerHTML=D.JR.map(([t,s,i])=>`<li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${JI[i]}</svg></div><b>${t}</b><span>${s}</span></li>`).join('');
+$('rv').innerHTML=D.RV.map(([l,v])=>`<div class="r"><div class="l"><span>${l}</span><b>${v}%</b></div><div class="t"><i style="width:${v}%"></i></div></div>`).join('');
+$('other').innerHTML=D.ot.map(([w,n,t])=>`<div><span>${w}</span><b>${n}</b><p>${t}</p></div>`).join('');
+$('pc').innerHTML=D.pc.map(([l,v,m],i)=>`<div class="${i===3?'res':''}"><span>${l}</span><b>${v}</b><small>${m}</small></div>`).join('');
+$('picks').innerHTML=D.P.map(([id,t,s])=>`<label class="opt"><input type="radio" name="pj" id="${id}" value="${id}"><span><b>${t}</b><span>${s}</span></span></label>`).join('');
+if(ADV){$('advbox').innerHTML=`<div class="adv"><h3>${D.t.a_h}</h3><p>${D.t.a_p}</p><div class="scroll"><table class="tp eff"><tr>${D.t.a_cols.map(h=>`<th>${h}</th>`).join('')}</tr>${D.EF.map(([id,n,eff])=>`<tr><td>${n}</td><td>${eff}</td><td><input id="e_${id}" inputmode="decimal" aria-label="${D.t.a_cols[2]} ${n}"> %</td></tr>`).join('')}</table></div><p class="note" style="margin-top:8px">${D.t.a_n}</p></div>`}
+let S={mdv:'',pj:'',why:'',ver:'',doubt:'',reply:'',sent:null,draft:false,first:'',q:[],done:false,ef:{}};
+const num=v=>parseFloat(String(v).replace(',','.'));
+function calc(){if(!ADV)return;D.EF.forEach(([id])=>{const e=$('e_'+id);if(e&&e.value!==(S.ef[id]||''))e.value=S.ef[id]||''})}
+function syncForm(){
+ D.P.forEach(([id])=>{const e=$(id);e.checked=S.pj===id;e.disabled=S.done});
+ ['mdv','why','ver','doubt'].forEach(k=>{if($(k).value!==S[k])$(k).value=S[k];$(k).disabled=S.done});
+ $('go').textContent=S.draft?D.t.go2:D.t.go1;
+ const efOk=!ADV||D.EF.every(([id])=>isFinite(num(S.ef[id]||'')));
+ const ok=S.mdv.trim().length>=20&&S.pj&&S.why.trim()&&S.ver.trim()&&efOk;
+ $('go').disabled=S.done||!ok;
+ $('cnt').textContent=S.done?D.t.c_done:S.draft&&ok?D.t.c_draft:(S.mdv.trim().length<20?D.t.c_mdv:!S.pj?D.t.c_pick:!S.why.trim()?D.t.c_why:!S.ver.trim()?D.t.c_ver:!efOk?D.t.c_ef:D.t.c_ready);
+}
+const P=id=>D.P.find(p=>p[0]===id);
+function crit(){const id=(S.sent||{pj:S.pj}).pj,c=D.CP[id];return `<div class="crit"><h3>${D.t.l_read}</h3><ul><li><b>${P(id)[1]}</b> · ${c[0]}: ${D.t.oq}${c[1]}${D.t.cq}</li>${c[2]?`<li>${c[2][0]}: ${D.t.oq}${c[2][1]}${D.t.cq}</li>`:''}</ul></div>`}
+function luca(){
+ $('n4').classList.toggle('off',!S.draft);
+ if(!S.draft){$('lbody').innerHTML=`<p class="lock">${D.t.l_lock}</p>`;return}
+ const asked=D.QA.filter(q=>S.q.includes(q[0]));
+ let h=`<p>${D.t.l_first.replace('#',P(S.first)[1])}</p>${crit()}<p class="note">${D.t.left}${3-S.q.length}</p><div class="qs">${D.QA.map(q=>`<button id="${q[0]}b" aria-pressed="${S.q.includes(q[0])}"${!S.q.includes(q[0])&&S.q.length>=3?' disabled':''}>${q[1]}</button>`).join('')}</div>`;
+ h+=asked.map(q=>`<div class="ans"><b class="q">${q[1]}</b><div class="num">${q[2]}</div><p>${q[3]}</p><p class="luca">${q[5]}: ${D.t.oq}${q[4]}${D.t.cq}</p></div>`).join('');
+ if(asked.length>=2&&!S.done)h+=`<p style="margin-top:18px">${D.t.l_change}</p><label class="f" for="reply">${D.t.l_reply}</label><textarea id="reply" placeholder="${D.t.l_replyph}" style="background:#24211f;color:#f4f1ec;border-color:#4a4642"></textarea><div class="row"><button class="ghost" id="back" style="color:#f4f1ec;border-color:#4a4642">${D.t.back}</button><button class="btn" id="final"${S.reply.trim()?'':' disabled'}>${D.t.final}</button></div>`;
+ if(S.done){const ch=S.first!==S.pj;
+  h+=`<div class="verdict"><span class="tag">${D.t.v_tag}</span><h3>${D.t.v_h}${P(S.pj)[1]}</h3><ul>
+  <li><b>${D.t.v_mdv}</b> ${esc(S.mdv.trim())}</li><li><b>${D.t.v_why}</b> ${esc(S.why.trim())}</li><li><b>${D.t.v_ver}</b> ${esc(S.ver.trim())}</li>
+  ${S.doubt.trim()?`<li><b>${D.t.v_doubt}</b> ${esc(S.doubt.trim())}</li>`:''}
+  <li><b>${D.t.v_reply}</b> ${esc(S.reply.trim())}</li><li><b>${D.t.v_q}</b> ${asked.length}. ${ch?D.t.v_ch:D.t.v_noch}</li>
+  </ul><p class="note" style="margin-top:12px">${D.t.v_note}</p></div>`}
+ $('lbody').innerHTML=h;const r=$('reply');if(r)r.value=S.reply;
+}
+function all(){syncForm();luca();calc()}
+document.addEventListener('change',e=>{const t=e.target;if(t.name==='pj'){S.pj=t.value;syncForm()}});
+document.addEventListener('input',e=>{const t=e.target;
+ if(['mdv','why','ver','doubt'].includes(t.id)){S[t.id]=t.value;syncForm()}
+ else if(t.id==='reply'){S.reply=t.value;const b=$('final');if(b)b.disabled=!t.value.trim()}
+  else if(t.id.startsWith('e_')){S.ef={...S.ef,[t.id.slice(2)]:t.value};calc();syncForm()}});
+let dlx=null;if(window.claude?.use)window.claude.use('downloads').then(x=>dlx=x).catch(()=>null);
+document.addEventListener('click',async e=>{
+ const a=e.target.closest('a[data-dl]');
+ if(a){if(!dlx)return;e.preventDefault();try{const r=await fetch(a.getAttribute('href'));if(!r.ok)throw 0;await dlx.save({filename:a.getAttribute('download'),data:await r.blob()});$('dlmsg').textContent=D.t.dl_ok}catch(x){$('dlmsg').textContent=D.t.dl_ko}return}
+ const t=e.target.closest('button');if(!t)return;
+ if(t.id==='go'){if(!S.draft){S.draft=true;S.first=S.pj}S.sent={pj:S.pj};all();$('luca').scrollIntoView()}
+ else if(/^q\d+b$/.test(t.id)){const q=t.id.slice(0,-1);if(!S.q.includes(q)&&S.q.length<3)S.q=[...S.q,q];luca()}
+ else if(t.id==='back'){$('decisione').scrollIntoView()}
+ else if(t.id==='final'){if(!S.reply.trim())return;S.sent={pj:S.pj};S.done=true;all();$('luca').scrollIntoView()}
+ else if(t.id==='reset'){S={...S,mdv:'',ef:{},pj:'',why:'',ver:'',doubt:'',reply:'',sent:null,draft:false,first:'',q:[],done:false};all()}});
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+const start=d=>{if(d&&'pj' in d)S={...S,...d,q:d.q||[],ef:d.ef||{}};all()};
+h?.ready?h.ready(start):start(h?.data??{});
+}
+</script>
+<script src="../vera.js"></script>
+</body>
+</html>

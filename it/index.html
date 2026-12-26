@@ -83,10 +83,10 @@ button{min-height:44px;border-radius:10px;border:0;padding:0 18px;font-weight:60
 <script>
 {
 const T=[
-['01','12 gennaio','Il mercato e le sue forze','Quali due filoni di ricerca autorizzare prima di toccare prodotto o prezzo?',1],
-['02','14 gennaio','Il percorso di scelta','Su quale momento del percorso di scelta deve puntare VÉRA, e con quale programma?',1],
-['03','19 gennaio','L’esperienza del cliente','Quale problema dei clienti risolvere per primo?',0],
-['04','21 gennaio','Segmentazione, target, posizionamento','Su quale segmento puntare per crescere senza perdere i clienti di sempre?',0],
+['01','12 gennaio','Il mercato e le sue forze','Quali due forze del mercato contano di più per VÉRA?',1],
+['02','14 gennaio','Il comportamento del consumatore','Come scelgono una borraccia, e qual è la priorità di VÉRA?',1],
+['03','19 gennaio','L’esperienza del cliente','Quale esperienza offrire, e da quale momento del percorso partire?',1],
+['04','21 gennaio','Segmentazione, target, posizionamento','Su quali clienti puntare, e quale bisogno servire per primo?',1],
 ['05','26 gennaio','Identità e immagine del brand','Quale espressione del brand adottare, dalla confezione al sito?',0],
 ['06','28 gennaio','Rilevanza, crescita e architettura','Con quale architettura di brand lanciare una nuova borraccia?',0],
 ['07','11 febbraio','Distribuzione','Dove rendere disponibile la nuova linea all’inizio?',0],
@@ -94,18 +94,20 @@ const T=[
 ['09','18 febbraio','Il prezzo','A quale prezzo al pubblico lanciarla?',0],
 ['10','25 febbraio','Comunicazione e piano','A chi destinare il budget di comunicazione del lancio?',0]];
 const $=id=>document.getElementById(id);
+const ADV=['03'];
 const mem=n=>{try{return localStorage.getItem('vera-'+n)}catch(e){return null}};
 $('track').innerHTML=T.map(t=>`<i class="${t[4]?'on':''}"></i>`).join('');
-$('list').innerHTML=T.map(([n,d,ti,q,on])=>`<article class="st${on?' open':''}"><div class="n">${n}</div><div><div class="d">Tappa ${n} · ${d}</div><h2>${ti}</h2><p>${q}</p></div><div class="act">${on?`<form id="f${n}" data-n="${n}"><label class="note" for="k${n}" style="flex-basis:100%">Chiave della tappa</label><input id="k${n}" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="off" value="${mem(n)||''}" placeholder="0000"><button type="submit">Apri</button><span class="msg" id="m${n}" role="status"></span></form>`:`<span class="soon">In arrivo · ${d}</span>`}</div></article>`).join('');
-document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,n=f.dataset.n,k=$('k'+n).value.trim(),m=$('m'+n);
+$('list').innerHTML=T.map(([n,d,ti,q,on])=>`<article class="st${on?' open':''}"><div class="n">${n}</div><div><div class="d">Tappa ${n} · ${d}</div><h2>${ti}</h2><p>${q}</p>${ADV.includes(n)?`<span class="note">Base e avanzato</span>`:''}</div><div class="act">${on?`<form id="f${n}" data-n="${n}"><label class="note" for="k${n}" style="flex-basis:100%">Chiave della tappa</label><input id="k${n}" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="off" value="${mem(n)||''}" placeholder="0000">${ADV.includes(n)?`<button type="submit" value="b">Apri base</button><button type="submit" value="a">Apri avanzato</button>`:`<button type="submit">Apri</button>`}<span class="msg" id="m${n}" role="status"></span></form>`:`<span class="soon">In arrivo · ${d}</span>`}</div></article>`).join('');
+document.addEventListener('submit',async e=>{e.preventDefault();const LIV=e.submitter&&e.submitter.value==='a'?'a':'b';const f=e.target,n=f.dataset.n,k=$('k'+n).value.trim(),m=$('m'+n);
  if(!/^\d{4}$/.test(k)){m.textContent='La chiave è di quattro cifre.';return}
  m.textContent='Controllo la chiave…';
- const url=`${n}-${k}.html`;
+ const url=`${n}-${k}.html`,adv=LIV==='a'&&ADV.includes(n)?`${n}-${k}-a.html`:'';
  try{const r=await fetch(url,{cache:'no-store'});const t=r.ok?await r.text():'';
-  if(t.includes(`data-tappa="${n}"`)){try{localStorage.setItem('vera-'+n,k)}catch(x){}location.href=url}
+  if(t.includes(`data-tappa="${n}"`)){try{localStorage.setItem('vera-'+n,k)}catch(x){}if(adv){try{const ra=await fetch(adv,{cache:'no-store'});if(ra.ok&&(await ra.text()).includes(`data-tappa="${n}"`)){location.href=adv;return}}catch(x){}}location.href=url}
   else m.textContent='Chiave non valida. Controlla con il docente.'}
  catch(x){m.textContent='Non riesco a controllare la chiave: riprova tra poco.'}});
 }
 </script>
+<script src="../vera.js"></script>
 </body>
 </html>
